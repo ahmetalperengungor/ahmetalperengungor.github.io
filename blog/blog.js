@@ -305,7 +305,7 @@ async function show(catId) {
   $('view-meta').textContent = 'Loading…';
   $('search').value = '';
 
-  const entries = (await loadEntries(cat.id)).map((e, i) => ({ ...e, id: e.id || `${cat.id}-${i}` }));
+  const entries = (await loadEntries(cat.id)).filter((e) => e.score != null).map((e, i) => ({ ...e, id: e.id || `${cat.id}-${i}` }));
   if (token !== showToken) return;   // the visitor already switched to another category
   current = { group, cat, entries, open: new Set() };
 

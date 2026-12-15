@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog editor (local)</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+  :root { --bg:#2F3932; --card:#38443c; --text:#FCF6EB; --muted:#aab5ac; --accent:#F5C0A9; --border:#475249;
+          --places:#7cc4a3; --tastes:#DA8E6E; --media:#e57f90; --ok:#7cc4a3; --bad:#e57f90; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system, system-ui, sans-serif; }
+  a { color:var(--accent); }
+  header { display:flex; gap:12px; align-items:center; flex-wrap:wrap; padding:12px 18px; border-bottom:1px solid var(--border); position:sticky; top:0; background:var(--bg); z-index:5; }
+  header h1 { font-size:1rem; margin:0 8px 0 0; color:var(--accent); }
+  .groups { display:flex; gap:10px; flex-wrap:wrap; flex:1; }
+  .grp { display:flex; gap:4px; padding:3px; border-radius:999px; border:1px solid color-mix(in srgb, var(--c) 38%, transparent); background:color-mix(in srgb, var(--c) 12%, transparent); }
+  .grp.places { --c:var(--places); } .grp.tastes { --c:var(--tastes); } .grp.media { --c:var(--media); }
+  .pill { border:0; background:none; color:var(--c); padding:4px 11px; border-radius:999px; cursor:pointer; font:inherit; font-size:.88rem; }
+  .pill:hover { background:color-mix(in srgb, var(--c) 20%, transparent); }
+  .pill.on { background:var(--c); color:var(--bg); font-weight:700; }
+  main { display:grid; grid-template-columns: 330px 1fr; gap:18px; padding:18px; max-width:1200px; margin:0 auto; }
+  @media (max-width: 860px) { main { grid-template-columns:1fr; } }
+  .panel { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px; }
+  h2 { font-size:.95rem; margin:0 0 10px; color:var(--accent); font-weight:600; }
+  label { display:block; font-size:.78rem; color:var(--muted); margin:10px 0 3px; }
+  input, select, textarea, button { font:inherit; color:var(--text); }
+  input, select, textarea { width:100%; background:#2b342e; border:1px solid var(--border); border-radius:8px; padding:7px 9px; }
+  input:focus, select:focus, textarea:focus { outline:2px solid color-mix(in srgb, var(--accent) 60%, transparent); border-color:var(--accent); }
+  textarea { min-height:90px; resize:vertical; }
+  .row { display:grid; gap:10px; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+  .inline { display:flex; gap:8px; } .inline input { flex:1; }
+  .btn { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:7px 13px; cursor:pointer; white-space:nowrap; }
+  .btn:hover { border-color:var(--accent); color:var(--accent); }
+  .btn.primary { background:var(--accent); color:#2F3932; border-color:var(--accent); font-weight:700; }
+  .btn.primary:hover { filter:brightness(1.08); color:#2F3932; }
+  .btn.danger:hover { border-color:var(--bad); color:var(--bad); }
+  .muted { color:var(--muted); font-size:.82rem; }
+  /* entry list */
+  #elist { list-style:none; margin:8px 0 0; padding:0; max-height:62vh; overflow:auto; }
+  #elist li { display:flex; gap:8px; align-items:center; padding:6px 6px; border-radius:8px; cursor:pointer; }
+  #elist li:hover { background:#2f3a33; } #elist li.sel { background:#3d4b41; outline:1px solid var(--accent); }
+  #elist .sc { min-width:34px; text-align:center; font-weight:700; background:#2b342e; border-radius:6px; padding:1px 4px; }
+  #elist .nm { flex:1; min-width:0; } #elist .nm b { display:block; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  #elist .nm span { display:block; color:var(--muted); font-size:.78rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  #elist .x { background:none; border:0; color:var(--muted); cursor:pointer; font-size:1.1rem; padding:2px 6px; border-radius:6px; }
+  #elist .x:hover { color:var(--bad); background:#2b342e; }
+  #elist .pinq { font-size:.7rem; color:#2F3932; background:var(--accent); border-radius:5px; padding:0 5px; font-weight:700; white-space:nowrap; }
+  #elist .pinq.weak { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  #pinWarn { background:color-mix(in srgb, var(--accent) 14%, transparent); border:1px solid var(--accent); border-radius:8px; padding:8px 10px; margin-bottom:8px; font-size:.86rem; }
+  .chk { display:flex; gap:7px; align-items:center; margin-top:8px; color:var(--text); font-size:.86rem; } .chk input { width:auto; }
+  /* place box */
+  #placeBox { border:1px solid color-mix(in srgb, var(--places) 40%, transparent); border-radius:10px; padding:10px 12px 12px; margin:6px 0 4px; background:color-mix(in srgb, var(--places) 6%, transparent); }
+  #pmap { height:230px; border-radius:8px; margin-top:10px; border:1px solid var(--border); }
+  #results { list-style:none; margin:6px 0 0; padding:0; }
+  #results li { padding:6px 8px; border-radius:6px; cursor:pointer; font-size:.88rem; }
+  #results li:hover { background:#3d4b41; } #results li small { color:var(--muted); display:block; }
+  /* photos */
+  #photos { display:flex; gap:8px; flex-wrap:wrap; margin-top:6px; }
+  .ph { position:relative; width:104px; height:84px; border-radius:8px; overflow:hidden; border:1px solid var(--border); }
+  .ph img { width:100%; height:100%; object-fit:cover; display:block; }
+  .ph .ctl { position:absolute; inset:auto 0 0 0; display:flex; justify-content:space-between; background:#000a; }
+  .ph .ctl button { background:none; border:0; color:#fff; cursor:pointer; padding:1px 7px; }
+  .drop { margin-top:6px; border:1.5px dashed var(--border); border-radius:10px; padding:12px; text-align:center; color:var(--muted); cursor:pointer; }
+  .drop.over { border-color:var(--accent); color:var(--accent); }
+  .bar { display:flex; gap:10px; align-items:center; margin-top:16px; flex-wrap:wrap; }
+  #toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:#1f2722; border:1px solid var(--border); padding:9px 16px; border-radius:10px; opacity:0; transition:opacity .2s; pointer-events:none; z-index:20; }
+  #toast.show { opacity:1; } #toast.err { border-color:var(--bad); color:var(--bad); }
+  .hide { display:none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Blog editor <span class="muted">(local, not published)</span></h1>
+  <div class="groups" id="cats"></div>
+  <a class="btn" id="previewLink" href="/blog/" target="_blank">Preview site ↗</a>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="inline" style="justify-content:space-between;align-items:center">
+      <h2 id="listTitle" style="margin:0"></h2>
+      <button class="btn" id="newBtn" type="button">+ New</button>
+    </div>
+    <input id="efilter" placeholder="Filter…" style="margin-top:8px">
+    <label class="chk hide" id="onlyChkRow" style="margin-top:6px"><input type="checkbox" id="onlyChk"> <span id="onlyChkText"></span></label>
+    <ul id="elist"></ul>
+  </section>
+
+  <section class="panel">
+    <h2 id="formTitle">New entry</h2>
+    <form id="f" autocomplete="off">
+
+      <div id="placeBox" class="hide">
+        <div class="muted" style="margin-bottom:2px"><b>Place</b>: the “Google Maps ↗” link already opens the exact place; the box below only fixes the <i>pin</i> on our map.</div>
+        <div id="pinWarn" class="hide">⚠ <b>Pin unverified.</b> It was derived from the place id and may be off by km (even in the sea).
+          Paste this place's Google share link below and press <b>Fetch</b>, or move the pin on the map and tick “Pin is correct”.
+          <div id="pinWhy" class="muted" style="margin-top:4px"></div></div>
+        <label for="gurl">Fix the location: paste a Google share link, coordinates, or an address / place name</label>
+        <div class="inline"><input id="gurl" placeholder="https://maps.app.goo.gl/…   ·   41.0123, 28.9876   ·   Bağdat Caddesi 100, Kadıköy"><button type="button" class="btn" id="resolveBtn">Go</button></div>
+        <ul id="results"></ul>
+        <div id="pmap"></div>
+        <div class="muted" style="margin-top:4px">Click the map to move the pin.</div>
+        <label class="chk hide" id="pinOkRow"><input type="checkbox" id="pin_ok"> Pin is correct (removes the “unverified” badge on save)</label>
+        <div class="row">
+          <div><label for="lat">Latitude</label><input id="lat" inputmode="decimal"></div>
+          <div><label for="lng">Longitude</label><input id="lng" inputmode="decimal"></div>
+        </div>
+        <label for="maps_url">Google Maps URL used for the “Google Maps ↗” link <a id="testUrl" href="#" target="_blank" class="muted">test ↗</a></label>
+        <input id="maps_url" placeholder="filled automatically; empty = built from coordinates">
+      </div>
+
+      <div class="row" style="grid-template-columns: 2fr 1fr">
+        <div><label for="name">Name *</label><input id="name" required>
+          <div id="nameWarn" class="hide" style="color:var(--accent);font-size:.82rem;margin-top:3px">Google has no name for this place (it is literally “-”): type its real name.</div></div>
+        <div><label for="score">Score (0–10) <span title="Leave empty = unrated: kept here but hidden on the site">· empty = unrated</span></label><input id="score" type="number" min="0" max="10" step="0.1"></div>
+      </div>
+      <label for="subtitle">Subtitle (city, brand, author, cuisine …)</label>
+      <input id="subtitle">
+      <div class="row">
+        <div><label for="date">Date</label><input id="date" type="month" placeholder="YYYY-MM" pattern="\d{4}-\d{2}" title="Year-month, e.g. 2026-12"></div>
+        <div><label for="price">Price level</label>
+          <select id="price"><option value="">—</option><option value="1">1 · €</option><option value="2">2 · €€</option><option value="3">3 · €€€</option><option value="4">4 · €€€€</option></select></div>
+      </div>
+      <label for="comment">Comment</label>
+      <textarea id="comment"></textarea>
+      <label for="tags">Tags (comma separated)</label>
+      <input id="tags" placeholder="coffee, brunch">
+      <div id="linkRow"><label for="link">Link (optional)</label><input id="link" placeholder="https://…"></div>
+
+      <label>Photos (optional, resized to 1400 px JPEG on upload)</label>
+      <div id="photos"></div>
+      <div class="drop" id="drop">Drop photos here or click to choose<input type="file" id="file" accept="image/*,.heic,.heif" multiple class="hide"></div>
+
+      <div class="bar">
+        <button class="btn primary" type="submit" id="saveBtn">Add entry</button>
+        <button class="btn" type="button" id="resetBtn">Clear form</button>
+        <label class="chk" style="margin:0"><input type="checkbox" id="autoNext"> after rating, open the next unrated entry</label>
+        <span class="muted" id="status"></span>
+      </div>
+    </form>
+  </section>
+</main>
+<div id="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+let GROUPS = [], group = null, cat = null, entries = [], editIdx = null, photos = [], dirty = false;
+let pmap = null, pin = null, pinUnv = false, PINREP = {};
+fetch('/local-editor/.pinreport.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}).then((j) => { PINREP = j; if (cat) renderList(); }).catch(() => {});
+let origSub = '';
+$('autoNext').checked = localStorage.getItem('autoNext') !== '0';
+$('autoNext').addEventListener('change', () => localStorage.setItem('autoNext', $('autoNext').checked ? '1' : '0'));
+function badge(e) {
+  let out = '';
+  if (e.name.trim() === '-') out += '<span class="pinq" title="Google has no name for this place: type it">✎ name?</span>';
+  if (e.pin_unverified) {
+    const t = PINREP[e.name]?.tier, weak = t && t !== 'unresolved';
+    out += weak ? '<span class="pinq weak" title="Pin is plausible but only weakly checked (city level / dense cluster)">📍≈</span>'
+                : '<span class="pinq" title="Pin unverified: paste a Google share link, coordinates or an address">📍?</span>';
+  }
+  return out;
+}
+function updateNameWarn() { $('nameWarn').classList.toggle('hide', $('name').value.trim() !== '-'); }
+$('name').addEventListener('input', updateNameWarn);
+let subT;     // the pin moved: refresh the auto-generated "City, Country" subtitle (never touches one you edited)
+function pinMoved() {
+  clearTimeout(subT);
+  subT = setTimeout(async () => {
+    const lat = $('lat').value, lng = $('lng').value;
+    if (!lat || !lng || $('subtitle').value !== origSub || origSub.includes('·')) return;
+    try { const r = await api(`/api/reverse?lat=${lat}&lng=${lng}`);
+      if (r.label && $('subtitle').value === origSub) { $('subtitle').value = r.label; origSub = r.label; } } catch (x) {}
+  }, 700);
+}
+
+const TIERS = { 'dense-match': 'its point lands on a pin inside a dense cluster of pins (weak evidence: could be a neighbouring place)', 'city-match': 'checked against a screenshot at city level only (±1–3 km)', unresolved: 'no screenshot or OpenStreetMap evidence places it',
+  label: 'read off a screenshot pin at city level (±1 km)', elimination: 'inferred by elimination from a screenshot (no label to confirm)' };
+function updatePinUI() {
+  const ok = $('pin_ok').checked;
+  $('pinWarn').classList.toggle('hide', !(pinUnv && !ok));
+  const r = PINREP[$('name').value]; $('pinWhy').textContent = r ? `Why: ${TIERS[r.tier] || r.tier}${r.how && r.tier !== 'unresolved' ? ' — ' + r.how : ''}.` : '';
+  $('pinOkRow').classList.toggle('hide', !pinUnv);
+}
+function markPinOk() { if (pinUnv) { $('pin_ok').checked = true; updatePinUI(); } }
+$('pin_ok').addEventListener('change', updatePinUI);
+
+// ---------- helpers ----------
+let toastT;
+function toast(msg, err = false) {
+  const t = $('toast'); t.textContent = msg; t.className = 'show' + (err ? ' err' : '');
+  clearTimeout(toastT); toastT = setTimeout(() => t.className = '', err ? 5000 : 2200);
+}
+async function api(path, opts) {
+  const r = await fetch(path, opts); const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+// ---------- categories (read from the site's own blog.js so they never drift) ----------
+async function loadGroups() {
+  const src = await (await fetch('/blog/blog.js', { cache: 'no-store' })).text();
+  const m = src.match(/const GROUPS = (\[[\s\S]*?\n\]);/);
+  GROUPS = new Function('return ' + m[1])();
+  $('cats').innerHTML = GROUPS.map((g) => `<div class="grp ${g.id}">${g.cats.map((c) =>
+    `<button type="button" class="pill" data-cat="${c.id}">${esc(c.label)}</button>`).join('')}</div>`).join('');
+}
+$('cats').addEventListener('click', (ev) => {
+  const b = ev.target.closest('.pill'); if (!b) return;
+  if (!confirmDiscard()) return;
+  openCat(b.dataset.cat);
+});
+function confirmDiscard() { return !dirty || confirm('Discard the unsaved changes in the form?'); }
+
+async function openCat(id) {
+  for (const g of GROUPS) { const c = g.cats.find((x) => x.id === id); if (c) { group = g; cat = c; } }
+  document.querySelectorAll('.pill').forEach((p) => p.classList.toggle('on', p.dataset.cat === id));
+  location.hash = id;
+  $('previewLink').href = '/blog/#' + id;
+  $('placeBox').classList.toggle('hide', !group.map);
+  $('linkRow').classList.toggle('hide', !!group.map);
+  entries = await api('/api/data/' + id);
+  renderList(); clearForm();
+  if (group.map) { initMap(); setTimeout(() => pmap.invalidateSize(), 0); }
+}
+
+// ---------- entry list ----------
+function renderList() {
+  $('listTitle').textContent = `${cat.label} (${entries.length})`;
+  const q = $('efilter').value.trim().toLowerCase();
+  const nUnv = entries.filter((e) => e.pin_unverified).length;
+  $('onlyChkRow').classList.toggle('hide', !nUnv && !$('onlyChk').checked);
+  $('onlyChkText').textContent = `Only pins to check (${nUnv})`;
+  const onlyUnv = $('onlyChk').checked;
+  $('elist').innerHTML = entries.map((e, i) => ({ e, i }))
+    .filter(({ e }) => (!q || (e.name + ' ' + (e.subtitle || '')).toLowerCase().includes(q)) && (!onlyUnv || e.pin_unverified))
+    .sort((a, b) => (b.e.score == null) - (a.e.score == null) || b.e.score - a.e.score || a.i - b.i)   // unrated first (to-do), then by score
+    .map(({ e, i }) => `<li data-i="${i}" class="${i === editIdx ? 'sel' : ''}">
+        <span class="sc">${e.score == null ? '—' : Number(e.score).toFixed(1)}</span>
+        <span class="nm"><b>${esc(e.name)}</b><span>${esc(e.subtitle || '')}</span></span>${badge(e)}
+        <button type="button" class="x" title="Delete" data-del="${i}">✕</button></li>`).join('')
+    || '<li class="muted">No entries yet.</li>';
+}
+$('efilter').addEventListener('input', renderList);
+$('onlyChk').addEventListener('change', renderList);
+$('elist').addEventListener('click', async (ev) => {
+  const del = ev.target.closest('[data-del]');
+  if (del) {
+    const i = +del.dataset.del;
+    if (!confirm(`Delete “${entries[i].name}”?`)) return;
+    entries.splice(i, 1);
+    if (editIdx === i) editIdx = null; else if (editIdx > i) editIdx--;
+    await persist(); renderList(); if (editIdx == null) clearForm();
+    return;
+  }
+  const li = ev.target.closest('li[data-i]'); if (!li) return;
+  if (!confirmDiscard()) return;
+  loadForm(+li.dataset.i);
+});
+$('newBtn').onclick = () => { if (confirmDiscard()) clearForm(); };
+$('resetBtn').onclick = () => { if (confirmDiscard()) { editIdx == null ? clearForm() : loadForm(editIdx); } };
+
+async function persist() {
+  await api('/api/data/' + cat.id, { method: 'PUT', body: JSON.stringify(entries) });
+}
+
+// ---------- form ----------
+const F = ['name','score','subtitle','date','price','comment','link','lat','lng','maps_url'];
+function clearForm() {
+  editIdx = null; photos = []; dirty = false; pinUnv = false; $('pin_ok').checked = false;
+  F.forEach((k) => $(k).value = '');
+  $('tags').value = ''; $('gurl').value = ''; $('results').innerHTML = ''; origSub = ''; updateNameWarn();
+  $('date').value = new Date().toISOString().slice(0, 7);      // default: this month
+  $('formTitle').textContent = 'New entry'; $('saveBtn').textContent = 'Add entry';
+  renderPhotos(); syncPin(); renderList(); updateTest(); updatePinUI();
+}
+function loadForm(i) {
+  const e = entries[i]; editIdx = i; dirty = false; pinUnv = !!e.pin_unverified; $('pin_ok').checked = false;
+  F.forEach((k) => $(k).value = e[k] ?? '');
+  $('tags').value = (e.tags || []).join(', ');
+  $('date').value = /^\d{4}-\d{2}/.test(e.date || '') ? e.date.slice(0, 7) : '';
+  $('price').value = e.price ?? '';
+  photos = [...(e.photos || [])];
+  $('gurl').value = ''; $('results').innerHTML = ''; origSub = e.subtitle || ''; updateNameWarn();
+  $('formTitle').textContent = 'Edit: ' + e.name; $('saveBtn').textContent = 'Save changes';
+  renderPhotos(); syncPin(true); renderList(); updateTest(); updatePinUI();
+}
+$('f').addEventListener('input', () => dirty = true);
+
+$('f').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const old = editIdx != null ? entries[editIdx] : {};
+  const e = { ...old };                              // keeps any fields the form doesn't know about
+  const set = (k, v) => (v === '' || v == null || (Array.isArray(v) && !v.length)) ? delete e[k] : (e[k] = v);
+  const num = (id) => $(id).value.trim() === '' ? '' : Number($(id).value);
+  e.name = $('name').value.trim();
+  if ($('score').value === '') delete e.score; else e.score = Number($('score').value);
+  set('subtitle', $('subtitle').value.trim());
+  set('date', $('date').value);
+  set('price', $('price').value === '' ? '' : Number($('price').value));
+  set('comment', $('comment').value.trim());
+  set('tags', $('tags').value.split(',').map((t) => t.trim()).filter(Boolean));
+  set('photos', photos);
+  if (group.map) {
+    set('lat', num('lat')); set('lng', num('lng'));
+    set('maps_url', $('maps_url').value.trim());
+    delete e.link;
+    if (pinUnv && $('pin_ok').checked) delete e.pin_unverified;
+  } else {
+    set('link', $('link').value.trim());
+  }
+  if (group.map && (e.lat == null) !== (e.lng == null)) return toast('Set both latitude and longitude', true);
+  if (editIdx != null) entries[editIdx] = e; else { entries.push(e); editIdx = entries.length - 1; }
+  try { await persist(); } catch (x) { return toast(x.message, true); }
+  dirty = false;
+  toast(`Saved “${e.name}”`);
+  const wasNew = $('saveBtn').textContent === 'Add entry';
+  if (wasNew) clearForm();
+  else {
+    const justRated = old.score == null && e.score != null;
+    let nxt = -1;
+    if (justRated && $('autoNext').checked) for (let k = 1; k <= entries.length; k++) { const j = (editIdx + k) % entries.length; if (entries[j].score == null) { nxt = j; break; } }
+    if (nxt >= 0) { loadForm(nxt); document.querySelector('#elist li.sel')?.scrollIntoView({ block: 'nearest' }); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    else { $('formTitle').textContent = 'Edit: ' + e.name; pinUnv = !!e.pin_unverified; renderList(); updatePinUI(); }
+  }
+});
+
+// ---------- place: Google link, search, pin ----------
+function initMap() {
+  if (pmap) return;
+  pmap = L.map('pmap').setView([48.5, 9.05], 4);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }).addTo(pmap);
+  pmap.on('click', (ev) => { setLatLng(ev.latlng.lat, ev.latlng.lng); dirty = true; markPinOk(); pinMoved(); });
+}
+const r6 = (x) => Math.round(x * 1e6) / 1e6;
+function setLatLng(lat, lng) { $('lat').value = r6(lat); $('lng').value = r6(lng); syncPin(); }
+function syncPin(fly) {
+  if (!pmap) return;
+  const lat = parseFloat($('lat').value), lng = parseFloat($('lng').value);
+  if (pin) { pmap.removeLayer(pin); pin = null; }
+  if (isFinite(lat) && isFinite(lng)) {
+    pin = L.marker([lat, lng]).addTo(pmap);
+    pmap.setView([lat, lng], fly || pmap.getZoom() < 13 ? 15 : pmap.getZoom());
+  }
+}
+['lat', 'lng'].forEach((id) => $(id).addEventListener('change', () => { syncPin(); markPinOk(); pinMoved(); }));
+function updateTest() {
+  const u = $('maps_url').value.trim() ||
+    ($('lat').value && $('lng').value ? `https://www.google.com/maps/search/?api=1&query=${$('lat').value},${$('lng').value}` : '');
+  $('testUrl').href = u || '#'; $('testUrl').style.visibility = u ? 'visible' : 'hidden';
+}
+['maps_url', 'lat', 'lng'].forEach((id) => $(id).addEventListener('input', updateTest));
+
+const normName = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '');
+$('resolveBtn').onclick = async () => {
+  const text = $('gurl').value.trim(); if (!text) return;
+  const c = text.match(/^\(?\s*(-?\d+(?:\.\d+)?)\s*[,;\s]\s*(-?\d+(?:\.\d+)?)\s*\)?$/);       // "41.0123, 28.9876"
+  if (c && Math.abs(+c[1]) <= 90 && Math.abs(+c[2]) <= 180) {
+    setLatLng(+c[1], +c[2]); markPinOk(); pinMoved(); dirty = true; updateTest(); toast('Pin set from coordinates'); return;
+  }
+  if (!/^https?:\/\//i.test(text)) { await doSearch(text); return; }                         // address / place name
+  $('resolveBtn').textContent = '…';
+  try {
+    const r = await api('/api/resolve?url=' + encodeURIComponent(text));
+    const a = normName(r.name), b = normName($('name').value);
+    if (a && b && !a.includes(b.slice(0, 6)) && !b.includes(a.slice(0, 6)) &&
+        !confirm(`That link is for “${r.name}”, but this entry is “${$('name').value}”. Use it anyway?`)) { $('resolveBtn').textContent = 'Go'; return; }
+    if (r.lat == null) toast('Opened the link but found no coordinates; set the pin on the map manually', true);
+    else { setLatLng(r.lat, r.lng); markPinOk(); pinMoved(); toast('Pin set from the link'); }
+    $('maps_url').value = r.maps_url;
+    if (!$('name').value && r.name) { $('name').value = r.name; updateNameWarn(); }
+    dirty = true; updateTest();
+  } catch (x) { toast(x.message, true); }
+  $('resolveBtn').textContent = 'Go';
+};
+$('gurl').addEventListener('keydown', (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); $('resolveBtn').click(); } });
+
+let found = [];
+async function doSearch(q) {
+  $('resolveBtn').textContent = '…';
+  try {
+    found = await api('/api/geocode?q=' + encodeURIComponent(q));
+    $('results').innerHTML = found.length
+      ? found.map((r, i) => `<li data-i="${i}">${esc(r.name)}<small>${esc(r.display)}</small></li>`).join('')
+      : '<li class="muted">No results. Try adding the city.</li>';
+  } catch (x) { toast(x.message, true); }
+  $('resolveBtn').textContent = 'Go';
+}
+$('results').addEventListener('click', (ev) => {
+  const li = ev.target.closest('li[data-i]'); if (!li) return;
+  const r = found[+li.dataset.i], a = r.address || {};
+  setLatLng(r.lat, r.lng); markPinOk(); pinMoved();
+  if (!$('name').value) { $('name').value = r.name; updateNameWarn(); }
+  const city = a.city || a.town || a.village || a.municipality || '';
+  if (!$('subtitle').value && (city || a.country)) $('subtitle').value = [city, a.country].filter(Boolean).join(', ');
+  // Name-based Google Maps search link: lands on the place itself rather than on a bare coordinate
+  if (!$('maps_url').value) $('maps_url').value =
+    'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([r.name, city, a.country].filter(Boolean).join(' '));
+  $('results').innerHTML = ''; dirty = true; updateTest();
+});
+
+// ---------- photos ----------
+const photoSrc = (p) => /^(https?:)?\/\//.test(p) ? p : `/blog/photos/${cat.id}/${p}`;
+function renderPhotos() {
+  $('photos').innerHTML = photos.map((p, i) => `<div class="ph"><img src="${esc(photoSrc(p))}" alt="">
+    <div class="ctl"><button type="button" data-mv="${i}:-1" title="Move left">‹</button>
+    <button type="button" data-rm="${i}" title="Remove">✕</button><button type="button" data-mv="${i}:1" title="Move right">›</button></div></div>`).join('');
+}
+$('photos').addEventListener('click', (ev) => {
+  const rm = ev.target.closest('[data-rm]'), mv = ev.target.closest('[data-mv]');
+  if (rm) photos.splice(+rm.dataset.rm, 1);
+  else if (mv) {
+    const [i, d] = mv.dataset.mv.split(':').map(Number), j = i + d;
+    if (j >= 0 && j < photos.length) [photos[i], photos[j]] = [photos[j], photos[i]];
+  } else return;
+  dirty = true; renderPhotos();
+});
+async function upload(files) {
+  for (const f of files) {
+    try {
+      const r = await api(`/api/photo/${cat.id}?name=${encodeURIComponent(f.name)}`, { method: 'PUT', body: f });
+      photos.push(r.name); dirty = true; renderPhotos();
+    } catch (x) { toast(`${f.name}: ${x.message}`, true); }
+  }
+}
+$('drop').addEventListener('click', () => $('file').click());
+$('file').addEventListener('change', () => { upload([...$('file').files]); $('file').value = ''; });
+['dragover', 'dragenter'].forEach((t) => $('drop').addEventListener(t, (e) => { e.preventDefault(); $('drop').classList.add('over'); }));
+['dragleave', 'drop'].forEach((t) => $('drop').addEventListener(t, (e) => { e.preventDefault(); $('drop').classList.remove('over'); }));
+$('drop').addEventListener('drop', (e) => upload([...e.dataTransfer.files]));
+
+window.addEventListener('beforeunload', (e) => { if (dirty) e.preventDefault(); });
+
+(async () => {
+  await loadGroups();
+  const start = location.hash.slice(1);
+  openCat(GROUPS.some((g) => g.cats.some((c) => c.id === start)) ? start : GROUPS[0].cats[0].id);
+})().catch((x) => toast(x.message, true));
+</script>
+</body>
+</html>

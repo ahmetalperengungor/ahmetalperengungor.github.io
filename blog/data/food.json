@@ -1,35 +1,1493 @@
 [
   {
-    "name": "Sample Café",
-    "subtitle": "Café · Tübingen, Germany",
-    "score": 8.4,
-    "date": "2026-11",
-    "price": 2,
-    "comment": "SAMPLE entry: replace with your own rating. Great flat white, a bit loud at lunch.",
-    "tags": [
-      "coffee",
-      "brunch"
-    ],
-    "lat": 48.5209,
-    "lng": 9.0553,
-    "photos": [
-      "sample-cafe-1.jpg",
-      "sample-cafe-2.jpg",
-      "sample-cafe-3.jpg"
-    ]
+    "name": "Tayfun Kebap",
+    "lat": 48.773154,
+    "lng": 9.1750764,
+    "subtitle": "Stuttgart, Germany",
+    "maps_url": "https://www.google.com/maps/place/Tayfun+Kebap/data=!4m2!3m1!1s0x4799dbe2172ceb7d:0xf9c583b16cab8285",
+    "comment": "Slightly above average yaprak döner in Germany, very convenient location and average prices. Clean and has some spots inside and also outside to sit, overall would recommend.",
+    "score": 7.8,
+    "price": 2
   },
   {
-    "name": "Sample Kebab Place",
-    "subtitle": "Turkish · Stuttgart, Germany",
+    "name": "Micky's Fish & Chips",
+    "lat": 51.516927,
+    "lng": -0.172811,
+    "subtitle": "London, United Kingdom",
+    "maps_url": "https://www.google.com/maps/place/Micky's+Fish+%26+Chips/data=!4m2!3m1!1s0x48761ab304de71b9:0x93b25976dd77a675",
+    "comment": "Possibly the best price performance chippy in London, with a good location near Hyde Park. I liked the cod more than haddock but both were fried well without overpowering oily taste. It is ready in a minute and there are plenty of space to sit. Curry sauce was unexpectedly good, above average tartare and nice gravy, didn't like the mushy peas. Only improvement would be better ventilation but I guess that is how most chippies smell like.",
     "score": 9.2,
-    "date": "2026-10",
-    "price": 1,
-    "comment": "SAMPLE entry: replace with your own rating. Perfect dürüm.",
-    "tags": [
-      "turkish",
-      "street food"
-    ],
-    "lat": 48.7758,
-    "lng": 9.1829
+    "price": 1
+  },
+  {
+    "name": "Gelupo",
+    "lat": 51.51154,
+    "lng": -0.133694,
+    "subtitle": "London, United Kingdom",
+    "maps_url": "https://www.google.com/maps/place/Gelupo/data=!4m2!3m1!1s0x487604d397b8bc6b:0x208f804b1fe29a9f",
+    "comment": "Right at the center, very high quality chocolate flavour. There are multiple options to choose from, however one of the most expensive ice cream I have eaten. Has some space inside to sit. Would recommend trying for the first time, but wouldn't be a regular because of the price point.",
+    "score": 6.5,
+    "price": 4
+  },
+  {
+    "name": "Joy King Lau",
+    "lat": 51.511091,
+    "lng": -0.129571,
+    "subtitle": "London, United Kingdom",
+    "maps_url": "https://www.google.com/maps/place/Joy+King+Lau/data=!4m2!3m1!1s0x487604d273613e39:0xa6de846c868248e1",
+    "comment": "One of the best ambiances I have seen from an Asian restaurant, great for dates and other semi-professional meetings. Taste and price are around average. I bought the 2-person set which was good for trying different proteins but servings weren't very large. Good location (right in the middle of Chinatown) and service was also okay, overall would recommend for the atmosphere.",
+    "score": 7.9
+  },
+  {
+    "name": "Altın Dilim",
+    "lat": 48.136912,
+    "lng": 11.558839,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Alt%C4%B1n+Dilim/data=!4m2!3m1!1s0x479e75f87b9b71fb:0xc00a9c2fe8aaf6b0",
+    "score": 6.6,
+    "price": 3,
+    "comment": "Not a regular döner place, more variety with many different Turkish options. However, it was very crowded and our order took very long. The döner wasn't something special, neither was the Künefe, a bit overpriced for what it offers, would recommend trying out other dishes. Location is convenient and there is enough space inside to sit."
+  },
+  {
+    "name": "Bambushain",
+    "lat": 48.1487,
+    "lng": 11.55937,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Bambushain/data=!4m2!3m1!1s0x479e75e379113025:0x5cea27dc8e5f8462",
+    "comment": "Tasty Vietnamese food with good prices. Interior is very small, but felt clean and nicely decorated, there are some spaces outside as well. There are some better places in Munich for similar food type, but overall would recommend to try out.",
+    "score": 8,
+    "price": 2
+  },
+  {
+    "name": "Turpan Uigurisches Restaurant",
+    "lat": 48.520456,
+    "lng": 9.052278,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Turpan+Uigurisches+Restaurant/data=!4m2!3m1!1s0x4799fb29aafaa269:0xe67198c996b7ee70",
+    "score": 6.6,
+    "price": 3,
+    "comment": "Slightly overpriced for what it offers, but has a nice location and interior. Workers are kind, but had a very long waiting time. Would recommend laghmen over kazan kebap, it is cheaper and tastier (too overpowering cumin and small portion for kazan kebap). Would recommend trying it out."
+  },
+  {
+    "name": "Il Gusto",
+    "lat": 47.994054,
+    "lng": 7.850536,
+    "subtitle": "Freiburg im Breisgau, Germany",
+    "maps_url": "https://www.google.com/maps/place/Il+Gusto/data=!4m2!3m1!1s0x47911c9ed5ec8c17:0x705d708448687a3e",
+    "comment": "Tried out their margarita pizza, regular price is definitely not worth it but had a discount for that day, not the worst for the price (7 euros) but doesn't offer much over frozen pizzas.",
+    "score": 5.3,
+    "price": 2
+  },
+  {
+    "name": "Bäckerei KULT",
+    "lat": 47.558781,
+    "lng": 7.587995,
+    "subtitle": "Basel, Switzerland",
+    "maps_url": "https://www.google.com/maps/place/B%C3%A4ckerei+KULT/data=!4m2!3m1!1s0x4791b90052e3df03:0x6a5ad0815f77e1c9",
+    "comment": "One of the best 2 good 2 go orders I had, good location and nice prices. They had a very novel oniony/leeky pastry would definitely recommend it.",
+    "score": 7.8,
+    "price": 1
+  },
+  {
+    "name": "NUA - Café am Markt Reutlingen",
+    "lat": 48.492182,
+    "lng": 9.211575,
+    "subtitle": "Reutlingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/NUA+-+Caf%C3%A9+am+Markt+Reutlingen/data=!4m2!3m1!1s0x4799f215e0d54dc5:0x840bf966f267943c",
+    "comment": "Very mid icecream at a good location and good price",
+    "score": 5.9,
+    "price": 1
+  },
+  {
+    "name": "Good Morning Saigon - Freiburg",
+    "lat": 47.991168,
+    "lng": 7.848252,
+    "subtitle": "Freiburg im Breisgau, Germany",
+    "maps_url": "https://www.google.com/maps/place/Good+Morning+Saigon+-+Freiburg/data=!4m2!3m1!1s0x47911c9ede3fe21f:0xee5923d5bc0bee50",
+    "comment": "First banh-mi I tried, inside an Asian market so you need to get take-out. Ingredients felt fresh and overall it was tasty, a little overpriced for what it offers but would recommend trying.",
+    "score": 6.7,
+    "price": 3
+  },
+  {
+    "name": "Cafe - Porto Pino",
+    "lat": 48.51966,
+    "lng": 9.05738,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Cafe+-+Porto+Pino/data=!4m2!3m1!1s0x4799fad3ca276af7:0x696c00ac7a775a73",
+    "score": 6,
+    "price": 2,
+    "comment": "Your regular mid german icecream, good location."
+  },
+  {
+    "name": "YUSUF USTA | Tantuni & Köfte",
+    "lat": 48.802748,
+    "lng": 9.217384,
+    "subtitle": "Stuttgart, Germany",
+    "maps_url": "https://www.google.com/maps/place/YUSUF+USTA+%7C+Tantuni+%26+K%C3%B6fte/data=!4m2!3m1!1s0x4799c5000abb9387:0x344b654fa1c8d4e5",
+    "comment": "If you want to eat tantuni not a bad choice and tastes okay, but very oily and makes your stomach a bit upset, not the greatest location. There is enough spaces to sit inside and some outside too, workers were kind and fast.",
+    "score": 6,
+    "price": 2
+  },
+  {
+    "name": "Eiscafe Memo",
+    "lat": 49.000857,
+    "lng": 8.393469,
+    "subtitle": "Karlsruhe, Germany",
+    "maps_url": "https://www.google.com/maps/place/Eiscafe+Memo/data=!4m2!3m1!1s0x4797065d16f7a665:0xca5ce1179729416f",
+    "comment": "fiyat iyi tad orta okok yani mekan da güzel oturma yeri falan"
+  },
+  {
+    "name": "Min Ramen Bar",
+    "lat": 49.010671,
+    "lng": 8.39889,
+    "subtitle": "Karlsruhe, Germany",
+    "maps_url": "https://www.google.com/maps/place/Min+Ramen+Bar/data=!4m2!3m1!1s0x479707e28f8df8cb:0x6c041c10a5155a28",
+    "comment": "şık gayet güzel lezzetli fiyatı okay"
+  },
+  {
+    "name": "Dilgelay - Der Stuttgarter Döner",
+    "lat": 48.789132,
+    "lng": 9.195662,
+    "subtitle": "Stuttgart, Germany",
+    "maps_url": "https://www.google.com/maps/place/Dilgelay+-+Der+Stuttgarter+D%C3%B6ner/data=!4m2!3m1!1s0x4799c4d118e31053:0x7dcf4113ee7dec5a",
+    "comment": "peak"
+  },
+  {
+    "name": "Byron - Cambridge",
+    "lat": 52.208724,
+    "lng": 0.118489,
+    "subtitle": "Cambridge, United Kingdom",
+    "maps_url": "https://www.google.com/maps/place/Byron+-+Cambridge/data=!4m2!3m1!1s0x47d870be43fb2005:0x11dd3bd5ca43b39e",
+    "comment": "goat"
+  },
+  {
+    "name": "Kodawari Ramen (Yokochō)",
+    "lat": 48.85467,
+    "lng": 2.338221,
+    "subtitle": "Paris, France",
+    "maps_url": "https://www.google.com/maps/place/Kodawari+Ramen+(Yokoch%C5%8D)/data=!4m2!3m1!1s0x47e671d8cee50be3:0xe73cffb0381b3105"
+  },
+  {
+    "name": "Wow Pasta",
+    "lat": 45.813112,
+    "lng": 9.081603,
+    "subtitle": "Como, Italy",
+    "maps_url": "https://www.google.com/maps/place/Wow+Pasta/data=!4m2!3m1!1s0x47869d49d34fa465:0x7248257cd7da0ae7",
+    "comment": "konumuna göre gayet iyi fiyat tadı ahım şahım değil ama güzel mekan da güzsl nice"
+  },
+  {
+    "name": "Ciacco",
+    "lat": 45.463834,
+    "lng": 9.186639,
+    "subtitle": "Milan, Italy",
+    "maps_url": "https://www.google.com/maps/place/Ciacco/data=!4m2!3m1!1s0x4786c6ac6232f81f:0x568a1bb05e63a07b",
+    "comment": "baya iyi dondurma"
+  },
+  {
+    "name": "Cesarino",
+    "lat": 45.515653,
+    "lng": 9.230657,
+    "subtitle": "Milan, Italy",
+    "maps_url": "https://www.google.com/maps/place/Cesarino/data=!4m2!3m1!1s0x4786c76c16db2153:0xe65b6bdf26a585d4",
+    "comment": "fiyatı ve konumu baya iui tadı da ok okok",
+    "pin_unverified": true
+  },
+  {
+    "name": "My Friends Pizza",
+    "lat": 46.010565,
+    "lng": 9.283612,
+    "subtitle": "Varenna, Italy",
+    "maps_url": "https://www.google.com/maps/place/My+Friends+Pizza/data=!4m2!3m1!1s0x47841761e51be5ff:0xfde6861695b2ac3",
+    "comment": "italya için mid pizza konum için ok fiyat okok"
+  },
+  {
+    "name": "Bon Bon",
+    "lat": 46.009998,
+    "lng": 9.283184,
+    "subtitle": "Varenna, Italy",
+    "maps_url": "https://www.google.com/maps/place/Bon+Bon/data=!4m2!3m1!1s0x47841713fdbac427:0xe31ab7ff75a429c0",
+    "comment": "lezzetli bir dondurma konuma göre fiyat da fair pistachio en iyisi"
+  },
+  {
+    "name": "Comocafé",
+    "lat": 45.812544,
+    "lng": 9.079588,
+    "subtitle": "Como, Italy",
+    "maps_url": "https://www.google.com/maps/place/Comocaf%C3%A9/data=!4m2!3m1!1s0x47869db47ed9f4a7:0xd83d51e94ed23c9",
+    "comment": "fiyat okay tad okay üstü mekan güzel konum güzel fair rnough"
+  },
+  {
+    "name": "Pasticceria Fuin",
+    "lat": 45.811586,
+    "lng": 9.078632,
+    "subtitle": "Como, Italy",
+    "maps_url": "https://www.google.com/maps/place/Pasticceria+Fuin/data=!4m2!3m1!1s0x47869db36466502d:0x8a6cc22faed6eea7",
+    "comment": "gayet iyi krusan",
+    "pin_unverified": true
+  },
+  {
+    "name": "Caffetteria 800",
+    "lat": 45.809995,
+    "lng": 9.080627,
+    "subtitle": "Como, Italy",
+    "maps_url": "https://www.google.com/maps/place/Caffetteria+800/data=!4m2!3m1!1s0x47869d09074f193f:0xa59a7171dcca6943",
+    "comment": "kahve güzel crosan mid"
+  },
+  {
+    "name": "Il Panino Ingegnoso",
+    "lat": 41.899941,
+    "lng": 12.479234,
+    "subtitle": "Rome, Italy",
+    "maps_url": "https://www.google.com/maps/place/Il+Panino+Ingegnoso/data=!4m2!3m1!1s0x132f60523ddbb5e3:0xd663611d53f400a"
+  },
+  {
+    "name": "Köz Türkisches Restaurant",
+    "lat": 48.80027,
+    "lng": 9.220651,
+    "subtitle": "Stuttgart, Germany",
+    "maps_url": "https://www.google.com/maps/place/K%C3%B6z+T%C3%BCrkisches+Restaurant/data=!4m2!3m1!1s0x4799c519135e40a7:0xfdc7972463f18386",
+    "comment": "baya iyi bir adana güzel tr mekanı önerilir",
+    "pin_unverified": true
+  },
+  {
+    "name": "Pizzeria Da Baffetto",
+    "lat": 41.89843,
+    "lng": 12.470069,
+    "subtitle": "Rome, Italy",
+    "maps_url": "https://www.google.com/maps/place/Pizzeria+Da+Baffetto/data=!4m2!3m1!1s0x132f6045227055b3:0xa8a865b132b31835",
+    "pin_unverified": true
+  },
+  {
+    "name": "IssWas",
+    "lat": 48.521047,
+    "lng": 9.057845,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/IssWas/data=!4m2!3m1!1s0x4799fad300b6aaab:0x56500467e2f9c3b5",
+    "comment": "ortalama üstü bir alman döneri acıkınca yenir"
+  },
+  {
+    "name": "Burgermeister Zoo",
+    "lat": 52.504713,
+    "lng": 13.332075,
+    "subtitle": "Berlin, Germany",
+    "maps_url": "https://www.google.com/maps/place/Burgermeister+Zoo/data=!4m2!3m1!1s0x47a851c03cf6ec27:0xca16cee90c75d0f1",
+    "pin_unverified": true
+  },
+  {
+    "name": "Three.B.pasta",
+    "lat": 51.209047,
+    "lng": 3.222323,
+    "subtitle": "Bruges, Belgium",
+    "maps_url": "https://www.google.com/maps/place/Three.B.pasta/data=!4m2!3m1!1s0x47c3517f8cee7505:0xc406ce44ce03574d",
+    "comment": "tatlı şef, tadı da gayet iyi bir makarna"
+  },
+  {
+    "name": "The Potato Bar",
+    "lat": 51.208398,
+    "lng": 3.222056,
+    "subtitle": "Bruges, Belgium",
+    "maps_url": "https://www.google.com/maps/place/The+Potato+Bar/data=!4m2!3m1!1s0x47c350da80096ca9:0x752c0d00aee3f4c3",
+    "comment": "baya avg altı patates meh yani"
+  },
+  {
+    "name": "That's Toast",
+    "lat": 51.206537,
+    "lng": 3.219329,
+    "subtitle": "Bruges, Belgium",
+    "maps_url": "https://www.google.com/maps/place/That's+Toast/data=!4m2!3m1!1s0x47c350da2f839915:0x3b0c7b8966933880",
+    "comment": "bruggeda like a fairytale or something"
+  },
+  {
+    "name": "Hawaiian Poké Bowl - Korenmarkt",
+    "lat": 51.045006,
+    "lng": 3.65165,
+    "subtitle": "Ghent, Belgium",
+    "maps_url": "https://www.google.com/maps/place/Hawaiian+Pok%C3%A9+Bowl+-+Korenmarkt/data=!4m2!3m1!1s0x47c371f0a71b7715:0xecacdfb2b12c344e",
+    "comment": "tadı ok, atmosferi baya güzel",
+    "pin_unverified": true
+  },
+  {
+    "name": "Australian Home Made Ice Cream",
+    "lat": 51.053074,
+    "lng": 3.722308,
+    "subtitle": "Ghent, Belgium",
+    "maps_url": "https://www.google.com/maps/place/Australian+Home+Made+Ice+Cream/data=!4m2!3m1!1s0x47c37146bd24c02f:0xd285346652fae4d5",
+    "comment": "baya avg altı bir waffle",
+    "pin_unverified": true
+  },
+  {
+    "name": "Restaurant Neapolis",
+    "lat": 51.058757,
+    "lng": 3.724368,
+    "subtitle": "Ghent, Belgium",
+    "maps_url": "https://www.google.com/maps/place/Restaurant+Neapolis/data=!4m2!3m1!1s0x47c371271eb3ce35:0xb56c13141e88358b",
+    "comment": "yediğim en iyi margaritalardan"
+  },
+  {
+    "name": "Fang's Hapje (阿方面馆)",
+    "lat": 51.219674,
+    "lng": 4.420738,
+    "subtitle": "Antwerp, Belgium",
+    "maps_url": "https://www.google.com/maps/place/Fang's+Hapje+(%E9%98%BF%E6%96%B9%E9%9D%A2%E9%A6%86)/data=!4m2!3m1!1s0x47c3f700faf0baef:0x2bed43328e48b808",
+    "comment": "goat 2, aşırı büyük porisyon cok iyi fiyat çok iyi chili oil kral teysze"
+  },
+  {
+    "name": "Beni Falafel",
+    "lat": 51.205469,
+    "lng": 4.418382,
+    "subtitle": "Antwerp, Belgium",
+    "maps_url": "https://www.google.com/maps/place/Beni+Falafel/data=!4m2!3m1!1s0x47c3f71e858a11e7:0xd87cf2a51a854eb3",
+    "comment": "atmosfer ve lezzet çok güzel, favori falafelcilerden"
+  },
+  {
+    "name": "Bun Pho - Vietnamese Cuisine",
+    "lat": 50.935243,
+    "lng": 6.948906,
+    "subtitle": "Cologne, Germany",
+    "maps_url": "https://www.google.com/maps/place/Bun+Pho+-+Vietnamese+Cuisine/data=!4m2!3m1!1s0x47bf25abed8bce43:0x3ad920ae4d5b2a8f",
+    "comment": "otantik hissettirdi ama aşırı iyi de demem"
+  },
+  {
+    "name": "Restaurant Odysseus",
+    "lat": 52.20952,
+    "lng": 7.18926,
+    "subtitle": "Ochtrup, Germany",
+    "maps_url": "https://www.google.com/maps/place/Restaurant+Odysseus/data=!4m2!3m1!1s0x47b839eb1b495509:0xf4887ff04dce1ec0",
+    "comment": "straight up goat",
+    "pin_unverified": true
+  },
+  {
+    "name": "FUYU台灣美食坊",
+    "lat": 51.222747,
+    "lng": 6.790545,
+    "subtitle": "Dusseldorf, Germany",
+    "maps_url": "https://www.google.com/maps/place/FUYU%E5%8F%B0%E7%81%A3%E7%BE%8E%E9%A3%9F%E5%9D%8A/data=!4m2!3m1!1s0x47b8ca3011693033:0xff3f46bbccee9baa",
+    "comment": "agan good but a little pricy, would prefer the other places in düsseldorf tho",
+    "pin_unverified": true
+  },
+  {
+    "name": "Tokyo Ramen Takeichi",
+    "lat": 51.224324,
+    "lng": 6.787326,
+    "subtitle": "Dusseldorf, Germany",
+    "maps_url": "https://www.google.com/maps/place/Tokyo+Ramen+Takeichi/data=!4m2!3m1!1s0x47b8ca252e283b87:0xb0fb97a5baf30ed9",
+    "comment": "yine güzzel bir ramen, fiyhat biraz tuzlu, takumi hafif daha iyiydi"
+  },
+  {
+    "name": "Haus des Döners Duisburg Stadtmitte",
+    "lat": 51.421869,
+    "lng": 6.779314,
+    "subtitle": "Duisburg, Germany",
+    "maps_url": "https://www.google.com/maps/place/Haus+des+D%C3%B6ners+Duisburg+Stadtmitte/data=!4m2!3m1!1s0x47b8bf42336b54b3:0xd4cf39f40b92fc65",
+    "comment": "çok kötü döner, kasiyer arkadaşımı rahat bırakmadığı için 1 yıldız bıraktık ve googlea şikayet edip kaldırttılar",
+    "pin_unverified": true
+  },
+  {
+    "name": "L'Osteria Bonn In der Sürst",
+    "lat": 50.734479,
+    "lng": 7.093091,
+    "subtitle": "Bonn, Germany",
+    "maps_url": "https://www.google.com/maps/place/L'Osteria+Bonn+In+der+S%C3%BCrst/data=!4m2!3m1!1s0x47bee12c45f159cd:0x4236f73abdd9020c",
+    "comment": "baya avg altı ve pahalı pizza, atmosfer ok",
+    "pin_unverified": true
+  },
+  {
+    "name": "Ramen Bar Takezo Köln",
+    "lat": 50.940363,
+    "lng": 6.973627,
+    "subtitle": "Cologne, Germany",
+    "maps_url": "https://www.google.com/maps/place/Ramen+Bar+Takezo+K%C3%B6ln/data=!4m2!3m1!1s0x47bf25c7d6a59fa1:0xdcf47e85c392b00",
+    "comment": "beklentinin altında bir ramen",
+    "pin_unverified": true
+  },
+  {
+    "name": "Takumi",
+    "lat": 51.22361,
+    "lng": 6.7888,
+    "subtitle": "Dusseldorf, Germany",
+    "maps_url": "https://www.google.com/maps/place/Takumi/data=!4m2!3m1!1s0x47b8ca3ab27fb455:0x204e4780c1bd38ea",
+    "comment": "teriyaki ramen çok güzeldi"
+  },
+  {
+    "name": "Big Boost Burger",
+    "lat": 51.51973,
+    "lng": 7.48806,
+    "subtitle": "Dortmund, Germany",
+    "maps_url": "https://www.google.com/maps/place/Big+Boost+Burger/data=!4m2!3m1!1s0x47b9174f482e0865:0x6f69e95e3168df79",
+    "comment": "tadı gayet ok burger, ama asıl olayı dizaynı içi falan yol düşerse kesinlikle gidilmesi gerken bir yer"
+  },
+  {
+    "name": "Mevlana Restaurant Krefeld",
+    "lat": 51.3267967,
+    "lng": 6.5686506,
+    "subtitle": "Krefeld, Germany",
+    "maps_url": "https://www.google.com/maps/place/Mevlana+Restaurant+Krefeld/data=!4m2!3m1!1s0x47b8b1b7b7394edd:0x901017823ce273cb",
+    "comment": "avg alman döner"
+  },
+  {
+    "name": "Antalya Grill Borghorst",
+    "lat": 52.120255,
+    "lng": 7.394808,
+    "subtitle": "Steinfurt, Germany",
+    "maps_url": "https://www.google.com/maps/place/Antalya+Grill+Borghorst/data=!4m2!3m1!1s0x47b84aa53d34487f:0xa1ebc84295678670",
+    "comment": "ortalamanın hafif üstü alman döneri"
+  },
+  {
+    "name": "Cleopatra Gronau",
+    "lat": 52.195375,
+    "lng": 6.988156,
+    "subtitle": "Gronau, Germany",
+    "maps_url": "https://www.google.com/maps/place/Cleopatra+Gronau/data=!4m2!3m1!1s0x47b8157fbadfb30f:0x5227eaa3687c93db",
+    "comment": "ortalama alman döneri gibi",
+    "pin_unverified": true
+  },
+  {
+    "name": "Memo Döner",
+    "lat": 52.23919,
+    "lng": 6.949053,
+    "subtitle": "Enschede, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/Memo+D%C3%B6ner/data=!4m2!3m1!1s0x47b815d4e472b72b:0x8e60037091f0dd26",
+    "comment": "bir baska cok lezzetli yaprak döner masallah",
+    "pin_unverified": true
+  },
+  {
+    "name": "VIP Doener Gronau",
+    "lat": 52.213053,
+    "lng": 7.010286,
+    "subtitle": "Gronau, Germany",
+    "maps_url": "https://www.google.com/maps/place/VIP+Doener+Gronau/data=!4m2!3m1!1s0x47b83f0986c8dfa5:0x74b80571f31fd662",
+    "comment": "baya lezzetli dana yaprak lavaşı da çok güzel kendileri yapıyor"
+  },
+  {
+    "name": "MaSaTi",
+    "lat": 52.21357,
+    "lng": 7.00777,
+    "subtitle": "Gronau, Germany",
+    "maps_url": "https://www.google.com/maps/place/MaSaTi/data=!4m2!3m1!1s0x47b83e233920e8b7:0x98b12bfb7929a5fb",
+    "comment": "porsiyon büyük tadı avg alman dönerinden bir tık daha iyi çünkü kıyma yaprak karışık"
+  },
+  {
+    "name": "Hotbowl Yangguofu Malatang 杨国福麻辣烫",
+    "lat": 51.920938,
+    "lng": 4.483758,
+    "subtitle": "Rotterdam, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/Hotbowl+Yangguofu+Malatang+%E6%9D%A8%E5%9B%BD%E7%A6%8F%E9%BA%BB%E8%BE%A3%E7%83%AB/data=!4m2!3m1!1s0x47c433ba47181607:0x6cc843bf179ea79b",
+    "comment": "konsept güzel ama pahalı lezzet ok",
+    "pin_unverified": true
+  },
+  {
+    "name": "De Burger",
+    "lat": 51.436848,
+    "lng": 5.478766,
+    "subtitle": "Eindhoven, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/De+Burger/data=!4m2!3m1!1s0x47c6d903a178dc37:0x38625cf69bab3359",
+    "comment": "avg gurme burgerci"
+  },
+  {
+    "name": "Eethuis Zeytin",
+    "lat": 52.217019,
+    "lng": 6.889709,
+    "subtitle": "Enschede, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/Eethuis+Zeytin/data=!4m2!3m1!1s0x47b8147657f51861:0xa53cb2fbce560226",
+    "comment": "avg tr lokantası döneri baya kötü adana ve sütlaç ok",
+    "pin_unverified": true
+  },
+  {
+    "name": "Indian summer",
+    "lat": 52.219295,
+    "lng": 6.894603,
+    "subtitle": "Enschede, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/Indian+summer/data=!4m2!3m1!1s0x47b815fbe384f42f:0x52e859e03d3c4c07",
+    "comment": "lezzetli bir chicken massala"
+  },
+  {
+    "name": "HAOHAO",
+    "lat": 52.219125,
+    "lng": 6.897258,
+    "subtitle": "Enschede, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/HAOHAO/data=!4m2!3m1!1s0x47b814722d24c4a7:0xc0b2666011daacfc",
+    "comment": "ok bir wok yemegi"
+  },
+  {
+    "name": "DönerMax",
+    "lat": 52.21982,
+    "lng": 6.895992,
+    "subtitle": "Enschede, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/D%C3%B6nerMax/data=!4m2!3m1!1s0x47b815d79fd99ea1:0x283d54762af460ed",
+    "comment": "cok ucuz fiyat diğer yerlere göre ama baya vasat pis döner"
+  },
+  {
+    "name": "Happy Italy Enschede",
+    "lat": 52.221969,
+    "lng": 6.894193,
+    "subtitle": "Enschede, Netherlands",
+    "maps_url": "https://www.google.com/maps/place/Happy+Italy+Enschede/data=!4m2!3m1!1s0x47b81474830fb075:0x956e3d579c0202e2",
+    "comment": "mid altı chain pizzacı"
+  },
+  {
+    "name": "Le Grand Tigre",
+    "lat": 48.582182,
+    "lng": 7.737342,
+    "subtitle": "Strasbourg, France",
+    "maps_url": "https://www.google.com/maps/place/Le+Grand+Tigre/data=!4m2!3m1!1s0x4796c93d4de6ae5f:0xd9059bb11969c8de",
+    "comment": "atmosfer güzel yemekler cok tutsuz fiyat ok"
+  },
+  {
+    "name": "Flam's",
+    "lat": 48.58311,
+    "lng": 7.753691,
+    "subtitle": "Strasbourg, France",
+    "maps_url": "https://www.google.com/maps/place/Flam's/data=!4m2!3m1!1s0x4796c85408f0611f:0xee58961897d7e59b",
+    "comment": "sınırsız flam lmao"
+  },
+  {
+    "name": "Salam Imbiss Tübingen",
+    "lat": 48.52169,
+    "lng": 9.05733,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Salam+Imbiss+T%C3%BCbingen/data=!4m2!3m1!1s0x4799fad311e78643:0x577f858c1f9e0ddf",
+    "comment": "mid alman dönerinin daha doğulu hali"
+  },
+  {
+    "name": "Eiscafe La Dolce Vita",
+    "lat": 48.519596,
+    "lng": 9.057277,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Eiscafe+La+Dolce+Vita/data=!4m2!3m1!1s0x4799fad3c9740449:0xe65e577f1055d5a5",
+    "comment": "fesleğen limon marjinal",
+    "pin_unverified": true
+  },
+  {
+    "name": "KEBAPSTORE",
+    "lat": 48.539231,
+    "lng": 9.281515,
+    "subtitle": "Metzingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/KEBAPSTORE/data=!4m2!3m1!1s0x4799ed4d58ef59ff:0xf4f76dfb12b88e9",
+    "comment": "cok lezzetli cok pahalı büyük"
+  },
+  {
+    "name": "Keladam's Kebab",
+    "lat": 48.53548,
+    "lng": 9.281334,
+    "subtitle": "Metzingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Keladam's+Kebab/data=!4m2!3m1!1s0x4799ed004c02b1f3:0xa7b3d6829ffe4ced",
+    "comment": "avg alman dönerinden iyi ama cok yzun sğrğyor ve pahalı"
+  },
+  {
+    "name": "Veggie Falafel",
+    "lat": 48.521113,
+    "lng": 9.053715,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Veggie+Falafel/data=!4m2!3m1!1s0x4799fad4611abc9b:0x4d8036df1372f1c4",
+    "comment": "güzel atmosfer lezzetliydi ok",
+    "pin_unverified": true
+  },
+  {
+    "name": "An An",
+    "lat": 48.510826,
+    "lng": 9.076017,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/An+An/data=!4m2!3m1!1s0x4799fbbab7997ecf:0x73bc2ab0b7d61415",
+    "comment": "best pho but pahalı"
+  },
+  {
+    "name": "Lustnauer Imbiss",
+    "lat": 48.530869,
+    "lng": 9.076649,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Lustnauer+Imbiss/data=!4m2!3m1!1s0x4799e5193f8e545f:0x570a0c2a3e911d4f",
+    "comment": "danasını denemek gerek",
+    "pin_unverified": true
+  },
+  {
+    "name": "Kichererbse",
+    "lat": 48.52122,
+    "lng": 9.05566,
+    "subtitle": "Tübingen, Germany",
+    "maps_url": "https://www.google.com/maps/place/Kichererbse/data=!4m2!3m1!1s0x4799fad3788c1e61:0x4baa1776a9df435f",
+    "comment": "lezzetli ucuz iyi calısanlar nice"
+  },
+  {
+    "name": "Mamma Bao - Augustenstraße",
+    "lat": 48.147665,
+    "lng": 11.561762,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Mamma+Bao+-+Augustenstra%C3%9Fe/data=!4m2!3m1!1s0x479e7505fafba5a7:0x4a9ec116b996196c",
+    "comment": "asya mekanları arasında en kötüsü, pahalı ama porsiyon güzel etin ama tad orta"
+  },
+  {
+    "name": "Best Döner & Falafel",
+    "lat": 48.137734,
+    "lng": 11.534767,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Best+D%C3%B6ner+%26+Falafel/data=!4m2!3m1!1s0x479dd8a7e887d621:0x6dbef1c8c880b1a2",
+    "comment": "ekmeği cok güzel kalan avg alman"
+  },
+  {
+    "name": "Restaurant Uncle Chen",
+    "lat": 48.152091,
+    "lng": 11.565046,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Restaurant+Uncle+Chen/data=!4m2!3m1!1s0x479e75194424ace3:0xd508ec0e7a6e547e",
+    "comment": "cok güzel broth da et de"
+  },
+  {
+    "name": "Ionion",
+    "lat": 48.15164,
+    "lng": 11.564705,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Ionion/data=!4m2!3m1!1s0x479e75e6630c2d29:0xd07ace47e1779714",
+    "comment": "best fp tad da gayet ok ekmek cokzel"
+  },
+  {
+    "name": "AN-LAC Restaurant - Vietnamese, Japanese cuisine",
+    "lat": 48.155963,
+    "lng": 11.561411,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/AN-LAC+Restaurant+-+Vietnamese,+Japanese+cuisine/data=!4m2!3m1!1s0x479e758dc72721e7:0x411e1b97c1d22118",
+    "comment": "gayet lezzetli begendim"
+  },
+  {
+    "name": "Kashgar Uyghur Restaurant",
+    "lat": 48.141968,
+    "lng": 11.560687,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Kashgar+Uyghur+Restaurant/data=!4m2!3m1!1s0x479e75fa325aeb0f:0x5636e0680cf20a07",
+    "comment": "lagmen lezzetli, corba orta üstü, temizlik ve fiyat meh, tandır güzel",
+    "pin_unverified": true
+  },
+  {
+    "name": "Royal Healthy Slices",
+    "lat": 48.165255,
+    "lng": 11.573432,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Royal+Healthy+Slices/data=!4m2!3m1!1s0x479e75dba3bf9351:0x6600d6887f157c7f"
+  },
+  {
+    "name": "BENTO YA",
+    "lat": 48.1444402,
+    "lng": 11.5601227,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/BENTO+YA/data=!4m2!3m1!1s0x4109018c655a5ba3:0xdcb59dc3b4a2b2a0"
+  },
+  {
+    "name": "Schloss Bräustüberl Hohenschwangau",
+    "lat": 47.554131,
+    "lng": 10.736942,
+    "subtitle": "Schwangau, Germany",
+    "maps_url": "https://www.google.com/maps/place/Schloss+Br%C3%A4ust%C3%BCberl+Hohenschwangau/data=!4m2!3m1!1s0x479cf648fa19d6d5:0x7e68c0a034fea330",
+    "comment": "güzel gulash ama mid",
+    "pin_unverified": true
+  },
+  {
+    "name": "HANS IM GLÜCK - MÜNCHEN Südwink",
+    "lat": 48.069728,
+    "lng": 11.495259,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/HANS+IM+GL%C3%9CCK+-+M%C3%9CNCHEN+S%C3%BCdwink/data=!4m2!3m1!1s0x479dd95d8305d0f3:0x41f251bffcd46ebe",
+    "comment": "bad",
+    "pin_unverified": true
+  },
+  {
+    "name": "Munich Soup Kitchen",
+    "lat": 48.134742,
+    "lng": 11.576261,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Munich+Soup+Kitchen/data=!4m2!3m1!1s0x479e758a9d1b12ef:0xd1a4ca5fc02eac3b",
+    "pin_unverified": true
+  },
+  {
+    "name": "Wirtshaus Hütt'n",
+    "lat": 49.4567,
+    "lng": 11.07718,
+    "subtitle": "Nuremberg, Germany",
+    "maps_url": "https://www.google.com/maps/place/Wirtshaus+H%C3%BCtt'n/data=!4m2!3m1!1s0x479f57b01e868279:0xf1010e8250c86fb1",
+    "comment": "güzeldi atmosfer falan da",
+    "pin_unverified": true
+  },
+  {
+    "name": "Bombay Indien Grill",
+    "lat": 48.151412,
+    "lng": 11.564575,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Bombay+Indien+Grill/data=!4m2!3m1!1s0x479e75f2c7690fbb:0x6f4772c7383eb332"
+  },
+  {
+    "name": "Kentucky Fried Chicken",
+    "lat": 48.139175,
+    "lng": 11.563313,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Kentucky+Fried+Chicken/data=!4m2!3m1!1s0x479e75f7656ced53:0x4010260b3440a326",
+    "pin_unverified": true
+  },
+  {
+    "name": "McDonald's",
+    "lat": 48.11724,
+    "lng": 11.539662,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/McDonald's/data=!4m2!3m1!1s0x479dd8cab74990f7:0x1c3745c2e29a4107"
+  },
+  {
+    "name": "Wirtshaus am Bavariapark",
+    "lat": 48.131547,
+    "lng": 11.544348,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Wirtshaus+am+Bavariapark/data=!4m2!3m1!1s0x479dd8aceb33dd03:0x50043cab8323620c",
+    "comment": "lezzetli ama pahalı ve küçük"
+  },
+  {
+    "name": "Steinheil 16",
+    "lat": 48.149883,
+    "lng": 11.564018,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Steinheil+16/data=!4m2!3m1!1s0x479e75e5cbc8ff45:0xff72ff3b15a14662",
+    "comment": "baya iyi lunch option",
+    "pin_unverified": true
+  },
+  {
+    "name": "Five Guys",
+    "lat": 48.167882,
+    "lng": 11.624419,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Five+Guys/data=!4m2!3m1!1s0x479e7502fbb7f681:0x3df08ec290b1c3cb",
+    "comment": "five guys",
+    "pin_unverified": true
+  },
+  {
+    "name": "Shawarmery",
+    "lat": 48.095223,
+    "lng": 11.5227,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Shawarmery/data=!4m2!3m1!1s0x479dd9517e0723d5:0xfa785a301982bcbb",
+    "comment": "Avg hellimli shawarma"
+  },
+  {
+    "name": "Sendling's Spezial Kebap House",
+    "lat": 48.09527,
+    "lng": 11.52215,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Sendling's+Spezial+Kebap+House/data=!4m2!3m1!1s0x479dd9292e5a06f7:0x50aa299c4df7ae07",
+    "comment": "Dana eti ortalama alman dönerin üstündeydi, yeşillik koydurmamak gerek"
+  },
+  {
+    "name": "Zitronengras Asia-Bistro",
+    "lat": 48.144588,
+    "lng": 11.560226,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Zitronengras+Asia-Bistro/data=!4m2!3m1!1s0x479e75fb13cd8fdb:0xba3ab21c977cd7c5",
+    "comment": "Cilantro olmasa cok cok iyi",
+    "pin_unverified": true
+  },
+  {
+    "name": "Slurp Nudelbar",
+    "lat": 48.151898,
+    "lng": 11.564899,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Slurp+Nudelbar/data=!4m2!3m1!1s0x479e7594b12e1dc1:0xd333cc394d92d2d7"
+  },
+  {
+    "name": "McDonald's",
+    "lat": 48.08809,
+    "lng": 11.50378,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/McDonald's/data=!4m2!3m1!1s0x479dd93dbe2848c1:0x713cf1cd3807852c"
+  },
+  {
+    "name": "Restaurant Gao",
+    "lat": 48.094112,
+    "lng": 11.50695,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/Restaurant+Gao/data=!4m2!3m1!1s0x479dd9225994e88f:0x2fb94dc64fc02c3b",
+    "comment": "Açık bufe goated"
+  },
+  {
+    "name": "FOOD FACTORY",
+    "lat": 48.093743,
+    "lng": 11.498347,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/FOOD+FACTORY/data=!4m2!3m1!1s0x479dd944dc436a35:0x1543718efd970056",
+    "comment": "Tam olarak avg alman döneri, 9 euro bir tık pahalı boyutu fena değil ama"
+  },
+  {
+    "name": "BAO STREET | Vietnamese Street Food",
+    "lat": 48.094566,
+    "lng": 11.508617,
+    "subtitle": "Munich, Germany",
+    "maps_url": "https://www.google.com/maps/place/BAO+STREET+%7C+Vietnamese+Street+Food/data=!4m2!3m1!1s0x479dd96c183bb489:0x5ee19462fcc4fe49",
+    "comment": "Portakal soslu sebze ortalama sebze yemeği, daha iyi sosla denenmeli"
+  },
+  {
+    "name": "Kroren Restaurant",
+    "lat": 41.017469,
+    "lng": 28.929687,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Kroren+Restaurant/data=!4m2!3m1!1s0x14caba3807b95555:0x23fe150c9b3e64fa"
+  },
+  {
+    "name": "Muà Caddebostan (Muà Gelatieri d'italia)",
+    "lat": 40.967615,
+    "lng": 29.065488,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Mu%C3%A0+Caddebostan+(Mu%C3%A0+Gelatieri+d'italia)/data=!4m2!3m1!1s0x14cac709fb922d8b:0x41866e0f2e153531",
+    "comment": "turist scam cok pahalı orta altı dondurma"
+  },
+  {
+    "name": "Kasabım Döner Caddebostan",
+    "lat": 40.965112,
+    "lng": 29.066828,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Kasab%C4%B1m+D%C3%B6ner+Caddebostan/data=!4m2!3m1!1s0x14cac7c90d7e67f1:0xccecff3d9e4e8db9",
+    "comment": "ortalamanın hafif üstü döner, fiyat da konuma göre çok ekstra pahalı değil"
+  },
+  {
+    "name": "Food Döner & More | Foood",
+    "lat": 38.363766,
+    "lng": 27.257263,
+    "subtitle": "Buca, Izmir, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Food+D%C3%B6ner+%26+More+%7C+Foood/data=!4m2!3m1!1s0x14b963fd22638929:0xd764f65a027ecd25"
+  },
+  {
+    "name": "The Local Grill by Doğan Chef",
+    "lat": 41.039719,
+    "lng": 28.977761,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/The+Local+Grill+by+Do%C4%9Fan+Chef/data=!4m2!3m1!1s0x14cab74f2f299521:0xbecb0dc448ae66fe"
+  },
+  {
+    "name": "Aşkana Mantı ULUS",
+    "lat": 41.069031,
+    "lng": 29.025214,
+    "subtitle": "Beşiktaş, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/A%C5%9Fkana+Mant%C4%B1+ULUS/data=!4m2!3m1!1s0x14cab638d0c7cdf7:0xb19609402d166dcb"
+  },
+  {
+    "name": "Mahir Lokantası",
+    "lat": 41.052856,
+    "lng": 28.987084,
+    "subtitle": "Şişli, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Mahir+Lokantas%C4%B1/data=!4m2!3m1!1s0x14cab711e55eb8cb:0xd89f76d4b565162b"
+  },
+  {
+    "name": "Ferida Cadde",
+    "lat": 40.963617,
+    "lng": 29.075824,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Ferida+Cadde/data=!4m2!3m1!1s0x14cac7b6b9b77681:0x37aaec808f08ef67"
+  },
+  {
+    "name": "Edo Cağ Kebap",
+    "lat": 40.798656,
+    "lng": 29.468483,
+    "subtitle": "Gebze, Kocaeli, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Edo+Ca%C4%9F+Kebap/data=!4m2!3m1!1s0x14cb211e9ec54bed:0x14eccda1d4589532"
+  },
+  {
+    "name": "Tunç Balık Beyoğlu",
+    "lat": 41.034291,
+    "lng": 28.977118,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Tun%C3%A7+Bal%C4%B1k+Beyo%C4%9Flu/data=!4m2!3m1!1s0x14cab76089102ca9:0x81b12bce44b71507",
+    "pin_unverified": true
+  },
+  {
+    "name": "Dürümzade",
+    "lat": 41.035303,
+    "lng": 28.977739,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/D%C3%BCr%C3%BCmzade/data=!4m2!3m1!1s0x14cab760c0e88db5:0xf72e1c39d0073e"
+  },
+  {
+    "name": "Çiğköfteci Ali Usta",
+    "lat": 41.014483,
+    "lng": 28.974921,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/%C3%87i%C4%9Fk%C3%B6fteci+Ali+Usta/data=!4m2!3m1!1s0x14cab9eab9cf9d1d:0xc664c729dc9baf31",
+    "pin_unverified": true
+  },
+  {
+    "name": "Myahxi Dana Etli Ramen",
+    "lat": 41.013699,
+    "lng": 28.903893,
+    "subtitle": "Zeytinburnu, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Myahxi+Dana+Etli+Ramen/data=!4m2!3m1!1s0x14cabb00364c22b3:0x70c9d6dc801cecbc"
+  },
+  {
+    "name": "Karadeniz Döner Asım Usta",
+    "lat": 41.043509,
+    "lng": 29.005881,
+    "subtitle": "Beşiktaş, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Karadeniz+D%C3%B6ner+As%C4%B1m+Usta/data=!4m2!3m1!1s0x14cab7a21841b4df:0x3664b8664055456"
+  },
+  {
+    "name": "Ethem Efendi Breakfast",
+    "lat": 40.971325,
+    "lng": 29.073973,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Ethem+Efendi+Breakfast/data=!4m2!3m1!1s0x14cac75dac2647b1:0x61bc00c5c4aa5062"
+  },
+  {
+    "name": "Kirpi",
+    "lat": 41.001449,
+    "lng": 29.055038,
+    "subtitle": "Üsküdar, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Kirpi/data=!4m2!3m1!1s0x14cac7fa86b00035:0xef0794468c7f2473"
+  },
+  {
+    "name": "Bayramoğlu Döner",
+    "lat": 41.094951,
+    "lng": 29.097644,
+    "subtitle": "Beykoz, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Bayramo%C4%9Flu+D%C3%B6ner/data=!4m2!3m1!1s0x14cacbb419e36903:0x1efbe2e59f28c49a"
+  },
+  {
+    "name": "MehmET kebap ciğer",
+    "lat": 40.763736,
+    "lng": 29.965138,
+    "subtitle": "İzmit, Kocaeli, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/MehmET+kebap+ci%C4%9Fer/data=!4m2!3m1!1s0x14cb4ffadef6b607:0xa1b274eb616b556d"
+  },
+  {
+    "name": "Boshima by Coreganic",
+    "lat": 40.955139,
+    "lng": 29.094646,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Boshima+by+Coreganic/data=!4m2!3m1!1s0x14cac78942976993:0x8d04cfceff53c4a0"
+  },
+  {
+    "name": "Sniff Suadiye",
+    "lat": 40.960005,
+    "lng": 29.089607,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Sniff+Suadiye/data=!4m2!3m1!1s0x14cac77d97adcb63:0x17cdcf423d6ba45a"
+  },
+  {
+    "name": "Moin Moin Pizza",
+    "lat": 40.986553,
+    "lng": 29.031105,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Moin+Moin+Pizza/data=!4m2!3m1!1s0x14cab9d5ddd7220d:0x3e83c5632d10c869"
+  },
+  {
+    "name": "Ficcin Restaurant",
+    "lat": 41.032503,
+    "lng": 28.975709,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Ficcin+Restaurant/data=!4m2!3m1!1s0x14cab75ffbe62c6f:0x666ddddb1f030713",
+    "pin_unverified": true
+  },
+  {
+    "name": "Kılçıksız Balık Karaköy",
+    "lat": 41.021927,
+    "lng": 28.976133,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/K%C4%B1l%C3%A7%C4%B1ks%C4%B1z+Bal%C4%B1k+Karak%C3%B6y/data=!4m2!3m1!1s0x14cab918df73b09f:0x36615f4dcc078474"
+  },
+  {
+    "name": "Tarihi Erzurum Kebapçısı",
+    "lat": 40.856256,
+    "lng": 29.290948,
+    "subtitle": "Pendik, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Tarihi+Erzurum+Kebap%C3%A7%C4%B1s%C4%B1/data=!4m2!3m1!1s0x14cadc68bca83c29:0xe3bf48d40cfa3642"
+  },
+  {
+    "name": "Filo D'olio",
+    "lat": 40.965495,
+    "lng": 29.071328,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Filo+D'olio/data=!4m2!3m1!1s0x14cac7001138ae17:0x79bd25f0ecf9b525"
+  },
+  {
+    "name": "Zula Burger",
+    "lat": 41.002996,
+    "lng": 29.071677,
+    "subtitle": "Üsküdar, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Zula+Burger/data=!4m2!3m1!1s0x14cac7359f024583:0xb99ae11a7448d85d"
+  },
+  {
+    "name": "Vefa Bozacisi",
+    "lat": 41.017267,
+    "lng": 28.958772,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Vefa+Bozacisi/data=!4m2!3m1!1s0x14cab98ca0601535:0x3a89e3f928f8d174"
+  },
+  {
+    "name": "Sevda Gazozcusu",
+    "lat": 41.01533,
+    "lng": 28.958636,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Sevda+Gazozcusu/data=!4m2!3m1!1s0x14cab98b883b3ddf:0xc6e5d98a703ccbd8"
+  },
+  {
+    "name": "Az Cok Thai / Thai Street Food",
+    "lat": 41.032353,
+    "lng": 28.981072,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Az+Cok+Thai+%2F+Thai+Street+Food/data=!4m2!3m1!1s0x14cab7619058ce2d:0x9f2f8a734836c6bd",
+    "pin_unverified": true
+  },
+  {
+    "name": "Sokak Lezzeti Tarihi Balık Dürümcü Mehmet Usta",
+    "lat": 41.024466,
+    "lng": 28.978661,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Sokak+Lezzeti+Tarihi+Bal%C4%B1k+D%C3%BCr%C3%BCmc%C3%BC+Mehmet+Usta/data=!4m2!3m1!1s0x14cab9dda9f1b0fb:0xf35f3649e59f506d",
+    "pin_unverified": true
+  },
+  {
+    "name": "Ayık Çorba Kebap",
+    "lat": 40.989073,
+    "lng": 29.024303,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Ay%C4%B1k+%C3%87orba+Kebap/data=!4m2!3m1!1s0x14cab867a2383169:0x3f50d441cd302560"
+  },
+  {
+    "name": "Ekspres İnegöl Köftecisi",
+    "lat": 40.990305,
+    "lng": 29.023701,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Ekspres+%C4%B0neg%C3%B6l+K%C3%B6ftecisi/data=!4m2!3m1!1s0x14cab867ec230989:0xaf649ca70bb0f88b"
+  },
+  {
+    "name": "Village Coffee + Eatery",
+    "lat": 40.994075,
+    "lng": 29.028895,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Village+Coffee+%2B+Eatery/data=!4m2!3m1!1s0x14cab86eac1d75c3:0xe071c9675ece6435",
+    "pin_unverified": true
+  },
+  {
+    "name": "Sinanın Yeri Et & Mangal",
+    "lat": 40.870068,
+    "lng": 29.335501,
+    "subtitle": "Tuzla, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Sinan%C4%B1n+Yeri+Et+%26+Mangal/data=!4m2!3m1!1s0x14cad95adec4eec5:0x9117f2044d00a157"
+  },
+  {
+    "name": "Kebap Diyarı",
+    "lat": 40.868042,
+    "lng": 29.381727,
+    "subtitle": "Çayırova, Kocaeli, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Kebap+Diyar%C4%B1/data=!4m2!3m1!1s0x14cad8e614bf1a51:0xd85eb8ef68bc4213"
+  },
+  {
+    "name": "Antiochia",
+    "lat": 41.029034,
+    "lng": 28.973914,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Antiochia/data=!4m2!3m1!1s0x14cab9e0dcd98697:0xc915fef4eac14a29"
+  },
+  {
+    "name": "Moda Ercan Döner",
+    "lat": 40.985206,
+    "lng": 29.024657,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Moda+Ercan+D%C3%B6ner/data=!4m2!3m1!1s0x14cab91bc8db37bd:0x8835065f1577046f"
+  },
+  {
+    "name": "Chinese & Sushi Express",
+    "lat": 40.98605,
+    "lng": 29.025233,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Chinese+%26+Sushi+Express/data=!4m2!3m1!1s0x14cab860d3643f87:0xad75c6b7b6fbc25f"
+  },
+  {
+    "name": "Yüksel Uygur Restaurant",
+    "lat": 41.009648,
+    "lng": 28.946685,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Y%C3%BCksel+Uygur+Restaurant/data=!4m2!3m1!1s0x14cabb7a4a77c809:0xaf0eb7a65c2a9069"
+  },
+  {
+    "name": "Beyzade Döner",
+    "lat": 40.891599,
+    "lng": 29.261486,
+    "subtitle": "Pendik, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Beyzade+D%C3%B6ner/data=!4m2!3m1!1s0x14cadb6ecc204bc5:0x3e8657f6a57a7355"
+  },
+  {
+    "name": "Kilci Restaurant",
+    "lat": 40.999773,
+    "lng": 29.180773,
+    "subtitle": "Ümraniye, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Kilci+Restaurant/data=!4m2!3m1!1s0x14cacf0946a2d215:0x70f9862e40c7a48e"
+  },
+  {
+    "name": "Bizim Lokanta",
+    "lat": 40.999691,
+    "lng": 29.208188,
+    "subtitle": "Sancaktepe, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Bizim+Lokanta/data=!4m2!3m1!1s0x14cacffca7177e39:0xec80f75d5704ffe9"
+  },
+  {
+    "name": "Suflör Kadıköy",
+    "lat": 40.989284,
+    "lng": 29.029913,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Sufl%C3%B6r+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab98c7222d6bf:0xda9b6be121c3e1e0"
+  },
+  {
+    "name": "Kayseri Mutfağı World Atlantis Avm",
+    "lat": 40.888336,
+    "lng": 29.284579,
+    "subtitle": "Pendik, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Kayseri+Mutfa%C4%9F%C4%B1+World+Atlantis+Avm/data=!4m2!3m1!1s0x14cadb9932513689:0x6800ecdf4aa8e860"
+  },
+  {
+    "name": "Vertical",
+    "lat": 40.965908,
+    "lng": 29.070968,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Vertical/data=!4m2!3m1!1s0x14cac70b171c0517:0x2f6be1b83029a9d6",
+    "pin_unverified": true
+  },
+  {
+    "name": "Rulo Ezberbozan Lezzetler",
+    "lat": 40.98866,
+    "lng": 29.026184,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Rulo+Ezberbozan+Lezzetler/data=!4m2!3m1!1s0x14cab8665053a68d:0x1eb81bdfb8851dd9"
+  },
+  {
+    "name": "Şile Mersin Tantuni",
+    "lat": 41.173926,
+    "lng": 29.609917,
+    "subtitle": "Şile, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/%C5%9Eile+Mersin+Tantuni/data=!4m2!3m1!1s0x409e32f5be4c4ebf:0xb1acd8d8ba19db48"
+  },
+  {
+    "name": "Vanilya Sile",
+    "lat": 41.171646,
+    "lng": 29.626923,
+    "subtitle": "Şile, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Vanilya+Sile/data=!4m2!3m1!1s0x409e337aee413e71:0xb6c6a5accc48bf53"
+  },
+  {
+    "name": "Ismail Usta Kokoreç",
+    "lat": 40.916607,
+    "lng": 29.304874,
+    "subtitle": "Pendik, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Ismail+Usta+Kokore%C3%A7/data=!4m2!3m1!1s0x14cada391db26427:0x8fc952b324e0fb97"
+  },
+  {
+    "name": "AYUMİ SUSHİ BAR",
+    "lat": 40.972714,
+    "lng": 29.183345,
+    "subtitle": "Maltepe, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/AYUM%C4%B0+SUSH%C4%B0+BAR/data=!4m2!3m1!1s0x14cac58052b1b271:0x1f9120535b910de3"
+  },
+  {
+    "name": "Antephan Künefe Kurtköy",
+    "lat": 40.914985,
+    "lng": 29.302815,
+    "subtitle": "Pendik, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Antephan+K%C3%BCnefe+Kurtk%C3%B6y/data=!4m2!3m1!1s0x14cadb5efb8caca9:0xe4a0bc0195f5d531"
+  },
+  {
+    "name": "TT Tantuni",
+    "lat": 40.874687,
+    "lng": 29.342156,
+    "subtitle": "Tuzla, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/TT+Tantuni/data=!4m2!3m1!1s0x14cad9421c913533:0x828e5fead481d3a6"
+  },
+  {
+    "name": "Dönerci Ali Usta",
+    "lat": 40.920697,
+    "lng": 29.156683,
+    "subtitle": "Maltepe, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/D%C3%B6nerci+Ali+Usta/data=!4m2!3m1!1s0x14cac413df29966b:0x67f0c68c497a09f2"
+  },
+  {
+    "name": "EHDİŞAM KÜNEFE",
+    "lat": 40.941196,
+    "lng": 29.222743,
+    "subtitle": "Kartal, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/EHD%C4%B0%C5%9EAM+K%C3%9CNEFE/data=!4m2!3m1!1s0x14cac5372ddcbe7f:0x67345a5ce786a2b8"
+  },
+  {
+    "name": "-",
+    "lat": 41.043538,
+    "lng": 29.005235,
+    "subtitle": "Beşiktaş, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/-/data=!4m2!3m1!1s0x14cab7a1f5f48747:0x1e098dd54cacde70"
+  },
+  {
+    "name": "Midpoint",
+    "lat": 41.031448,
+    "lng": 28.97596,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Midpoint/data=!4m2!3m1!1s0x14cab9e008f5aeed:0x847914abee075d94"
+  },
+  {
+    "name": "Pizza Circasso",
+    "lat": 41.043645,
+    "lng": 29.009826,
+    "subtitle": "Beşiktaş, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Pizza+Circasso/data=!4m2!3m1!1s0x14cab7a2df7c1d47:0x1c18c163a9b05eb1"
+  },
+  {
+    "name": "Geççi Maslak",
+    "lat": 41.113728,
+    "lng": 29.01882,
+    "subtitle": "Sarıyer, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Ge%C3%A7%C3%A7i+Maslak/data=!4m2!3m1!1s0x14cab5f3f1f69357:0xcb01b215a67c22d7"
+  },
+  {
+    "name": "Beşiktaş Zeytindalı Kahvaltı",
+    "lat": 41.043554,
+    "lng": 29.002946,
+    "subtitle": "Beşiktaş, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Be%C5%9Fikta%C5%9F+Zeytindal%C4%B1+Kahvalt%C4%B1/data=!4m2!3m1!1s0x14cab7a1d0cfa4e3:0xf670f905d4bbfba8"
+  },
+  {
+    "name": "Swivel Cafe & Bakery",
+    "lat": 40.990398,
+    "lng": 29.024714,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Swivel+Cafe+%26+Bakery/data=!4m2!3m1!1s0x14cab93a33f1e299:0x9c20fd47a879b89d"
+  },
+  {
+    "name": "Asuman Moda",
+    "lat": 40.983705,
+    "lng": 29.026518,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Asuman+Moda/data=!4m2!3m1!1s0x14cab86108de955f:0xe4d33df65916b71f"
+  },
+  {
+    "name": "Lacolli Tiramisu",
+    "lat": 40.984649,
+    "lng": 29.023773,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Lacolli+Tiramisu/data=!4m2!3m1!1s0x14cab912c9a7eecf:0x190fb1b06d252254"
+  },
+  {
+    "name": "Moda da Nata",
+    "lat": 40.985954,
+    "lng": 29.027313,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Moda+da+Nata/data=!4m2!3m1!1s0x14cab9b60159f7a3:0x8669fea19bb0c628"
+  },
+  {
+    "name": "Say Cheese",
+    "lat": 40.98596,
+    "lng": 29.027111,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Say+Cheese/data=!4m2!3m1!1s0x14cab929b6d392f3:0x8af4eaac444967d7"
+  },
+  {
+    "name": "Morn",
+    "lat": 40.983797,
+    "lng": 29.033333,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Morn/data=!4m2!3m1!1s0x14cab94fd2ec80c7:0xf703806dea35c255"
+  },
+  {
+    "name": "Tatar Salim",
+    "lat": 40.989498,
+    "lng": 29.024416,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Tatar+Salim/data=!4m2!3m1!1s0x14cab867bc394145:0xf1e4b12c689f9c6a"
+  },
+  {
+    "name": "KROREN RESTAURANT LEVENT",
+    "lat": 41.080065,
+    "lng": 29.008837,
+    "subtitle": "Şişli, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/KROREN+RESTAURANT+LEVENT/data=!4m2!3m1!1s0x14cab7929b25a625:0x9f1e7b07c0a9bf38"
+  },
+  {
+    "name": "Kadıköy Midyecisi",
+    "lat": 40.988021,
+    "lng": 29.02418,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Kad%C4%B1k%C3%B6y+Midyecisi/data=!4m2!3m1!1s0x14cab9de75f25501:0x3ed5ed4707b7f2be"
+  },
+  {
+    "name": "Konoha Suadiye",
+    "lat": 40.956102,
+    "lng": 29.088203,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Konoha+Suadiye/data=!4m2!3m1!1s0x14cac7bba327b161:0x35e5799342f74ac7"
+  },
+  {
+    "name": "Konoha Akaretler",
+    "lat": 41.038335,
+    "lng": 29.00856,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Konoha+Akaretler/data=!4m2!3m1!1s0x14cab799a22f19ff:0x42f499c6d1bba6f"
+  },
+  {
+    "name": "Konoha",
+    "lat": 40.998729,
+    "lng": 29.039267,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Konoha/data=!4m2!3m1!1s0x14cab80949a20e91:0xf2012787c787352"
+  },
+  {
+    "name": "Kimyon Kadıköy",
+    "lat": 40.98675,
+    "lng": 29.02677,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Kimyon+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cad06877f41663:0x3521c8fc32bcf708"
+  },
+  {
+    "name": "Cm Noodle",
+    "lat": 40.988963,
+    "lng": 29.027327,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Cm+Noodle/data=!4m2!3m1!1s0x14cab9eeff667023:0x1ea40458ada24151"
+  },
+  {
+    "name": "Burrito Shop Kadıköy",
+    "lat": 40.988292,
+    "lng": 29.026668,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Burrito+Shop+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9be0929fefd:0x6e92beec64ffec27"
+  },
+  {
+    "name": "Kebo Kadıköy",
+    "lat": 40.990066,
+    "lng": 29.022674,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Kebo+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9d446622819:0x9ae169bd190a5be"
+  },
+  {
+    "name": "1971Döner",
+    "lat": 40.988339,
+    "lng": 29.028326,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/1971D%C3%B6ner/data=!4m2!3m1!1s0x14cab9024ac2de13:0x5e3c2255c32388da"
+  },
+  {
+    "name": "tiramio tiramisu",
+    "lat": 40.985274,
+    "lng": 29.02606,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/tiramio+tiramisu/data=!4m2!3m1!1s0x14cab9a3206a8595:0x19d2f176faa61545"
+  },
+  {
+    "name": "Kızıl Sakal Sandviç",
+    "lat": 40.987288,
+    "lng": 29.027317,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/K%C4%B1z%C4%B1l+Sakal+Sandvi%C3%A7/data=!4m2!3m1!1s0x14cab94eb0629d87:0x6885505ae1d47eb0"
+  },
+  {
+    "name": "Kızılkayalar Kadıköy",
+    "lat": 40.990508,
+    "lng": 29.024365,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/K%C4%B1z%C4%B1lkayalar+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab867dcaa822f:0x2744a611036ff09"
+  },
+  {
+    "name": "COLD NERON",
+    "lat": 40.988231,
+    "lng": 29.028067,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/COLD+NERON/data=!4m2!3m1!1s0x14cab9d44b8c4029:0xc0f23b4ce2c76266"
+  },
+  {
+    "name": "Sayla Manti",
+    "lat": 40.988763,
+    "lng": 29.024954,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Sayla+Manti/data=!4m2!3m1!1s0x14cab867a8bd08f5:0x2d1b71cbc4adf4d8"
+  },
+  {
+    "name": "Sliceguy Pizza",
+    "lat": 40.986504,
+    "lng": 29.026709,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Sliceguy+Pizza/data=!4m2!3m1!1s0x14cab9723a023f4b:0xd8db29fb427230db"
+  },
+  {
+    "name": "Paitan Ramen and Gyoza House",
+    "lat": 40.995133,
+    "lng": 29.030155,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Paitan+Ramen+and+Gyoza+House/data=!4m2!3m1!1s0x14cab93782d6d739:0xac51f8d2c2db0999"
+  },
+  {
+    "name": "2Bites",
+    "lat": 40.985392,
+    "lng": 29.025775,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/2Bites/data=!4m2!3m1!1s0x14cab9c86e0c1df7:0x9248478cff091c21"
+  },
+  {
+    "name": "Magnus Handmade Burgers",
+    "lat": 40.988831,
+    "lng": 29.027609,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Magnus+Handmade+Burgers/data=!4m2!3m1!1s0x14cab982ed32ef03:0x1f2c24cef7f770b9"
+  },
+  {
+    "name": "Basta! Street Food Bar",
+    "lat": 40.989222,
+    "lng": 29.02688,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Basta!+Street+Food+Bar/data=!4m2!3m1!1s0x14cab8663f76a41d:0xa306aea5a27ed1df"
+  },
+  {
+    "name": "Betro Burger Kadıköy",
+    "lat": 41.021148,
+    "lng": 28.973658,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "pin_unverified": true,
+    "maps_url": "https://www.google.com/maps/place/Betro+Burger+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9e9acb2f707:0x806d0be4a6d6390d"
+  },
+  {
+    "name": "Miso Ramen Moda",
+    "lat": 40.984092,
+    "lng": 29.02941,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Miso+Ramen+Moda/data=!4m2!3m1!1s0x14cab944f8ac53a1:0x9c0cd3249dd85151"
+  },
+  {
+    "name": "Ümran",
+    "lat": 40.978164,
+    "lng": 29.070849,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/%C3%9Cmran/data=!4m2!3m1!1s0x14cac771e93e4e35:0xc934bfe7f4fd3212"
+  },
+  {
+    "name": "frunch",
+    "lat": 40.985011,
+    "lng": 29.026685,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/frunch/data=!4m2!3m1!1s0x14cab9ef502cee89:0x8fe62a056f4437b5"
+  },
+  {
+    "name": "Vico Sandwiches & More",
+    "lat": 40.981006,
+    "lng": 29.023311,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Vico+Sandwiches+%26+More/data=!4m2!3m1!1s0x14cab9c9a5315fef:0xa3a615ef65716365"
+  },
+  {
+    "name": "Bubada Club Sandwiches & More",
+    "lat": 40.98463,
+    "lng": 29.026971,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Bubada+Club+Sandwiches+%26+More/data=!4m2!3m1!1s0x14cab8613fa396a9:0xb509bf3e4bd5189f"
   }
 ]

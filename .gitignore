@@ -1,2 +1,6 @@
 /temp
 .DS_Store
+/local-editor/.*.json
+/local-editor/__pycache__/
+/*.csv
+/Screenshot*.png

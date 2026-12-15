@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Eiffel Tower",
+    "subtitle": "Paris, France",
+    "score": 7.6,
+    "date": "2024-06",
+    "price": 2,
+    "comment": "SAMPLE entry: replace with your own rating. Better to look at than to climb.",
+    "tags": [
+      "landmark"
+    ],
+    "lat": 48.8584,
+    "lng": 2.2945
+  }
+]

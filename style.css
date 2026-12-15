@@ -1,21 +1,13 @@
-/* Colors: change --accent to change the link color across the whole site. */
+/* Colors: the dark "forest" scheme from my presentation template (same as the blog), always dark.
+   Change --accent to change the link color across the whole site. */
 :root {
-  --bg: #ffffff;
-  --text: #1f2328;
-  --muted: #5f6b76;
-  --accent: #1a5fb4;
-  --border: #e3e6ea;
-}
-
-/* Automatic dark mode, following the visitor's system setting. */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #15181c;
-    --text: #e6e8eb;
-    --muted: #9aa4ae;
-    --accent: #78aeff;
-    --border: #2c3138;
-  }
+  color-scheme: dark;
+  --bg: #2F3932;        /* presentation "Dark 2"  */
+  --text: #FCF6EB;      /* presentation "Light 2" */
+  --muted: #aab5ac;
+  --accent: #F5C0A9;    /* presentation "Accent 2" (peach) */
+  --border: #475249;
+  --img-filter: brightness(0.93);   /* tones down the white PDF previews on the dark background */
 }
 
 * { box-sizing: border-box; }
@@ -92,6 +84,7 @@ ul { list-style: none; padding: 0; margin: 0; }
   width: 100%;
   border: 1px solid var(--border);
   border-radius: 4px;
+  filter: var(--img-filter);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
@@ -124,8 +117,29 @@ footer {
   font-size: 0.85rem;
 }
 
+/* Floating "Blog" button, bottom-right corner. Uses the blog's forest-green colours in both light and dark mode;
+   the round badge is the blog's 10.0 score colour. */
+.blog-fab {
+  position: fixed; right: 18px; bottom: 18px; z-index: 50;
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 7px 18px 7px 7px; border-radius: 999px;
+  background: #2F3932; color: #F5C0A9; font-weight: 600;
+  border: 1.5px solid #475249; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.blog-fab:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4); }
+.blog-fab-dot {
+  width: 34px; height: 34px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 0.78rem; font-weight: 700;
+  background: linear-gradient(135deg, hsl(228, 58%, 28%), hsl(282, 50%, 36%));
+}
+@media print { .blog-fab { display: none; } }
+
 /* Phones */
 @media (max-width: 600px) {
+  .blog-fab { right: 12px; bottom: 12px; padding: 5px 14px 5px 5px; gap: 8px; font-size: 0.92rem; }
+  .blog-fab-dot { width: 30px; height: 30px; font-size: 0.7rem; }
   .container { padding-top: 32px; }
   .profile { flex-direction: column; text-align: center; gap: 16px; }
   .links { justify-content: center; }

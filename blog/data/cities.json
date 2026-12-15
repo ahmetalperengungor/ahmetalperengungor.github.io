@@ -1,0 +1,8 @@
+[
+  {"name": "Tübingen", "subtitle": "Baden-Württemberg, Germany", "score": 9.0, "date": "2025-10",
+   "comment": "SAMPLE entry: replace with your own rating. Colourful riverside old town, very student-y.", "tags": ["old town", "river"],
+   "lat": 48.5216, "lng": 9.0576},
+  {"name": "Barcelona", "subtitle": "Catalonia, Spain", "score": 8.7, "date": "2026-05",
+   "comment": "SAMPLE entry: replace with your own rating. Beach and architecture in one trip.", "tags": ["coast", "architecture"],
+   "lat": 41.3874, "lng": 2.1686}
+]

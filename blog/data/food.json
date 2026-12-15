@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Sample Café",
+    "subtitle": "Café · Tübingen, Germany",
+    "score": 8.4,
+    "date": "2026-11",
+    "price": 2,
+    "comment": "SAMPLE entry: replace with your own rating. Great flat white, a bit loud at lunch.",
+    "tags": [
+      "coffee",
+      "brunch"
+    ],
+    "lat": 48.5209,
+    "lng": 9.0553,
+    "photos": [
+      "sample-cafe-1.jpg",
+      "sample-cafe-2.jpg",
+      "sample-cafe-3.jpg"
+    ]
+  },
+  {
+    "name": "Sample Kebab Place",
+    "subtitle": "Turkish · Stuttgart, Germany",
+    "score": 9.2,
+    "date": "2026-10",
+    "price": 1,
+    "comment": "SAMPLE entry: replace with your own rating. Perfect dürüm.",
+    "tags": [
+      "turkish",
+      "street food"
+    ],
+    "lat": 48.7758,
+    "lng": 9.1829
+  }
+]

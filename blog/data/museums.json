@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Louvre",
+    "subtitle": "Paris, France",
+    "score": 8.1,
+    "date": "2024-06",
+    "price": 2,
+    "comment": "SAMPLE entry: replace with your own rating. Huge: pick a wing and skip the Mona Lisa queue.",
+    "tags": [
+      "art"
+    ],
+    "lat": 48.8606,
+    "lng": 2.3376
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Sample Gruyère",
+    "subtitle": "Switzerland",
+    "score": 8.8,
+    "date": "2026-09",
+    "price": 2,
+    "comment": "SAMPLE entry: replace with your own rating. Nutty, long finish.",
+    "tags": [
+      "hard",
+      "cow"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Cologne Cathedral",
+    "subtitle": "Cologne, Germany",
+    "score": 9.5,
+    "date": "2025-03",
+    "comment": "SAMPLE entry: replace with your own rating. Climb the tower if you can.",
+    "tags": [
+      "gothic"
+    ],
+    "lat": 50.9413,
+    "lng": 6.9583
+  },
+  {
+    "name": "Sagrada Família",
+    "subtitle": "Barcelona, Spain",
+    "score": 9.8,
+    "date": "2026-05",
+    "price": 3,
+    "comment": "SAMPLE entry: replace with your own rating. Book tickets ahead.",
+    "tags": [
+      "gaudí"
+    ],
+    "lat": 41.4036,
+    "lng": 2.1744
+  }
+]

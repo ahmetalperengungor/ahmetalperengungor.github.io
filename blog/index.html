@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog · Ahmet Alperen Güngör</title>
+  <meta name="description" content="My personal ratings of places, tastes and media.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="blog.css">
+  <!-- Leaflet + OpenStreetMap: interactive map, no API key needed -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+<body>
+  <main class="container wide">
+
+    <h1 class="sr-only">Blog</h1>
+
+    <!-- Top bar: Back button + category pills (pills are filled in by blog.js from the GROUPS list) -->
+    <div class="topbar">
+      <a class="back" href="../">← Back</a>
+      <nav id="nav" aria-label="Categories"></nav>
+    </div>
+
+    <section id="view" aria-live="polite">
+      <div class="view-title">
+        <h2><span class="orn" aria-hidden="true">✦</span><span id="view-title"></span><span class="orn" aria-hidden="true">✦</span></h2>
+        <div id="view-meta" class="tmeta"></div>
+      </div>
+      <div id="map" hidden></div>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Filter by name, place, tag or comment…" aria-label="Filter">
+        <select id="sort" aria-label="Sort">
+          <option value="score">Highest score</option>
+          <option value="date">Newest</option>
+          <option value="name">Name (A–Z)</option>
+        </select>
+        <span id="count" class="muted"></span>
+      </div>
+      <ul id="list" class="items"></ul>
+    </section>
+
+    <footer>
+      Maps © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors ·
+      Scores are personal opinions.
+    </footer>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="blog.js"></script>
+</body>
+</html>

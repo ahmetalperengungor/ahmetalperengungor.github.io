@@ -104,8 +104,8 @@
         <div class="muted" style="margin-top:4px">Click the map to move the pin.</div>
         <label class="chk hide" id="pinOkRow"><input type="checkbox" id="pin_ok"> Pin is correct (removes the “unverified” badge on save)</label>
         <div class="row">
-          <div><label for="lat">Latitude</label><input id="lat" inputmode="decimal"></div>
-          <div><label for="lng">Longitude</label><input id="lng" inputmode="decimal"></div>
+          <div><label for="lat">Latitude *</label><input id="lat" inputmode="decimal"></div>
+          <div><label for="lng">Longitude *</label><input id="lng" inputmode="decimal"></div>
         </div>
         <label for="maps_url">Google Maps URL used for the “Google Maps ↗” link <a id="testUrl" href="#" target="_blank" class="muted">test ↗</a></label>
         <input id="maps_url" placeholder="filled automatically; empty = built from coordinates">
@@ -114,14 +114,14 @@
       <div class="row" style="grid-template-columns: 2fr 1fr">
         <div><label for="name">Name *</label><input id="name" required>
           <div id="nameWarn" class="hide" style="color:var(--accent);font-size:.82rem;margin-top:3px">Google has no name for this place (it is literally “-”): type its real name.</div></div>
-        <div><label for="score">Score (0–10) <span title="Leave empty = unrated: kept here but hidden on the site">· empty = unrated</span></label><input id="score" type="number" min="0" max="10" step="0.1"></div>
+        <div><label for="score">Score (0–10) *</label><input id="score" type="number" min="0" max="10" step="0.1" required></div>
       </div>
       <label for="subtitle">Subtitle (city, brand, author, cuisine …)</label>
       <input id="subtitle">
-      <div class="row">
-        <div><label for="date">Date</label><input id="date" type="month" placeholder="YYYY-MM" pattern="\d{4}-\d{2}" title="Year-month, e.g. 2026-12"></div>
-        <div><label for="price">Price level</label>
+      <div class="row" style="grid-template-columns: 1fr 2fr">
+        <div><label for="price"><span id="priceLbl">Price level</span></label>
           <select id="price"><option value="">—</option><option value="1">1 · €</option><option value="2">2 · €€</option><option value="3">3 · €€€</option><option value="4">4 · €€€€</option></select></div>
+        <div></div>
       </div>
       <label for="comment">Comment</label>
       <textarea id="comment"></textarea>
@@ -223,6 +223,9 @@ async function openCat(id) {
   $('previewLink').href = '/blog/#' + id;
   $('placeBox').classList.toggle('hide', !group.map);
   $('linkRow').classList.toggle('hide', !!group.map);
+  // required: score always; price + pin location for the Google-Maps categories
+  ['price', 'lat', 'lng'].forEach((k) => $(k).required = !!group.map);
+  $('priceLbl').textContent = group.map ? 'Price level *' : 'Price level';
   entries = await api('/api/data/' + id);
   renderList(); clearForm();
   if (group.map) { initMap(); setTimeout(() => pmap.invalidateSize(), 0); }
@@ -269,12 +272,11 @@ async function persist() {
 }
 
 // ---------- form ----------
-const F = ['name','score','subtitle','date','price','comment','link','lat','lng','maps_url'];
+const F = ['name','score','subtitle','price','comment','link','lat','lng','maps_url'];
 function clearForm() {
   editIdx = null; photos = []; dirty = false; pinUnv = false; $('pin_ok').checked = false;
   F.forEach((k) => $(k).value = '');
   $('tags').value = ''; $('gurl').value = ''; $('results').innerHTML = ''; origSub = ''; updateNameWarn();
-  $('date').value = new Date().toISOString().slice(0, 7);      // default: this month
   $('formTitle').textContent = 'New entry'; $('saveBtn').textContent = 'Add entry';
   renderPhotos(); syncPin(); renderList(); updateTest(); updatePinUI();
 }
@@ -282,7 +284,6 @@ function loadForm(i) {
   const e = entries[i]; editIdx = i; dirty = false; pinUnv = !!e.pin_unverified; $('pin_ok').checked = false;
   F.forEach((k) => $(k).value = e[k] ?? '');
   $('tags').value = (e.tags || []).join(', ');
-  $('date').value = /^\d{4}-\d{2}/.test(e.date || '') ? e.date.slice(0, 7) : '';
   $('price').value = e.price ?? '';
   photos = [...(e.photos || [])];
   $('gurl').value = ''; $('results').innerHTML = ''; origSub = e.subtitle || ''; updateNameWarn();
@@ -300,7 +301,6 @@ $('f').addEventListener('submit', async (ev) => {
   e.name = $('name').value.trim();
   if ($('score').value === '') delete e.score; else e.score = Number($('score').value);
   set('subtitle', $('subtitle').value.trim());
-  set('date', $('date').value);
   set('price', $('price').value === '' ? '' : Number($('price').value));
   set('comment', $('comment').value.trim());
   set('tags', $('tags').value.split(',').map((t) => t.trim()).filter(Boolean));

@@ -115,16 +115,6 @@ function scoreColor(s, angle = 135) {
 const mapsUrl = (e) => e.maps_url ||
   `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}`;
 
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-// "2026-10" or "2026-10-14" -> "Oct 2026", "2026" -> "2026" (the day is never shown)
-function fmtDate(d) {
-  const m = String(d ?? '').match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/);
-  if (!m) return String(d ?? '');
-  const [, y, mo] = m;
-  if (!mo) return y;
-  return `${MONTHS[+mo - 1] || mo} ${y}`;
-}
-
 // Price level 1 (cheap) to 4 (most expensive). Accepts 1-4, "3", or legacy "€€€" strings.
 function priceLevel(p) {
   if (p == null || p === '') return 0;
@@ -159,7 +149,6 @@ function cardHTML(e, isMap) {
   const price = priceLevel(e.price);
   const facts = [];
   if (price)   facts.push(priceHTML(price));
-  if (e.date)  facts.push(`<span>${esc(fmtDate(e.date))}</span>`);
   if (e.link)  facts.push(`<a href="${esc(e.link)}" target="_blank" rel="noopener">Link ↗</a>`);
 
   const tags = e.tags?.length ? `<p class="tags">${e.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</p>` : '';
@@ -205,7 +194,6 @@ function visibleEntries() {
     [e.name, e.subtitle, e.comment, ...(e.tags || [])].join(' ').toLowerCase().includes(q));
   const by = {
     score: (a, b) => b.score - a.score,
-    date:  (a, b) => String(b.date || '').localeCompare(String(a.date || '')),
     name:  (a, b) => a.name.localeCompare(b.name),
   }[sort];
   return list.sort(by);

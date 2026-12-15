@@ -6,7 +6,7 @@
     "subtitle": "Stuttgart, Germany",
     "maps_url": "https://www.google.com/maps/place/Tayfun+Kebap/data=!4m2!3m1!1s0x4799dbe2172ceb7d:0xf9c583b16cab8285",
     "comment": "Slightly above average yaprak döner in Germany, very convenient location and average prices. Clean and has some spots inside and also outside to sit, overall would recommend.",
-    "score": 7.8,
+    "score": 7.7,
     "price": 2
   },
   {
@@ -36,7 +36,8 @@
     "subtitle": "London, United Kingdom",
     "maps_url": "https://www.google.com/maps/place/Joy+King+Lau/data=!4m2!3m1!1s0x487604d273613e39:0xa6de846c868248e1",
     "comment": "One of the best ambiances I have seen from an Asian restaurant, great for dates and other semi-professional meetings. Taste and price are around average. I bought the 2-person set which was good for trying different proteins but servings weren't very large. Good location (right in the middle of Chinatown) and service was also okay, overall would recommend for the atmosphere.",
-    "score": 7.9
+    "score": 7.9,
+    "price": 3
   },
   {
     "name": "Altın Dilim",
@@ -75,7 +76,7 @@
     "subtitle": "Freiburg im Breisgau, Germany",
     "maps_url": "https://www.google.com/maps/place/Il+Gusto/data=!4m2!3m1!1s0x47911c9ed5ec8c17:0x705d708448687a3e",
     "comment": "Tried out their margarita pizza, regular price is definitely not worth it but had a discount for that day, not the worst for the price (7 euros) but doesn't offer much over frozen pizzas.",
-    "score": 5.3,
+    "score": 5,
     "price": 2
   },
   {
@@ -134,7 +135,9 @@
     "lng": 8.393469,
     "subtitle": "Karlsruhe, Germany",
     "maps_url": "https://www.google.com/maps/place/Eiscafe+Memo/data=!4m2!3m1!1s0x4797065d16f7a665:0xca5ce1179729416f",
-    "comment": "fiyat iyi tad orta okok yani mekan da güzel oturma yeri falan"
+    "comment": "Good price, slightly above average taste for German ice cream standards, has a cozy place outside to sit and relax, overall would recommend.",
+    "score": 6.5,
+    "price": 1
   },
   {
     "name": "Min Ramen Bar",
@@ -142,7 +145,9 @@
     "lng": 8.39889,
     "subtitle": "Karlsruhe, Germany",
     "maps_url": "https://www.google.com/maps/place/Min+Ramen+Bar/data=!4m2!3m1!1s0x479707e28f8df8cb:0x6c041c10a5155a28",
-    "comment": "şık gayet güzel lezzetli fiyatı okay"
+    "comment": "Has a nice atmosphere, clean and at a good location, service was relatively fast. One of the best looking foods (2 types of ramen we ordered), taste and price is around average, would recommend for dates.",
+    "score": 8.1,
+    "price": 2
   },
   {
     "name": "Dilgelay - Der Stuttgarter Döner",
@@ -150,7 +155,9 @@
     "lng": 9.195662,
     "subtitle": "Stuttgart, Germany",
     "maps_url": "https://www.google.com/maps/place/Dilgelay+-+Der+Stuttgarter+D%C3%B6ner/data=!4m2!3m1!1s0x4799c4d118e31053:0x7dcf4113ee7dec5a",
-    "comment": "peak"
+    "comment": "The best döner place I tried so far in southern Germany. High quality yaprak döner (only on weekends), has enough space inside, vegetables are very fresh and bread/yufka is handmade. And most importantly they offer Turkish tea to enjoy after your meal, but desserts weren't the best. %100 recommend.",
+    "score": 9.3,
+    "price": 2
   },
   {
     "name": "Byron - Cambridge",
@@ -158,14 +165,19 @@
     "lng": 0.118489,
     "subtitle": "Cambridge, United Kingdom",
     "maps_url": "https://www.google.com/maps/place/Byron+-+Cambridge/data=!4m2!3m1!1s0x47d870be43fb2005:0x11dd3bd5ca43b39e",
-    "comment": "goat"
+    "comment": "Quite possibly the best service I have received (was there July 2026, both male and (especially) female server were very helpful and kind), quick and tasty burger at a very good price (even has student discount), nice and large interior, very central location.",
+    "score": 9.4,
+    "price": 1
   },
   {
     "name": "Kodawari Ramen (Yokochō)",
     "lat": 48.85467,
     "lng": 2.338221,
     "subtitle": "Paris, France",
-    "maps_url": "https://www.google.com/maps/place/Kodawari+Ramen+(Yokoch%C5%8D)/data=!4m2!3m1!1s0x47e671d8cee50be3:0xe73cffb0381b3105"
+    "maps_url": "https://www.google.com/maps/place/Kodawari+Ramen+(Yokoch%C5%8D)/data=!4m2!3m1!1s0x47e671d8cee50be3:0xe73cffb0381b3105",
+    "score": 7.8,
+    "price": 3,
+    "comment": "Very popular spot so had to make reservation and wait, interior was cramped but had an authentic feeling. Ramens were tasty, a little pricey but would overall recommend giving it a try. My Parisian friend recommended their other branch inside fish market so want to try that as well."
   },
   {
     "name": "Wow Pasta",
@@ -173,7 +185,9 @@
     "lng": 9.081603,
     "subtitle": "Como, Italy",
     "maps_url": "https://www.google.com/maps/place/Wow+Pasta/data=!4m2!3m1!1s0x47869d49d34fa465:0x7248257cd7da0ae7",
-    "comment": "konumuna göre gayet iyi fiyat tadı ahım şahım değil ama güzel mekan da güzsl nice"
+    "comment": "Central location and good exterior seating, ambiance is suitable for a date. Not the greatest pasta in the world but pretty okay pricing given its location.",
+    "score": 7,
+    "price": 2
   },
   {
     "name": "Ciacco",
@@ -181,16 +195,19 @@
     "lng": 9.186639,
     "subtitle": "Milan, Italy",
     "maps_url": "https://www.google.com/maps/place/Ciacco/data=!4m2!3m1!1s0x4786c6ac6232f81f:0x568a1bb05e63a07b",
-    "comment": "baya iyi dondurma"
+    "comment": "Very tasty, good location, ideal to grab and eat in front of duomo.",
+    "score": 7.5,
+    "price": 2
   },
   {
     "name": "Cesarino",
-    "lat": 45.515653,
-    "lng": 9.230657,
+    "lat": 45.464531,
+    "lng": 9.193651,
     "subtitle": "Milan, Italy",
     "maps_url": "https://www.google.com/maps/place/Cesarino/data=!4m2!3m1!1s0x4786c76c16db2153:0xe65b6bdf26a585d4",
-    "comment": "fiyatı ve konumu baya iui tadı da ok okok",
-    "pin_unverified": true
+    "comment": "Right next to duomo, actually very tasty sandwich the bread was very fresh with high quality ingredients and nice atmosphere, prices are okay too would recommend.",
+    "score": 8,
+    "price": 2
   },
   {
     "name": "My Friends Pizza",
@@ -198,7 +215,9 @@
     "lng": 9.283612,
     "subtitle": "Varenna, Italy",
     "maps_url": "https://www.google.com/maps/place/My+Friends+Pizza/data=!4m2!3m1!1s0x47841761e51be5ff:0xfde6861695b2ac3",
-    "comment": "italya için mid pizza konum için ok fiyat okok"
+    "comment": "I guess the only place at Varenna with reasonable price, not the best tasting pizza in Italy but you get what you paid for, no place to sit nearby.",
+    "score": 6,
+    "price": 1
   },
   {
     "name": "Bon Bon",
@@ -206,7 +225,9 @@
     "lng": 9.283184,
     "subtitle": "Varenna, Italy",
     "maps_url": "https://www.google.com/maps/place/Bon+Bon/data=!4m2!3m1!1s0x47841713fdbac427:0xe31ab7ff75a429c0",
-    "comment": "lezzetli bir dondurma konuma göre fiyat da fair pistachio en iyisi"
+    "comment": "Tasty ice cream, pistachio flavour was very solid, overall would recommend for Varenna.",
+    "score": 6.8,
+    "price": 2
   },
   {
     "name": "Comocafé",
@@ -214,16 +235,19 @@
     "lng": 9.079588,
     "subtitle": "Como, Italy",
     "maps_url": "https://www.google.com/maps/place/Comocaf%C3%A9/data=!4m2!3m1!1s0x47869db47ed9f4a7:0xd83d51e94ed23c9",
-    "comment": "fiyat okay tad okay üstü mekan güzel konum güzel fair rnough"
+    "comment": "Very good location and atmosphere, not expensive given the location and the taste is around average, would recommend for Como.",
+    "score": 7.2,
+    "price": 2
   },
   {
     "name": "Pasticceria Fuin",
-    "lat": 45.811586,
-    "lng": 9.078632,
-    "subtitle": "Como, Italy",
+    "lat": 45.647431,
+    "lng": 9.053947,
+    "subtitle": "Rovello Porro, Italy",
     "maps_url": "https://www.google.com/maps/place/Pasticceria+Fuin/data=!4m2!3m1!1s0x47869db36466502d:0x8a6cc22faed6eea7",
-    "comment": "gayet iyi krusan",
-    "pin_unverified": true
+    "comment": "One of the best pistachio croissants we tried, very tasty and fresh in the morning, also good coffee. Take it and eat right next to lake Como",
+    "score": 8.5,
+    "price": 2
   },
   {
     "name": "Caffetteria 800",
@@ -231,31 +255,39 @@
     "lng": 9.080627,
     "subtitle": "Como, Italy",
     "maps_url": "https://www.google.com/maps/place/Caffetteria+800/data=!4m2!3m1!1s0x47869d09074f193f:0xa59a7171dcca6943",
-    "comment": "kahve güzel crosan mid"
+    "comment": "Nice coffee, below average croissant, again a good location to just grab and eat next to lake Como",
+    "score": 6.5,
+    "price": 2
   },
   {
     "name": "Il Panino Ingegnoso",
     "lat": 41.899941,
     "lng": 12.479234,
     "subtitle": "Rome, Italy",
-    "maps_url": "https://www.google.com/maps/place/Il+Panino+Ingegnoso/data=!4m2!3m1!1s0x132f60523ddbb5e3:0xd663611d53f400a"
+    "maps_url": "https://www.google.com/maps/place/Il+Panino+Ingegnoso/data=!4m2!3m1!1s0x132f60523ddbb5e3:0xd663611d53f400a",
+    "score": 6.6,
+    "price": 2,
+    "comment": "Nice ingredients, but nothing too crazy and a little bit crowded, there are probably better options in Rome."
   },
   {
     "name": "Köz Türkisches Restaurant",
-    "lat": 48.80027,
-    "lng": 9.220651,
+    "lat": 48.800285,
+    "lng": 9.220519,
     "subtitle": "Stuttgart, Germany",
     "maps_url": "https://www.google.com/maps/place/K%C3%B6z+T%C3%BCrkisches+Restaurant/data=!4m2!3m1!1s0x4799c519135e40a7:0xfdc7972463f18386",
-    "comment": "baya iyi bir adana güzel tr mekanı önerilir",
-    "pin_unverified": true
+    "comment": "Very authentic and tasty Adana kebap, not easy to find places that actually directly cook on top of \"Köz\", large and fresh interior, a little pricey but overall definitely worth it.",
+    "score": 8.2,
+    "price": 3
   },
   {
     "name": "Pizzeria Da Baffetto",
-    "lat": 41.89843,
-    "lng": 12.470069,
+    "lat": 41.898305,
+    "lng": 12.470351,
     "subtitle": "Rome, Italy",
     "maps_url": "https://www.google.com/maps/place/Pizzeria+Da+Baffetto/data=!4m2!3m1!1s0x132f6045227055b3:0xa8a865b132b31835",
-    "pin_unverified": true
+    "score": 6.6,
+    "price": 3,
+    "comment": "Very old and authentic place, however very long lines and pizza is not bad but not worth the long line, nice places to sit inside and outside. If there is no line, worth trying."
   },
   {
     "name": "IssWas",
@@ -263,15 +295,19 @@
     "lng": 9.057845,
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/IssWas/data=!4m2!3m1!1s0x4799fad300b6aaab:0x56500467e2f9c3b5",
-    "comment": "ortalama üstü bir alman döneri acıkınca yenir"
+    "comment": "Your average German döner place, not the worst but there are definitely better places out there, atmosphere is not the greatest, vegetables were fresh.",
+    "score": 6,
+    "price": 2
   },
   {
     "name": "Burgermeister Zoo",
-    "lat": 52.504713,
-    "lng": 13.332075,
+    "lat": 52.504902,
+    "lng": 13.331738,
     "subtitle": "Berlin, Germany",
     "maps_url": "https://www.google.com/maps/place/Burgermeister+Zoo/data=!4m2!3m1!1s0x47a851c03cf6ec27:0xca16cee90c75d0f1",
-    "pin_unverified": true
+    "score": 6.5,
+    "price": 1,
+    "comment": "Very good price for what it offers, not the greatest burger out there but wouldn't disappoint. Central location with not much space to sit, good potatoes."
   },
   {
     "name": "Three.B.pasta",
@@ -279,7 +315,9 @@
     "lng": 3.222323,
     "subtitle": "Bruges, Belgium",
     "maps_url": "https://www.google.com/maps/place/Three.B.pasta/data=!4m2!3m1!1s0x47c3517f8cee7505:0xc406ce44ce03574d",
-    "comment": "tatlı şef, tadı da gayet iyi bir makarna"
+    "comment": "A cute small place for takeout pasta, ideal to eat at the town square. Chef is well accomplished and a pretty cool guy, pasta was also tasty but a little bit small portions for its price",
+    "score": 7.6,
+    "price": 3
   },
   {
     "name": "The Potato Bar",
@@ -287,7 +325,9 @@
     "lng": 3.222056,
     "subtitle": "Bruges, Belgium",
     "maps_url": "https://www.google.com/maps/place/The+Potato+Bar/data=!4m2!3m1!1s0x47c350da80096ca9:0x752c0d00aee3f4c3",
-    "comment": "baya avg altı patates meh yani"
+    "comment": "Below average, not worth given all the better options we have tried before",
+    "score": 4.8,
+    "price": 3
   },
   {
     "name": "That's Toast",
@@ -295,25 +335,29 @@
     "lng": 3.219329,
     "subtitle": "Bruges, Belgium",
     "maps_url": "https://www.google.com/maps/place/That's+Toast/data=!4m2!3m1!1s0x47c350da2f839915:0x3b0c7b8966933880",
-    "comment": "bruggeda like a fairytale or something"
+    "comment": "Incredible atmosphere in the garden, \"its like a fairytale or something\". Ideal place to take insta photos of food and ambiance, downsides are you need to wait in line for a while, and prices are slightly above average but overall would definitely recommend",
+    "score": 8.3,
+    "price": 3
   },
   {
     "name": "Hawaiian Poké Bowl - Korenmarkt",
-    "lat": 51.045006,
-    "lng": 3.65165,
+    "lat": 51.05439,
+    "lng": 3.722273,
     "subtitle": "Ghent, Belgium",
     "maps_url": "https://www.google.com/maps/place/Hawaiian+Pok%C3%A9+Bowl+-+Korenmarkt/data=!4m2!3m1!1s0x47c371f0a71b7715:0xecacdfb2b12c344e",
-    "comment": "tadı ok, atmosferi baya güzel",
-    "pin_unverified": true
+    "comment": "Average taste and slightly above average price, but in a very central location and interior design is spacious and fresh",
+    "score": 6.8,
+    "price": 3
   },
   {
     "name": "Australian Home Made Ice Cream",
-    "lat": 51.053074,
-    "lng": 3.722308,
+    "lat": 51.053081,
+    "lng": 3.722341,
     "subtitle": "Ghent, Belgium",
     "maps_url": "https://www.google.com/maps/place/Australian+Home+Made+Ice+Cream/data=!4m2!3m1!1s0x47c37146bd24c02f:0xd285346652fae4d5",
-    "comment": "baya avg altı bir waffle",
-    "pin_unverified": true
+    "comment": "Just a below average takeout waffle place, there are way better places for that city",
+    "score": 4.6,
+    "price": 3
   },
   {
     "name": "Restaurant Neapolis",
@@ -321,7 +365,9 @@
     "lng": 3.724368,
     "subtitle": "Ghent, Belgium",
     "maps_url": "https://www.google.com/maps/place/Restaurant+Neapolis/data=!4m2!3m1!1s0x47c371271eb3ce35:0xb56c13141e88358b",
-    "comment": "yediğim en iyi margaritalardan"
+    "comment": "Weirdly probably the best Neapolitan pizza I have eaten in Europe, my another friend ate at a different pizzeria in Ghent and said the same even though we both tried it in Italy as well. Maybe there is something special about Neapolitan pizzerias at Ghent lol, overall price and ambiance was also good, would definitely recommend",
+    "score": 9.2,
+    "price": 2
   },
   {
     "name": "Fang's Hapje (阿方面馆)",
@@ -329,7 +375,9 @@
     "lng": 4.420738,
     "subtitle": "Antwerp, Belgium",
     "maps_url": "https://www.google.com/maps/place/Fang's+Hapje+(%E9%98%BF%E6%96%B9%E9%9D%A2%E9%A6%86)/data=!4m2!3m1!1s0x47c3f700faf0baef:0x2bed43328e48b808",
-    "comment": "goat 2, aşırı büyük porisyon cok iyi fiyat çok iyi chili oil kral teysze"
+    "comment": "Largest portion of beef in a soup I have eaten probably, very cheap random hole in the wall inside Chinatown. We were supposed to go to another place but it was fully booked so we randomly entered here and it was the best decision of that trip. Best chili oil/sauce I have eaten in an Asian restaurant too. I am not sure how consistent they are but would change my trip to go eat there again.\n\ngoat 2, aşırı büyük porisyon cok iyi fiyat çok iyi chili oil kral teysze",
+    "score": 9.7,
+    "price": 1
   },
   {
     "name": "Beni Falafel",
@@ -337,15 +385,9 @@
     "lng": 4.418382,
     "subtitle": "Antwerp, Belgium",
     "maps_url": "https://www.google.com/maps/place/Beni+Falafel/data=!4m2!3m1!1s0x47c3f71e858a11e7:0xd87cf2a51a854eb3",
-    "comment": "atmosfer ve lezzet çok güzel, favori falafelcilerden"
-  },
-  {
-    "name": "Bun Pho - Vietnamese Cuisine",
-    "lat": 50.935243,
-    "lng": 6.948906,
-    "subtitle": "Cologne, Germany",
-    "maps_url": "https://www.google.com/maps/place/Bun+Pho+-+Vietnamese+Cuisine/data=!4m2!3m1!1s0x47bf25abed8bce43:0x3ad920ae4d5b2a8f",
-    "comment": "otantik hissettirdi ama aşırı iyi de demem"
+    "comment": "Probably the best falafel I have eaten, atmosphere is very fresh and soft too. Slightly above average pricing but would definitely recommend trying it out.",
+    "score": 8.6,
+    "price": 3
   },
   {
     "name": "Restaurant Odysseus",
@@ -353,8 +395,9 @@
     "lng": 7.18926,
     "subtitle": "Ochtrup, Germany",
     "maps_url": "https://www.google.com/maps/place/Restaurant+Odysseus/data=!4m2!3m1!1s0x47b839eb1b495509:0xf4887ff04dce1ec0",
-    "comment": "straight up goat",
-    "pin_unverified": true
+    "comment": "My favourite place in Europe so far, everything about it is close to perfect. Their shared platter comes with multiple different meat variations with candle heat below and all of them are great. I don't like pork and prefer to avoid mostly, but their pork gyro that they lay at the bottom is the tastiest I have tried, and as a Turkish competitive yaprak döner taster would recommend it. Their open bar has the freshest greens, orange and olives I found in Europe that come from Greece and they serve small Ouzo shots to cleanse the palate. The owner Niko is a very cool guy and welcomed us each time, interior is very spacious and fresh with outdoor seating options in a cool little square. I went there regularly during my exchange at Enschede (2024 summer), wish I could continue eating there.",
+    "score": 10,
+    "price": 1
   },
   {
     "name": "FUYU台灣美食坊",
@@ -362,8 +405,9 @@
     "lng": 6.790545,
     "subtitle": "Dusseldorf, Germany",
     "maps_url": "https://www.google.com/maps/place/FUYU%E5%8F%B0%E7%81%A3%E7%BE%8E%E9%A3%9F%E5%9D%8A/data=!4m2!3m1!1s0x47b8ca3011693033:0xff3f46bbccee9baa",
-    "comment": "agan good but a little pricy, would prefer the other places in düsseldorf tho",
-    "pin_unverified": true
+    "comment": "Definitely above average in terms of taste, but slightly pricy - similar to most other places in little Tokyo",
+    "score": 6,
+    "price": 3
   },
   {
     "name": "Tokyo Ramen Takeichi",
@@ -371,34 +415,39 @@
     "lng": 6.787326,
     "subtitle": "Dusseldorf, Germany",
     "maps_url": "https://www.google.com/maps/place/Tokyo+Ramen+Takeichi/data=!4m2!3m1!1s0x47b8ca252e283b87:0xb0fb97a5baf30ed9",
-    "comment": "yine güzzel bir ramen, fiyhat biraz tuzlu, takumi hafif daha iyiydi"
+    "comment": "Again slightly above average taste, a little pricey and similar to most other places in little Tokyo. If there is no line, worth trying.",
+    "score": 6,
+    "price": 3
   },
   {
     "name": "Haus des Döners Duisburg Stadtmitte",
-    "lat": 51.421869,
-    "lng": 6.779314,
+    "lat": 51.431145,
+    "lng": 6.767205,
     "subtitle": "Duisburg, Germany",
     "maps_url": "https://www.google.com/maps/place/Haus+des+D%C3%B6ners+Duisburg+Stadtmitte/data=!4m2!3m1!1s0x47b8bf42336b54b3:0xd4cf39f40b92fc65",
-    "comment": "çok kötü döner, kasiyer arkadaşımı rahat bırakmadığı için 1 yıldız bıraktık ve googlea şikayet edip kaldırttılar",
-    "pin_unverified": true
+    "comment": "Bad meat, bad vegetables and bad ambiance. They remove bad comments to have high ratings. The cashier disturbed a female friend in the group. Nothing positive about the place, worst score here by far.",
+    "score": 2,
+    "price": 2
   },
   {
     "name": "L'Osteria Bonn In der Sürst",
-    "lat": 50.734479,
-    "lng": 7.093091,
+    "lat": 50.733262,
+    "lng": 7.098414,
     "subtitle": "Bonn, Germany",
     "maps_url": "https://www.google.com/maps/place/L'Osteria+Bonn+In+der+S%C3%BCrst/data=!4m2!3m1!1s0x47bee12c45f159cd:0x4236f73abdd9020c",
-    "comment": "baya avg altı ve pahalı pizza, atmosfer ok",
-    "pin_unverified": true
+    "comment": "Expensive, not tasty but good location and good atmosphere, wouldn't go again",
+    "score": 5.2,
+    "price": 3
   },
   {
     "name": "Ramen Bar Takezo Köln",
-    "lat": 50.940363,
-    "lng": 6.973627,
+    "lat": 50.933385,
+    "lng": 6.959467,
     "subtitle": "Cologne, Germany",
     "maps_url": "https://www.google.com/maps/place/Ramen+Bar+Takezo+K%C3%B6ln/data=!4m2!3m1!1s0x47bf25c7d6a59fa1:0xdcf47e85c392b00",
-    "comment": "beklentinin altında bir ramen",
-    "pin_unverified": true
+    "comment": "I had high expectations but disappointed a little bit. Not the worst out there but not good either, there are definitely many other better options.",
+    "score": 5.8,
+    "price": 3
   },
   {
     "name": "Takumi",
@@ -406,7 +455,9 @@
     "lng": 6.7888,
     "subtitle": "Dusseldorf, Germany",
     "maps_url": "https://www.google.com/maps/place/Takumi/data=!4m2!3m1!1s0x47b8ca3ab27fb455:0x204e4780c1bd38ea",
-    "comment": "teriyaki ramen çok güzeldi"
+    "comment": "Best place I have tried in little Tokyo, their teriyaki ramen is very tasty with a creamy broth, would be the first place in little Tokyo to recommend",
+    "score": 7.9,
+    "price": 3
   },
   {
     "name": "Big Boost Burger",
@@ -414,7 +465,9 @@
     "lng": 7.48806,
     "subtitle": "Dortmund, Germany",
     "maps_url": "https://www.google.com/maps/place/Big+Boost+Burger/data=!4m2!3m1!1s0x47b9174f482e0865:0x6f69e95e3168df79",
-    "comment": "tadı gayet ok burger, ama asıl olayı dizaynı içi falan yol düşerse kesinlikle gidilmesi gerken bir yer"
+    "comment": "Once in a lifetime kind of place, it feels more like a car gallery instead of a burger place and burgers were tasty too. If anyone is around that area would definitely recommend them to change their trip to include here, especially if they like cars.",
+    "score": 9.4,
+    "price": 3
   },
   {
     "name": "Mevlana Restaurant Krefeld",
@@ -422,7 +475,9 @@
     "lng": 6.5686506,
     "subtitle": "Krefeld, Germany",
     "maps_url": "https://www.google.com/maps/place/Mevlana+Restaurant+Krefeld/data=!4m2!3m1!1s0x47b8b1b7b7394edd:0x901017823ce273cb",
-    "comment": "avg alman döner"
+    "comment": "Very average german döner, just a quick grab if you are hungry, nothing too significantly positive or negative about it",
+    "score": 5.7,
+    "price": 1
   },
   {
     "name": "Antalya Grill Borghorst",
@@ -430,25 +485,29 @@
     "lng": 7.394808,
     "subtitle": "Steinfurt, Germany",
     "maps_url": "https://www.google.com/maps/place/Antalya+Grill+Borghorst/data=!4m2!3m1!1s0x47b84aa53d34487f:0xa1ebc84295678670",
-    "comment": "ortalamanın hafif üstü alman döneri"
+    "comment": "Slightly above average german döner because of it's yufka, the owner asked me to find him a Dutch girlfriend lmao, nothing too significant in terms of taste or quality.",
+    "score": 6.1,
+    "price": 2
   },
   {
     "name": "Cleopatra Gronau",
-    "lat": 52.195375,
-    "lng": 6.988156,
+    "lat": 52.214143,
+    "lng": 6.99365,
     "subtitle": "Gronau, Germany",
     "maps_url": "https://www.google.com/maps/place/Cleopatra+Gronau/data=!4m2!3m1!1s0x47b8157fbadfb30f:0x5227eaa3687c93db",
-    "comment": "ortalama alman döneri gibi",
-    "pin_unverified": true
+    "comment": "Average german döner, but the problem is there are 2 very good and 1 above average döner places close to it for some reason, so wouldn't recommend going there",
+    "score": 6,
+    "price": 2
   },
   {
     "name": "Memo Döner",
-    "lat": 52.23919,
-    "lng": 6.949053,
-    "subtitle": "Enschede, Netherlands",
+    "lat": 52.215389,
+    "lng": 6.98331,
+    "subtitle": "Gronau, Germany",
     "maps_url": "https://www.google.com/maps/place/Memo+D%C3%B6ner/data=!4m2!3m1!1s0x47b815d4e472b72b:0x8e60037091f0dd26",
-    "comment": "bir baska cok lezzetli yaprak döner masallah",
-    "pin_unverified": true
+    "comment": "Maybe the tastiest yaprak döner I have tried in Europe, their meat is very close to top tier Turkish places. Only downsides are its slightly expensive and not much place to sit and there is nothing close by so a bit out of nowhere, and the rest of the ingredients & bread is around average.",
+    "score": 9.1,
+    "price": 3
   },
   {
     "name": "VIP Doener Gronau",
@@ -456,7 +515,9 @@
     "lng": 7.010286,
     "subtitle": "Gronau, Germany",
     "maps_url": "https://www.google.com/maps/place/VIP+Doener+Gronau/data=!4m2!3m1!1s0x47b83f0986c8dfa5:0x74b80571f31fd662",
-    "comment": "baya lezzetli dana yaprak lavaşı da çok güzel kendileri yapıyor"
+    "comment": "Very tasty yaprak döner at a reasonable price. Their yufka is also one of the best I tried with fresh ingredients. But again for some reason close by there is one more place with very good yaprak döner, I wonder why this random town has such good yaprak döner places. Brought my korean friends here a lot and they liked too.",
+    "score": 9.2,
+    "price": 2
   },
   {
     "name": "MaSaTi",
@@ -464,16 +525,19 @@
     "lng": 7.00777,
     "subtitle": "Gronau, Germany",
     "maps_url": "https://www.google.com/maps/place/MaSaTi/data=!4m2!3m1!1s0x47b83e233920e8b7:0x98b12bfb7929a5fb",
-    "comment": "porsiyon büyük tadı avg alman dönerinden bir tık daha iyi çünkü kıyma yaprak karışık"
+    "comment": "Very good portion and slightly above average german döner (minced meat + yaprak döner mix) and the atmosphere is good compared to other places. But the issue is there is 2 really good yaprak döner places nearby, so wouldn't be my first recommendation.",
+    "score": 6.8,
+    "price": 2
   },
   {
     "name": "Hotbowl Yangguofu Malatang 杨国福麻辣烫",
-    "lat": 51.920938,
-    "lng": 4.483758,
+    "lat": 51.919974,
+    "lng": 4.487506,
     "subtitle": "Rotterdam, Netherlands",
     "maps_url": "https://www.google.com/maps/place/Hotbowl+Yangguofu+Malatang+%E6%9D%A8%E5%9B%BD%E7%A6%8F%E9%BA%BB%E8%BE%A3%E7%83%AB/data=!4m2!3m1!1s0x47c433ba47181607:0x6cc843bf179ea79b",
-    "comment": "konsept güzel ama pahalı lezzet ok",
-    "pin_unverified": true
+    "comment": "Nice concept where you fill your plate and weight it at the end to pay. Not bad tastewise but pretty expensive. Would recommend to someone to try this if they haven't, but wouldn't go again myself.",
+    "score": 5.8,
+    "price": 4
   },
   {
     "name": "De Burger",
@@ -481,16 +545,19 @@
     "lng": 5.478766,
     "subtitle": "Eindhoven, Netherlands",
     "maps_url": "https://www.google.com/maps/place/De+Burger/data=!4m2!3m1!1s0x47c6d903a178dc37:0x38625cf69bab3359",
-    "comment": "avg gurme burgerci"
+    "comment": "Cool gourmet burger place. It has a nice atmosphere and a tasty burger with slightly above average prices, nothing significant to note.",
+    "score": 7,
+    "price": 3
   },
   {
     "name": "Eethuis Zeytin",
-    "lat": 52.217019,
-    "lng": 6.889709,
+    "lat": 52.21704,
+    "lng": 6.889653,
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/Eethuis+Zeytin/data=!4m2!3m1!1s0x47b8147657f51861:0xa53cb2fbce560226",
-    "comment": "avg tr lokantası döneri baya kötü adana ve sütlaç ok",
-    "pin_unverified": true
+    "comment": "An average Turkish place for Netherlands, their döner is bad but rest of the kebap-like items are okay. Not bad to try for the first time, but wouldn't be a regular there.",
+    "score": 6,
+    "price": 3
   },
   {
     "name": "Indian summer",
@@ -498,7 +565,9 @@
     "lng": 6.894603,
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/Indian+summer/data=!4m2!3m1!1s0x47b815fbe384f42f:0x52e859e03d3c4c07",
-    "comment": "lezzetli bir chicken massala"
+    "comment": "Very tasty chicken massala, slightly overpriced and a heavy air inside but compared to other Indian places I have tried in Europe I would recommend here",
+    "score": 7.4,
+    "price": 3
   },
   {
     "name": "HAOHAO",
@@ -506,7 +575,9 @@
     "lng": 6.897258,
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/HAOHAO/data=!4m2!3m1!1s0x47b814722d24c4a7:0xc0b2666011daacfc",
-    "comment": "ok bir wok yemegi"
+    "comment": "Cool concept to assemble your dish with different ingredients, location and atmosphere is pretty okay. Slightly overpriced and slightly above average tastewise, not bad to occasionally go eat some Asian food",
+    "score": 6.8,
+    "price": 2
   },
   {
     "name": "DönerMax",
@@ -514,7 +585,9 @@
     "lng": 6.895992,
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/D%C3%B6nerMax/data=!4m2!3m1!1s0x47b815d79fd99ea1:0x283d54762af460ed",
-    "comment": "cok ucuz fiyat diğer yerlere göre ama baya vasat pis döner"
+    "comment": "Dirt cheap low quality Dutch döner. Ideal to eat at 3 a.m when you are drunk af, accomplishes what it is supposed to do so I guess respect?",
+    "score": 5.5,
+    "price": 1
   },
   {
     "name": "Happy Italy Enschede",
@@ -522,7 +595,9 @@
     "lng": 6.894193,
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/Happy+Italy+Enschede/data=!4m2!3m1!1s0x47b81474830fb075:0x956e3d579c0202e2",
-    "comment": "mid altı chain pizzacı"
+    "comment": "Atmosphere is nice but everything else is disappointing, and the price is also a bit high",
+    "score": 5.1,
+    "price": 3
   },
   {
     "name": "Le Grand Tigre",
@@ -530,7 +605,9 @@
     "lng": 7.737342,
     "subtitle": "Strasbourg, France",
     "maps_url": "https://www.google.com/maps/place/Le+Grand+Tigre/data=!4m2!3m1!1s0x4796c93d4de6ae5f:0xd9059bb11969c8de",
-    "comment": "atmosfer güzel yemekler cok tutsuz fiyat ok"
+    "comment": "Very nice and cozy atmosphere. For some reason everything we ordered had zero salt so i guess ideal for those with yüksek tansiyon. Price is okay compared to other places there, so not the worst overall.",
+    "score": 6.1,
+    "price": 3
   },
   {
     "name": "Flam's",
@@ -538,7 +615,9 @@
     "lng": 7.753691,
     "subtitle": "Strasbourg, France",
     "maps_url": "https://www.google.com/maps/place/Flam's/data=!4m2!3m1!1s0x4796c85408f0611f:0xee58961897d7e59b",
-    "comment": "sınırsız flam lmao"
+    "comment": "We ate straight up unlimited flam's there lmao, thought we read the menu wrong but it was actually unlimited flam's for around 12 euro pp which is the same price for a single flam at other places. Interior was also cozy and nice, so what is the catch? I guess they offer this only during Christmas markets but go there during that time period anyways to see the (best?) market in Europe, and you start to wait a bit longer towards 4th-5th flams so good to go, eat, chat and rest. We ordered every single flavour option (so a total of 7 flams?) and they were pretty good too, I guess our most romantic date so far rolling and devouring whole flams competitively. If they didn't remove it just go there and abuse this lol location is also pretty central.",
+    "score": 9.9,
+    "price": 1
   },
   {
     "name": "Salam Imbiss Tübingen",
@@ -546,7 +625,9 @@
     "lng": 9.05733,
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Salam+Imbiss+T%C3%BCbingen/data=!4m2!3m1!1s0x4799fad311e78643:0x577f858c1f9e0ddf",
-    "comment": "mid alman dönerinin daha doğulu hali"
+    "comment": "Your average german döner with a little more eastern twist with some spices and herbs, not too much space to sit but has a nice location and always smells when you leave the bus at Nonnenhaus.",
+    "score": 6,
+    "price": 2
   },
   {
     "name": "Eiscafe La Dolce Vita",
@@ -554,16 +635,19 @@
     "lng": 9.057277,
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Eiscafe+La+Dolce+Vita/data=!4m2!3m1!1s0x4799fad3c9740449:0xe65e577f1055d5a5",
-    "comment": "fesleğen limon marjinal",
-    "pin_unverified": true
+    "comment": "Just your average german ice cream, at least they have some weird flavours like lime & basil",
+    "score": 6.1,
+    "price": 2
   },
   {
     "name": "KEBAPSTORE",
-    "lat": 48.539231,
-    "lng": 9.281515,
+    "lat": 48.539187,
+    "lng": 9.281505,
     "subtitle": "Metzingen, Germany",
     "maps_url": "https://www.google.com/maps/place/KEBAPSTORE/data=!4m2!3m1!1s0x4799ed4d58ef59ff:0xf4f76dfb12b88e9",
-    "comment": "cok lezzetli cok pahalı büyük"
+    "comment": "An expensive german döner but also very large portions and pretty tasty meat, bread and ingredients are average",
+    "score": 7.7,
+    "price": 4
   },
   {
     "name": "Keladam's Kebab",
@@ -571,7 +655,9 @@
     "lng": 9.281334,
     "subtitle": "Metzingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Keladam's+Kebab/data=!4m2!3m1!1s0x4799ed004c02b1f3:0xa7b3d6829ffe4ced",
-    "comment": "avg alman dönerinden iyi ama cok yzun sğrğyor ve pahalı"
+    "comment": "For some reason the best smelling döner, the meat itself is not bad with good ingredients but the line is always very long, and overpriced for its portion",
+    "score": 6.5,
+    "price": 4
   },
   {
     "name": "Veggie Falafel",
@@ -579,16 +665,19 @@
     "lng": 9.053715,
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Veggie+Falafel/data=!4m2!3m1!1s0x4799fad4611abc9b:0x4d8036df1372f1c4",
-    "comment": "güzel atmosfer lezzetliydi ok",
-    "pin_unverified": true
+    "comment": "Nice atmosphere, nothing too significant the food just a regular place would recommend for vegan people as it has different variations of vegan food",
+    "score": 6,
+    "price": 2
   },
   {
-    "name": "An An",
+    "name": "An An 1",
     "lat": 48.510826,
     "lng": 9.076017,
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/An+An/data=!4m2!3m1!1s0x4799fbbab7997ecf:0x73bc2ab0b7d61415",
-    "comment": "best pho but pahalı"
+    "comment": "Very inconsistent performance, I assume the good cooks moved to An An 2. Bad service and mid atmosphere with slightly high prices, but occasionally they have very smooth and tasty pho broth.",
+    "score": 6.5,
+    "price": 3
   },
   {
     "name": "Lustnauer Imbiss",
@@ -596,8 +685,9 @@
     "lng": 9.076649,
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Lustnauer+Imbiss/data=!4m2!3m1!1s0x4799e5193f8e545f:0x570a0c2a3e911d4f",
-    "comment": "danasını denemek gerek",
-    "pin_unverified": true
+    "comment": "Good quality yaprak döner, tasty with nice thin yufka. Ingredients and prices are average, yaprak döner is often sold out towards late evening. Workers are cool but not much space inside to sit.",
+    "score": 7.8,
+    "price": 2
   },
   {
     "name": "Kichererbse",
@@ -605,7 +695,9 @@
     "lng": 9.05566,
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Kichererbse/data=!4m2!3m1!1s0x4799fad3788c1e61:0x4baa1776a9df435f",
-    "comment": "lezzetli ucuz iyi calısanlar nice"
+    "comment": "Very cheap, good to have a quick cheap and filling meal. Workers are cool and service is fast, at a central location without much space inside.",
+    "score": 7.1,
+    "price": 1
   },
   {
     "name": "Mamma Bao - Augustenstraße",
@@ -613,7 +705,9 @@
     "lng": 11.561762,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Mamma+Bao+-+Augustenstra%C3%9Fe/data=!4m2!3m1!1s0x479e7505fafba5a7:0x4a9ec116b996196c",
-    "comment": "asya mekanları arasında en kötüsü, pahalı ama porsiyon güzel etin ama tad orta"
+    "comment": "Not terrible, but out of all the asian options in Munich this was one of the weakest ones. Atmosphere is nice and the portions are also relatively large, but wouldn't recommend",
+    "score": 5.5,
+    "price": 4
   },
   {
     "name": "Best Döner & Falafel",
@@ -621,7 +715,9 @@
     "lng": 11.534767,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Best+D%C3%B6ner+%26+Falafel/data=!4m2!3m1!1s0x479dd8a7e887d621:0x6dbef1c8c880b1a2",
-    "comment": "ekmeği cok güzel kalan avg alman"
+    "comment": "One of the best breads I ate from a döner place, rest of the ingredients including the meat is slightly above average from german standards. At a weird location and not much space inside, price is also average",
+    "score": 7.3,
+    "price": 2
   },
   {
     "name": "Restaurant Uncle Chen",
@@ -629,7 +725,9 @@
     "lng": 11.565046,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Restaurant+Uncle+Chen/data=!4m2!3m1!1s0x479e75194424ace3:0xd508ec0e7a6e547e",
-    "comment": "cok güzel broth da et de"
+    "comment": "If you like peanut based sauces this is one of the best places to try out. Very large portions at a reasonable price and the broth is very tasty, interior felt clean compared to most other asian places.",
+    "score": 8.5,
+    "price": 2
   },
   {
     "name": "Ionion",
@@ -637,7 +735,9 @@
     "lng": 11.564705,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Ionion/data=!4m2!3m1!1s0x479e75e6630c2d29:0xd07ace47e1779714",
-    "comment": "best fp tad da gayet ok ekmek cokzel"
+    "comment": "An incredibly large portion of gyro for a good price. Meat is tender and garlic sauce is very garlicy which is something positive for me. Ingredients are fresh and tasty, workers seemed like cool guys would probably be a regular here if lived in Munich longer",
+    "score": 8.8,
+    "price": 1
   },
   {
     "name": "AN-LAC Restaurant - Vietnamese, Japanese cuisine",
@@ -645,7 +745,9 @@
     "lng": 11.561411,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/AN-LAC+Restaurant+-+Vietnamese,+Japanese+cuisine/data=!4m2!3m1!1s0x479e758dc72721e7:0x411e1b97c1d22118",
-    "comment": "gayet lezzetli begendim"
+    "comment": "A solid option for asian places in Munich, especially for those who are not very familiar with asian cuisine. Nothing too good or risky, some solid options. Not so great in terms of atmosphere or cleanliness, prices are good",
+    "score": 7.5,
+    "price": 2
   },
   {
     "name": "Kashgar Uyghur Restaurant",
@@ -653,22 +755,29 @@
     "lng": 11.560687,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Kashgar+Uyghur+Restaurant/data=!4m2!3m1!1s0x479e75fa325aeb0f:0x5636e0680cf20a07",
-    "comment": "lagmen lezzetli, corba orta üstü, temizlik ve fiyat meh, tandır güzel",
-    "pin_unverified": true
+    "comment": "Tasty laghmen, anything with a broth wasn't so good. The portions are large but also a bit pricey. Very central location with large indoor seating, but overall there are better options for this type of food in Munich",
+    "score": 6.6,
+    "price": 3
   },
   {
     "name": "Royal Healthy Slices",
     "lat": 48.165255,
     "lng": 11.573432,
     "subtitle": "Munich, Germany",
-    "maps_url": "https://www.google.com/maps/place/Royal+Healthy+Slices/data=!4m2!3m1!1s0x479e75dba3bf9351:0x6600d6887f157c7f"
+    "maps_url": "https://www.google.com/maps/place/Royal+Healthy+Slices/data=!4m2!3m1!1s0x479e75dba3bf9351:0x6600d6887f157c7f",
+    "score": 9,
+    "price": 4,
+    "comment": "Before this place was a hole in the wall with a park in front of it to enjoy your meal, now they moved to a new place with large indoor and outdoor seating options. Food quality is really good in both their locations, very tasty bread for high quality ingredients. The new place has a very good atmosphere, but also prices have almost doubled and can be considered quite expensive. But overall, would come here occasionally especially for dates and also to drink the goat Zedazeni!"
   },
   {
     "name": "BENTO YA",
     "lat": 48.1444402,
     "lng": 11.5601227,
     "subtitle": "Munich, Germany",
-    "maps_url": "https://www.google.com/maps/place/BENTO+YA/data=!4m2!3m1!1s0x4109018c655a5ba3:0xdcb59dc3b4a2b2a0"
+    "maps_url": "https://www.google.com/maps/place/BENTO+YA/data=!4m2!3m1!1s0x4109018c655a5ba3:0xdcb59dc3b4a2b2a0",
+    "score": 6.3,
+    "price": 3,
+    "comment": "Felt authentic Japanese, but didn't enjoy the taste much. Workers are Vietnamese although they claim they are a Japanese restaurant (the taste feels Japanese tbh so props). Interior is a bit small and prices are slightly high, so not bad but there are definitely better options in Munich"
   },
   {
     "name": "Schloss Bräustüberl Hohenschwangau",
@@ -676,56 +785,59 @@
     "lng": 10.736942,
     "subtitle": "Schwangau, Germany",
     "maps_url": "https://www.google.com/maps/place/Schloss+Br%C3%A4ust%C3%BCberl+Hohenschwangau/data=!4m2!3m1!1s0x479cf648fa19d6d5:0x7e68c0a034fea330",
-    "comment": "güzel gulash ama mid",
-    "pin_unverified": true
+    "comment": "Expensive, but a great place to warm up with a hot plate of goulash right next to Neuschwanstein castle, interior is spacious and nostalgic but service is not the best",
+    "score": 6,
+    "price": 4
   },
   {
     "name": "HANS IM GLÜCK - MÜNCHEN Südwink",
-    "lat": 48.069728,
-    "lng": 11.495259,
+    "lat": 48.094686,
+    "lng": 11.509569,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/HANS+IM+GL%C3%9CCK+-+M%C3%9CNCHEN+S%C3%BCdwink/data=!4m2!3m1!1s0x479dd95d8305d0f3:0x41f251bffcd46ebe",
-    "comment": "bad",
-    "pin_unverified": true
+    "comment": "Just your regular \"beyaz yaka silkeleme\" place, very overrated, overpriced, small portions high prices, ambiance looks good/cool when you first enter but seatings are really uncomfortable, overall just bad",
+    "score": 3.8,
+    "price": 4
   },
   {
     "name": "Munich Soup Kitchen",
-    "lat": 48.134742,
-    "lng": 11.576261,
+    "lat": 48.13567,
+    "lng": 11.577069,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Munich+Soup+Kitchen/data=!4m2!3m1!1s0x479e758a9d1b12ef:0xd1a4ca5fc02eac3b",
-    "pin_unverified": true
+    "score": 7,
+    "price": 2,
+    "comment": "Very tasty soups in the popular markt. Portions, pricing and seatings are not the most optimal but worth giving a try"
   },
   {
     "name": "Wirtshaus Hütt'n",
-    "lat": 49.4567,
-    "lng": 11.07718,
+    "lat": 49.457102,
+    "lng": 11.075172,
     "subtitle": "Nuremberg, Germany",
     "maps_url": "https://www.google.com/maps/place/Wirtshaus+H%C3%BCtt'n/data=!4m2!3m1!1s0x479f57b01e868279:0xf1010e8250c86fb1",
-    "comment": "güzeldi atmosfer falan da",
-    "pin_unverified": true
+    "comment": "Nice atmosphere, they have different variations of traditional german (franconian in that case) food with reasonable prices and portions. Good location near the castle, would recommend for the overall pleasant vibe",
+    "score": 7.1,
+    "price": 3
   },
   {
     "name": "Bombay Indien Grill",
     "lat": 48.151412,
     "lng": 11.564575,
     "subtitle": "Munich, Germany",
-    "maps_url": "https://www.google.com/maps/place/Bombay+Indien+Grill/data=!4m2!3m1!1s0x479e75f2c7690fbb:0x6f4772c7383eb332"
+    "maps_url": "https://www.google.com/maps/place/Bombay+Indien+Grill/data=!4m2!3m1!1s0x479e75f2c7690fbb:0x6f4772c7383eb332",
+    "score": 8.6,
+    "price": 1,
+    "comment": "Dirt cheap and didn't \"midemizi bozmak\" even though it was pretty spicy, also pretty tasty too. One of the best budget places, no seating but museum garden closeby has nice benches. Unironically would be a regular there probably if lived longer in Munich"
   },
   {
     "name": "Kentucky Fried Chicken",
-    "lat": 48.139175,
-    "lng": 11.563313,
+    "lat": 48.13918,
+    "lng": 11.56328,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Kentucky+Fried+Chicken/data=!4m2!3m1!1s0x479e75f7656ced53:0x4010260b3440a326",
-    "pin_unverified": true
-  },
-  {
-    "name": "McDonald's",
-    "lat": 48.11724,
-    "lng": 11.539662,
-    "subtitle": "Munich, Germany",
-    "maps_url": "https://www.google.com/maps/place/McDonald's/data=!4m2!3m1!1s0x479dd8cab74990f7:0x1c3745c2e29a4107"
+    "score": 4.5,
+    "price": 2,
+    "comment": "Wanted to add a KFC to this list, for some reason KFC might be the only chain that has better food in Turkiye lmao"
   },
   {
     "name": "Wirtshaus am Bavariapark",
@@ -733,7 +845,9 @@
     "lng": 11.544348,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Wirtshaus+am+Bavariapark/data=!4m2!3m1!1s0x479dd8aceb33dd03:0x50043cab8323620c",
-    "comment": "lezzetli ama pahalı ve küçük"
+    "comment": "An expensive beer garden at a good location. Has very large indoor and outdoor seating options, and both had really nice atmosphere. Good place to chill with your friends especially if you are an adult, wouldn't recommend just for the food",
+    "score": 6,
+    "price": 3
   },
   {
     "name": "Steinheil 16",
@@ -741,17 +855,19 @@
     "lng": 11.564018,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Steinheil+16/data=!4m2!3m1!1s0x479e75e5cbc8ff45:0xff72ff3b15a14662",
-    "comment": "baya iyi lunch option",
-    "pin_unverified": true
+    "comment": "Very good priced lunch options for students, portions are pretty okay too. Taste is around average, mostly its german cuisine. Atmosphere and service is pleasant, overall would recommend",
+    "score": 7.3,
+    "price": 1
   },
   {
     "name": "Five Guys",
-    "lat": 48.167882,
-    "lng": 11.624419,
+    "lat": 48.138068,
+    "lng": 11.571302,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Five+Guys/data=!4m2!3m1!1s0x479e7502fbb7f681:0x3df08ec290b1c3cb",
-    "comment": "five guys",
-    "pin_unverified": true
+    "comment": "Good ol five guys but the view is nice at a perfect location, we ate like 2 kilos of peanuts while chatting at the garden seating would recommend",
+    "score": 6.5,
+    "price": 3
   },
   {
     "name": "Shawarmery",
@@ -759,7 +875,9 @@
     "lng": 11.5227,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Shawarmery/data=!4m2!3m1!1s0x479dd9517e0723d5:0xfa785a301982bcbb",
-    "comment": "Avg hellimli shawarma"
+    "comment": "Everything about this place is average, average prices average taste average quality average portions. Little seating options, but bonus points for being the only place in Europe to have some wet wipes",
+    "score": 5.8,
+    "price": 2
   },
   {
     "name": "Sendling's Spezial Kebap House",
@@ -767,30 +885,39 @@
     "lng": 11.52215,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Sendling's+Spezial+Kebap+House/data=!4m2!3m1!1s0x479dd9292e5a06f7:0x50aa299c4df7ae07",
-    "comment": "Dana eti ortalama alman dönerin üstündeydi, yeşillik koydurmamak gerek"
+    "comment": "For some reason one of the best looking yaprak döner out there, but not as tasty as it looks. Still above average from german standards, the oil they use didn't feel very correct and has a weird aftertaste. Bread is very good, rest of the ingredients not so good especially green stuff. Had higher expectations but not bad",
+    "score": 6.9,
+    "price": 2
   },
   {
     "name": "Zitronengras Asia-Bistro",
-    "lat": 48.144588,
-    "lng": 11.560226,
+    "lat": 48.144544,
+    "lng": 11.560119,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Zitronengras+Asia-Bistro/data=!4m2!3m1!1s0x479e75fb13cd8fdb:0xba3ab21c977cd7c5",
-    "comment": "Cilantro olmasa cok cok iyi",
-    "pin_unverified": true
+    "comment": "The man the myth the legend i find their crispy duck with udon pho unnecessarily tasty i dont know why (Ay disagrees), price and portion is better than most asian places, ingredients feel fresh and the pho broth is smooth and tasty. Atmosphere and service is below average, but this place holds a special place in my heart would recommend you to try at least once",
+    "score": 9.6,
+    "price": 1
   },
   {
     "name": "Slurp Nudelbar",
     "lat": 48.151898,
     "lng": 11.564899,
     "subtitle": "Munich, Germany",
-    "maps_url": "https://www.google.com/maps/place/Slurp+Nudelbar/data=!4m2!3m1!1s0x479e7594b12e1dc1:0xd333cc394d92d2d7"
+    "maps_url": "https://www.google.com/maps/place/Slurp+Nudelbar/data=!4m2!3m1!1s0x479e7594b12e1dc1:0xd333cc394d92d2d7",
+    "score": 7.3,
+    "price": 2,
+    "comment": "A very consistent chain ramen place, better than I expected from a place like this, very good location and nice atmosphere, there are definitely better places in Munich but overall a pleasant place"
   },
   {
     "name": "McDonald's",
     "lat": 48.08809,
     "lng": 11.50378,
     "subtitle": "Munich, Germany",
-    "maps_url": "https://www.google.com/maps/place/McDonald's/data=!4m2!3m1!1s0x479dd93dbe2848c1:0x713cf1cd3807852c"
+    "maps_url": "https://www.google.com/maps/place/McDonald's/data=!4m2!3m1!1s0x479dd93dbe2848c1:0x713cf1cd3807852c",
+    "score": 6,
+    "price": 1,
+    "comment": "Added this mcdonalds specifically because European headquarters of Mcdonalds training and quality control is next to this branch lol, so high quality and clean place"
   },
   {
     "name": "Restaurant Gao",
@@ -798,7 +925,9 @@
     "lng": 11.50695,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Restaurant+Gao/data=!4m2!3m1!1s0x479dd9225994e88f:0x2fb94dc64fc02c3b",
-    "comment": "Açık bufe goated"
+    "comment": "Another goat that Ay would disagree with me. Unlimited lunch buffet for 15 euros with a lot of protein options right next to our dormitory. The joy we had when we found this place right at our second day in Munich was priceless. The food is also not bad, definitely not something very high tier but a lot of options with pretty okay taste. Large indoor seating options too, only downside is that there is almost no desert options",
+    "score": 9.5,
+    "price": 1
   },
   {
     "name": "FOOD FACTORY",
@@ -806,7 +935,9 @@
     "lng": 11.498347,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/FOOD+FACTORY/data=!4m2!3m1!1s0x479dd944dc436a35:0x1543718efd970056",
-    "comment": "Tam olarak avg alman döneri, 9 euro bir tık pahalı boyutu fena değil ama"
+    "comment": "Just your regular german döner, bread and price is above average rest is just average",
+    "score": 6,
+    "price": 3
   },
   {
     "name": "BAO STREET | Vietnamese Street Food",
@@ -814,7 +945,9 @@
     "lng": 11.508617,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/BAO+STREET+%7C+Vietnamese+Street+Food/data=!4m2!3m1!1s0x479dd96c183bb489:0x5ee19462fcc4fe49",
-    "comment": "Portakal soslu sebze ortalama sebze yemeği, daha iyi sosla denenmeli"
+    "comment": "A very mid random asian place, wouldn't recommend here specifically but not the worst for its price",
+    "score": 5.8,
+    "price": 2
   },
   {
     "name": "Kroren Restaurant",

@@ -8,7 +8,6 @@ One JSON file per category (`food.json`, `cheese.json`, …). Each file is a lis
 | `score`    | yes | Number 0–10, e.g. `9.2` |
 | `subtitle` |     | Free text under the name: city, brand, author, cuisine … |
 | `comment`  |     | Your thoughts |
-| `date`     |     | `YYYY-MM` (or `YYYY` / `YYYY-MM-DD`). Shown as "Oct 2026"; also used for the "Newest" sort |
 | `price`    |     | Price level **1 to 4** (1 = cheap, 4 = most expensive), shown as € signs |
 | `tags`     |     | List of short labels, searchable |
 | `lat`,`lng`|     | **Places only.** Right-click a spot in Google Maps and click the coordinates to copy them |

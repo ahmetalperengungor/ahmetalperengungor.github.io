@@ -111,6 +111,11 @@
 .leaflet-popup-content .pop-title { font-weight: 700; font-size: 1rem; }
 .leaflet-container .leaflet-popup-content a,
 .leaflet-container .leaflet-control-attribution a { color: var(--crimson); }
+/* keep the pin popup short so the name and links stay in view: the comment is cut after 3 lines */
+.pop-comment {
+  margin-top: 4px; overflow: hidden;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3;
+}
 .pop-details {
   font: inherit; color: var(--crimson); background: none; border: 0; padding: 0; cursor: pointer;
 }
@@ -158,7 +163,11 @@
   font-weight: 700; font-size: 1rem; color: #fff;
   background: var(--sc, #555);   /* colour comes from scoreColor() in blog.js */
 }
-.iname { display: block; font-weight: 600; line-height: 1.25; }
+.iname { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; font-weight: 600; line-height: 1.25; }
+.mtag {
+  flex: 0 0 auto; font-size: 0.72rem; font-weight: 500; line-height: 1.5; padding: 0 9px; border-radius: 999px;
+  color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 50%, transparent);
+}
 .iloc  { display: block; color: var(--muted); font-size: 0.86rem; }
 .iloc a { position: relative; z-index: 1; white-space: nowrap; }
 .iloc .sep { margin: 0 6px; }

@@ -151,7 +151,9 @@ function cardHTML(e, isMap) {
   if (price)   facts.push(priceHTML(price));
   if (e.link)  facts.push(`<a href="${esc(e.link)}" target="_blank" rel="noopener">Link ↗</a>`);
 
-  const tags = e.tags?.length ? `<p class="tags">${e.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</p>` : '';
+  // the first tag is the main one (cuisine / kind): shown in the row itself, the rest only when expanded
+  const main = e.tags?.[0], more = (e.tags || []).slice(1);
+  const tags = more.length ? `<p class="tags">${more.map((t) => `<span>${esc(t)}</span>`).join('')}</p>` : '';
   const expandable = !!(e.comment || facts.length || tags || urls.length);
   const open = expandable && current.open.has(e.id);
 
@@ -165,7 +167,7 @@ function cardHTML(e, isMap) {
     <li class="item${open ? ' open' : ''}" data-id="${esc(e.id)}">
       <div class="ihead${expandable ? '' : ' static'}">
         <span class="score" style="--sc:${scoreColor(e.score)}">${scoreText(e.score)}</span>
-        <span><span class="iname">${name}</span>${loc ? `<span class="iloc">${loc}</span>` : ''}</span>
+        <span><span class="iname">${name}${main ? `<span class="mtag">${esc(main)}</span>` : ''}</span>${loc ? `<span class="iloc">${loc}</span>` : ''}</span>
         ${expandable ? '<span class="chev" aria-hidden="true">▼</span>' : ''}
       </div>
       ${expandable ? `<div class="ibody${urls.length ? ' has-photos' : ''}">
@@ -181,8 +183,8 @@ function cardHTML(e, isMap) {
 
 function popupHTML(e) {
   return `<div class="pop-title">${esc(e.name)} — ${scoreText(e.score)}/10</div>
-    ${e.subtitle ? `<div>${esc(e.subtitle)}</div>` : ''}
-    ${e.comment ? `<div style="margin-top:4px">${esc(e.comment)}</div>` : ''}
+    ${e.subtitle || e.tags?.[0] ? `<div>${esc([e.tags?.[0], e.subtitle].filter(Boolean).join(' · '))}</div>` : ''}
+    ${e.comment ? `<div class="pop-comment">${esc(e.comment)}</div>` : ''}
     <div style="margin-top:6px"><a href="${esc(mapsUrl(e))}" target="_blank" rel="noopener">Google Maps ↗</a>
       · <button type="button" class="pop-details" data-id="${esc(e.id)}">Show details ↓</button></div>`;
 }
@@ -194,6 +196,7 @@ function visibleEntries() {
     [e.name, e.subtitle, e.comment, ...(e.tags || [])].join(' ').toLowerCase().includes(q));
   const by = {
     score: (a, b) => b.score - a.score,
+    'score-asc': (a, b) => a.score - b.score,
     name:  (a, b) => a.name.localeCompare(b.name),
   }[sort];
   return list.sort(by);

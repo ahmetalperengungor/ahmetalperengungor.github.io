@@ -816,7 +816,7 @@
     "subtitle": "Nuremberg, Germany",
     "maps_url": "https://www.google.com/maps/place/Wirtshaus+H%C3%BCtt'n/data=!4m2!3m1!1s0x479f57b01e868279:0xf1010e8250c86fb1",
     "comment": "Nice atmosphere, they have different variations of traditional german (franconian in that case) food with reasonable prices and portions. Good location near the castle, would recommend for the overall pleasant vibe",
-    "score": 7.1,
+    "score": 7.5,
     "price": 3
   },
   {
@@ -950,73 +950,84 @@
     "price": 2
   },
   {
-    "name": "Kroren Restaurant",
-    "lat": 41.017469,
-    "lng": 28.929687,
-    "subtitle": "Fatih, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Kroren+Restaurant/data=!4m2!3m1!1s0x14caba3807b95555:0x23fe150c9b3e64fa"
-  },
-  {
     "name": "Muà Caddebostan (Muà Gelatieri d'italia)",
     "lat": 40.967615,
     "lng": 29.065488,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Mu%C3%A0+Caddebostan+(Mu%C3%A0+Gelatieri+d'italia)/data=!4m2!3m1!1s0x14cac709fb922d8b:0x41866e0f2e153531",
-    "comment": "turist scam cok pahalı orta altı dondurma"
+    "comment": "Very expensive, below average tastewise. Small interior that is not very inviting, wouldn't recommend",
+    "score": 3.7,
+    "price": 4
   },
   {
     "name": "Kasabım Döner Caddebostan",
-    "lat": 40.965112,
-    "lng": 29.066828,
+    "lat": 40.965467,
+    "lng": 29.066653,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "pin_unverified": true,
     "maps_url": "https://www.google.com/maps/place/Kasab%C4%B1m+D%C3%B6ner+Caddebostan/data=!4m2!3m1!1s0x14cac7c90d7e67f1:0xccecff3d9e4e8db9",
-    "comment": "ortalamanın hafif üstü döner, fiyat da konuma göre çok ekstra pahalı değil"
+    "comment": "Slightly above average meat quality for Istanbul standards, has a nice outdoor seating place. Meat is seasoned well, its a mix of beef and lamb and a little oily. One of the better options around that neighborhood",
+    "score": 6.3,
+    "price": 3
   },
   {
     "name": "Food Döner & More | Foood",
-    "lat": 38.363766,
-    "lng": 27.257263,
-    "subtitle": "Buca, Izmir, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Food+D%C3%B6ner+%26+More+%7C+Foood/data=!4m2!3m1!1s0x14b963fd22638929:0xd764f65a027ecd25"
+    "lat": 38.448977,
+    "lng": 27.196936,
+    "subtitle": "Bornova, Izmir, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Food+D%C3%B6ner+%26+More+%7C+Foood/data=!4m2!3m1!1s0x14b963fd22638929:0xd764f65a027ecd25",
+    "score": 6.1,
+    "price": 2,
+    "comment": "German style döner (so fully kıyma) at a nice location, their sauces and ingredients were fresh with average bread, overall an okay quick bite especially if you are around the university there"
   },
   {
     "name": "The Local Grill by Doğan Chef",
     "lat": 41.039719,
     "lng": 28.977761,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/The+Local+Grill+by+Do%C4%9Fan+Chef/data=!4m2!3m1!1s0x14cab74f2f299521:0xbecb0dc448ae66fe"
+    "maps_url": "https://www.google.com/maps/place/The+Local+Grill+by+Do%C4%9Fan+Chef/data=!4m2!3m1!1s0x14cab74f2f299521:0xbecb0dc448ae66fe",
+    "score": 7,
+    "price": 3,
+    "comment": "Relatively upscale kebap place, spacious and clean ambiance and the service is high quality. The meats are tasty and with okay prices. The only downside is its location - at an unpleasant neighborhood but if you are around that are definitely worth a try"
   },
   {
     "name": "Aşkana Mantı ULUS",
-    "lat": 41.069031,
-    "lng": 29.025214,
+    "lat": 41.070734,
+    "lng": 29.028025,
     "subtitle": "Beşiktaş, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/A%C5%9Fkana+Mant%C4%B1+ULUS/data=!4m2!3m1!1s0x14cab638d0c7cdf7:0xb19609402d166dcb"
+    "maps_url": "https://www.google.com/maps/place/A%C5%9Fkana+Mant%C4%B1+ULUS/data=!4m2!3m1!1s0x14cab638d0c7cdf7:0xb19609402d166dcb",
+    "score": 8.7,
+    "price": 3,
+    "comment": "The best mantı I ate in a restaurant probably, very tasty and garlicy with different options. It is not at a very central location, can get a bit crowded and the price is slightly high, but would definitely recommend trying out their mantı"
   },
   {
     "name": "Mahir Lokantası",
     "lat": 41.052856,
     "lng": 28.987084,
     "subtitle": "Şişli, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Mahir+Lokantas%C4%B1/data=!4m2!3m1!1s0x14cab711e55eb8cb:0xd89f76d4b565162b"
+    "maps_url": "https://www.google.com/maps/place/Mahir+Lokantas%C4%B1/data=!4m2!3m1!1s0x14cab711e55eb8cb:0xd89f76d4b565162b",
+    "score": 8,
+    "price": 4,
+    "comment": "One of the most popular restaurants in Istanbul needs no introduction. The line is very long and prices are high, but they had by far the best içli köfte I have ever eaten. Ambiance is nice but they definitely need to expand their location, it can take 2+ hours with the initial queue outside. They have pide fırını so their lahmacun is tasty and crispy, they use meat for their çiğköfte and it was again very tasty, but not worth the price and the wait. Overall would recommend if you come across at an empty time to try their içliköfte"
   },
   {
     "name": "Ferida Cadde",
     "lat": 40.963617,
     "lng": 29.075824,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Ferida+Cadde/data=!4m2!3m1!1s0x14cac7b6b9b77681:0x37aaec808f08ef67"
+    "maps_url": "https://www.google.com/maps/place/Ferida+Cadde/data=!4m2!3m1!1s0x14cac7b6b9b77681:0x37aaec808f08ef67",
+    "score": 5.8,
+    "price": 4,
+    "comment": "An upscale Bosnian restaurant in an expensive neighborhood. The main focus is their ambiance and a large selection of cocktails to enjoy. Their duck dish was very small and underwhelming, but the fig sauce was one of the tastiest sauces I have tried. They have a pizza oven so pizzas weren't bad, but overall everything is very expensive. Not bad to have an expensive date or a semi-professional meeting, but I bet there would be better options out there."
   },
   {
     "name": "Edo Cağ Kebap",
     "lat": 40.798656,
     "lng": 29.468483,
     "subtitle": "Gebze, Kocaeli, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Edo+Ca%C4%9F+Kebap/data=!4m2!3m1!1s0x14cb211e9ec54bed:0x14eccda1d4589532"
+    "maps_url": "https://www.google.com/maps/place/Edo+Ca%C4%9F+Kebap/data=!4m2!3m1!1s0x14cb211e9ec54bed:0x14eccda1d4589532",
+    "score": 7.5,
+    "price": 2,
+    "comment": "One of the most popular cağ kebap places in Istanbul (not even Istanbul technically), the meat is very tasty and portions & prices are good. Their cağ kebabı is very authentic and always fresh since it is a very popular and crowded place. However, location is impossible to reach without a car, customers are mostly truck drivers or people that come with their own vehicles. And the ambiance is very bad, there were so many flies (some fell to our lavaş, though they provided more lavaş). If you happen to be around that area, go ahead and try"
   },
   {
     "name": "Tunç Balık Beyoğlu",
@@ -1024,14 +1035,19 @@
     "lng": 28.977118,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Tun%C3%A7+Bal%C4%B1k+Beyo%C4%9Flu/data=!4m2!3m1!1s0x14cab76089102ca9:0x81b12bce44b71507",
-    "pin_unverified": true
+    "score": 6.8,
+    "price": 3,
+    "comment": "Another one of the popular spots on social media, their fumed salmon sandwich is pretty tasty and felt high quality, but no place to sit around and is somewhat crowded. Price is above average for what it offers, overall worth trying if you are around Istiklal caddesi"
   },
   {
     "name": "Dürümzade",
     "lat": 41.035303,
     "lng": 28.977739,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/D%C3%BCr%C3%BCmzade/data=!4m2!3m1!1s0x14cab760c0e88db5:0xf72e1c39d0073e"
+    "maps_url": "https://www.google.com/maps/place/D%C3%BCr%C3%BCmzade/data=!4m2!3m1!1s0x14cab760c0e88db5:0xf72e1c39d0073e",
+    "score": 7.9,
+    "price": 2,
+    "comment": "A very random hole in the wall with not much space to sit, however their kebaps are very tasty. They cook on top of \"köz\" and meat was seasoned very well, they serve quickly for a relatively good price especially for that location. Anthony Bourdain was here for some reason lol, definitely worth trying there, located in a very touristic spot"
   },
   {
     "name": "Çiğköfteci Ali Usta",
@@ -1039,123 +1055,169 @@
     "lng": 28.974921,
     "subtitle": "Fatih, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/%C3%87i%C4%9Fk%C3%B6fteci+Ali+Usta/data=!4m2!3m1!1s0x14cab9eab9cf9d1d:0xc664c729dc9baf31",
-    "pin_unverified": true
+    "score": 8.1,
+    "price": 1,
+    "comment": "The most popular çiğköfte place on social media. But unlike most other hyped places, Ali abi actually doesn't give a flying shit whether you are influencer or not. The portions are very large for a pretty decent price, especially if you look like a student he puts extra himself, would recommend trying it is located right at the center of historical peninsula."
   },
   {
     "name": "Myahxi Dana Etli Ramen",
-    "lat": 41.013699,
-    "lng": 28.903893,
-    "subtitle": "Zeytinburnu, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Myahxi+Dana+Etli+Ramen/data=!4m2!3m1!1s0x14cabb00364c22b3:0x70c9d6dc801cecbc"
+    "lat": 41.017274,
+    "lng": 28.929727,
+    "subtitle": "Fatih, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Myahxi+Dana+Etli+Ramen/data=!4m2!3m1!1s0x14cabb00364c22b3:0x70c9d6dc801cecbc",
+    "score": 6.3,
+    "price": 1,
+    "comment": "Dirt cheap hand pulled noodles, not the tastiest out there but definitely respectable portions for very good prices, and most of the options are pretty spicy. Service and interior is slightly below average and location is not very central, but overall worth giving it a try if you are nearby."
   },
   {
     "name": "Karadeniz Döner Asım Usta",
     "lat": 41.043509,
     "lng": 29.005881,
     "subtitle": "Beşiktaş, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Karadeniz+D%C3%B6ner+As%C4%B1m+Usta/data=!4m2!3m1!1s0x14cab7a21841b4df:0x3664b8664055456"
+    "maps_url": "https://www.google.com/maps/place/Karadeniz+D%C3%B6ner+As%C4%B1m+Usta/data=!4m2!3m1!1s0x14cab7a21841b4df:0x3664b8664055456",
+    "score": 7.8,
+    "price": 3,
+    "comment": "One of the most popular döner spots, offers Karadeniz style yaprak döner. Not much space to sit and is always very crowded, often sold out before evening. Both meat and bread is high quality at a central location, however a bit overpriced, so go ahead and give it a try"
   },
   {
     "name": "Ethem Efendi Breakfast",
     "lat": 40.971325,
     "lng": 29.073973,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Ethem+Efendi+Breakfast/data=!4m2!3m1!1s0x14cac75dac2647b1:0x61bc00c5c4aa5062"
+    "maps_url": "https://www.google.com/maps/place/Ethem+Efendi+Breakfast/data=!4m2!3m1!1s0x14cac75dac2647b1:0x61bc00c5c4aa5062",
+    "score": 7,
+    "price": 4,
+    "comment": "One of the most popular breakfast spots, offers unlimited items (beware for some reason some random items are not included like simit is not unlimited but boyoz is? etc.) inside a nice garden. Eggs and pastries were tasty, and they have 30+ jelly options to taste from. However, always very crowded and prices are high so a nice option to occasionally visit with your friends to have a long breakfast"
   },
   {
     "name": "Kirpi",
     "lat": 41.001449,
     "lng": 29.055038,
     "subtitle": "Üsküdar, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Kirpi/data=!4m2!3m1!1s0x14cac7fa86b00035:0xef0794468c7f2473"
+    "maps_url": "https://www.google.com/maps/place/Kirpi/data=!4m2!3m1!1s0x14cac7fa86b00035:0xef0794468c7f2473",
+    "score": 4.8,
+    "price": 4,
+    "comment": "Just your average AVM \"I-have-a-large-cool-interior-but-taste-and-prices-are-bad\" spot at an AVM, not the worst out there but no one would recommend for any kind of food"
   },
   {
     "name": "Bayramoğlu Döner",
     "lat": 41.094951,
     "lng": 29.097644,
     "subtitle": "Beykoz, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Bayramo%C4%9Flu+D%C3%B6ner/data=!4m2!3m1!1s0x14cacbb419e36903:0x1efbe2e59f28c49a"
+    "maps_url": "https://www.google.com/maps/place/Bayramo%C4%9Flu+D%C3%B6ner/data=!4m2!3m1!1s0x14cacbb419e36903:0x1efbe2e59f28c49a",
+    "score": 8.9,
+    "price": 3,
+    "comment": "The best döner spot in Istanbul, they have by far the best breads/yufka (they use a special oven) and also very good yaprak döner. Incredibly crowded but has a large interior, and service was faster than I expected. Location is very random, took me quite some time to reach via public transportation so a personal vehicle is recommended"
   },
   {
     "name": "MehmET kebap ciğer",
     "lat": 40.763736,
     "lng": 29.965138,
     "subtitle": "İzmit, Kocaeli, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/MehmET+kebap+ci%C4%9Fer/data=!4m2!3m1!1s0x14cb4ffadef6b607:0xa1b274eb616b556d"
+    "maps_url": "https://www.google.com/maps/place/MehmET+kebap+ci%C4%9Fer/data=!4m2!3m1!1s0x14cb4ffadef6b607:0xa1b274eb616b556d",
+    "score": 9.7,
+    "price": 3,
+    "comment": "The best meat/kebap place I have tried in Istanbul (not technically Istanbul but still) by far. They have a different approach with focus on \"meze\" like buttered caramelized onions, some yoghurt and eggplant based spreads that you consume together with the main dish, which elevates the taste of kebap incredibly. Tried 3-4 different kebap options there and all of them were very good. Location is very random, ideal if you are coming to Istanbul from Anatolia (the real Anatolia not the Anatolian side of Istanbul) with your car to stop by and eat, thanks Eren. Would definitely recommend everybody to try, prices are reasonable for what it offers with enough seating inside"
   },
   {
     "name": "Boshima by Coreganic",
     "lat": 40.955139,
     "lng": 29.094646,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Boshima+by+Coreganic/data=!4m2!3m1!1s0x14cac78942976993:0x8d04cfceff53c4a0"
+    "maps_url": "https://www.google.com/maps/place/Boshima+by+Coreganic/data=!4m2!3m1!1s0x14cac78942976993:0x8d04cfceff53c4a0",
+    "score": 8.4,
+    "price": 3,
+    "comment": "A cozy and small Bosnian place, handmade by a sincere couple. Börek options and Bosnian mantı both were very tasty, portions are not very large and price is slightly high for what it offers, but would recommend giving it a try"
   },
   {
     "name": "Sniff Suadiye",
     "lat": 40.960005,
     "lng": 29.089607,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Sniff+Suadiye/data=!4m2!3m1!1s0x14cac77d97adcb63:0x17cdcf423d6ba45a"
+    "maps_url": "https://www.google.com/maps/place/Sniff+Suadiye/data=!4m2!3m1!1s0x14cac77d97adcb63:0x17cdcf423d6ba45a",
+    "score": 5.7,
+    "price": 4,
+    "comment": "An upscale yet small sandwich-shop-like place in an expensive neighborhood. They have some interesting combinations for their sandwiches and the ingredients felt fresh, but the portions were small and very expensive. Also I received my first visa rejection mail here so I kind of associate it with an overall negative vibe lol"
   },
   {
     "name": "Moin Moin Pizza",
     "lat": 40.986553,
     "lng": 29.031105,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Moin+Moin+Pizza/data=!4m2!3m1!1s0x14cab9d5ddd7220d:0x3e83c5632d10c869"
+    "maps_url": "https://www.google.com/maps/place/Moin+Moin+Pizza/data=!4m2!3m1!1s0x14cab9d5ddd7220d:0x3e83c5632d10c869",
+    "score": 8.5,
+    "price": 4,
+    "comment": "One of the best Neapolitan pizzas I tried in Istanbul, both their classic Margherita and pistachio-burrata pizzas were very delicious. High quality ingredients with a nice Neapolitan crust thanks to their pizza oven. Portions are also okay, but prices are relatively high and there is very little space to sit"
   },
   {
     "name": "Ficcin Restaurant",
-    "lat": 41.032503,
-    "lng": 28.975709,
+    "lat": 41.032491,
+    "lng": 28.975717,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Ficcin+Restaurant/data=!4m2!3m1!1s0x14cab75ffbe62c6f:0x666ddddb1f030713",
-    "pin_unverified": true
+    "score": 5,
+    "price": 4,
+    "comment": "Had very high expectations here (because of Burak) but disappointed us. Tries to be an upscale Caucassian restaurant, got the high price part right but not so much on the service and taste part. Most of the things we ordered were bland and portions were small. It took them so long to prepare our dish, very little place to sit and crowded & cramped. Burak said it used to be better, so maybe ownership was changed but overall would not recommend"
   },
   {
     "name": "Kılçıksız Balık Karaköy",
     "lat": 41.021927,
     "lng": 28.976133,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/K%C4%B1l%C3%A7%C4%B1ks%C4%B1z+Bal%C4%B1k+Karak%C3%B6y/data=!4m2!3m1!1s0x14cab918df73b09f:0x36615f4dcc078474"
+    "maps_url": "https://www.google.com/maps/place/K%C4%B1l%C3%A7%C4%B1ks%C4%B1z+Bal%C4%B1k+Karak%C3%B6y/data=!4m2!3m1!1s0x14cab918df73b09f:0x36615f4dcc078474",
+    "score": 6.5,
+    "price": 2,
+    "comment": "One of the random balık ekmek/ dürüm spots near the Bosphorus. Wouldn't disappoint but nothing too significant, if you don't know better places to try it won't disappoint"
   },
   {
     "name": "Tarihi Erzurum Kebapçısı",
     "lat": 40.856256,
     "lng": 29.290948,
     "subtitle": "Pendik, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Tarihi+Erzurum+Kebap%C3%A7%C4%B1s%C4%B1/data=!4m2!3m1!1s0x14cadc68bca83c29:0xe3bf48d40cfa3642"
+    "maps_url": "https://www.google.com/maps/place/Tarihi+Erzurum+Kebap%C3%A7%C4%B1s%C4%B1/data=!4m2!3m1!1s0x14cadc68bca83c29:0xe3bf48d40cfa3642",
+    "score": 7.7,
+    "price": 4,
+    "comment": "One of the better Cağ kebabı options in Istanbul, albeit slightly expensive. Has a nice interior and ambiance with fast and good service. Pretty much what you would expect from an Erzurum-style place with wood fire lamb meat and the side dishes were pretty good too"
   },
   {
     "name": "Filo D'olio",
     "lat": 40.965495,
     "lng": 29.071328,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Filo+D'olio/data=!4m2!3m1!1s0x14cac7001138ae17:0x79bd25f0ecf9b525"
+    "maps_url": "https://www.google.com/maps/place/Filo+D'olio/data=!4m2!3m1!1s0x14cac7001138ae17:0x79bd25f0ecf9b525",
+    "score": 4,
+    "price": 4,
+    "comment": "Not much to say, expensive restaurant of Danilo Zanna. Not very bad, they also have their own pizza oven too but prices are very very high and definitely not worth it. Their tiramisu is tasty, but I hate that they waste the mascarpone within the plastic wrap instead of scraping it"
   },
   {
     "name": "Zula Burger",
     "lat": 41.002996,
     "lng": 29.071677,
     "subtitle": "Üsküdar, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Zula+Burger/data=!4m2!3m1!1s0x14cac7359f024583:0xb99ae11a7448d85d"
+    "maps_url": "https://www.google.com/maps/place/Zula+Burger/data=!4m2!3m1!1s0x14cac7359f024583:0xb99ae11a7448d85d",
+    "score": 5.8,
+    "price": 4,
+    "comment": "Tasty, but that is the only positive thing about it and their bread was satisfying. Very small portions and very high prices (that doesn't even include fries). Inside an AVM, enough spaces to sit but service was slow"
   },
   {
     "name": "Vefa Bozacisi",
     "lat": 41.017267,
     "lng": 28.958772,
     "subtitle": "Fatih, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Vefa+Bozacisi/data=!4m2!3m1!1s0x14cab98ca0601535:0x3a89e3f928f8d174"
+    "maps_url": "https://www.google.com/maps/place/Vefa+Bozacisi/data=!4m2!3m1!1s0x14cab98ca0601535:0x3a89e3f928f8d174",
+    "score": 7.5,
+    "price": 1,
+    "comment": "Nostalgic Boza place, founded in 18th century, sources say Atatürk also drank there. It is something like a thick fermented wheat drink with a lot of cinnamon on top. Overall a nice little historic experience in the historical peninsula"
   },
   {
     "name": "Sevda Gazozcusu",
     "lat": 41.01533,
     "lng": 28.958636,
     "subtitle": "Fatih, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Sevda+Gazozcusu/data=!4m2!3m1!1s0x14cab98b883b3ddf:0xc6e5d98a703ccbd8"
+    "maps_url": "https://www.google.com/maps/place/Sevda+Gazozcusu/data=!4m2!3m1!1s0x14cab98b883b3ddf:0xc6e5d98a703ccbd8",
+    "score": 7.5,
+    "price": 3,
+    "comment": "Just in front of Vefa bozacısı, just go there and witness the history"
   },
   {
     "name": "Az Cok Thai / Thai Street Food",
@@ -1163,7 +1225,9 @@
     "lng": 28.981072,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Az+Cok+Thai+%2F+Thai+Street+Food/data=!4m2!3m1!1s0x14cab7619058ce2d:0x9f2f8a734836c6bd",
-    "pin_unverified": true
+    "score": 6.2,
+    "price": 4,
+    "comment": "Authentic Thai place and the interior design is very well done. Their food was tasty, slightly oily and it needs way more spice given that it is a Thai restaurant. Location is a bit inconvenient, but would overall recommend if you like east Asian cuisine. I received my acceptance from Tübingen while I was eating lunch here, so it has a special place in my heart lol"
   },
   {
     "name": "Sokak Lezzeti Tarihi Balık Dürümcü Mehmet Usta",
@@ -1171,21 +1235,33 @@
     "lng": 28.978661,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Sokak+Lezzeti+Tarihi+Bal%C4%B1k+D%C3%BCr%C3%BCmc%C3%BC+Mehmet+Usta/data=!4m2!3m1!1s0x14cab9dda9f1b0fb:0xf35f3649e59f506d",
-    "pin_unverified": true
+    "score": 8.8,
+    "price": 2,
+    "comment": "First time I tried balık dürüm and it definitely deserves its hype. Grilled mackerel inside yufka with greens and red chili flakes, and it is coated with grape molasses which gives a very distinct and flavorful taste. I bet there would be better places to eat balık dürüm, but giving my point purely based on the concept, one of my new favourite streetfoods out there (your hands get very dirty tho, but we are in Turkiye so at least we get some wet wipes with our food)"
   },
   {
     "name": "Ayık Çorba Kebap",
     "lat": 40.989073,
     "lng": 29.024303,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Ay%C4%B1k+%C3%87orba+Kebap/data=!4m2!3m1!1s0x14cab867a2383169:0x3f50d441cd302560"
+    "maps_url": "https://www.google.com/maps/place/Ay%C4%B1k+%C3%87orba+Kebap/data=!4m2!3m1!1s0x14cab867a2383169:0x3f50d441cd302560",
+    "score": 7,
+    "price": 2,
+    "comment": "Reasonable prices, a lot of traditional Turkish soup and kebap options. Service was fast, prices and portions are fair, just an overall solid option",
+    "tags": [
+      "Kebap",
+      "cheap"
+    ]
   },
   {
     "name": "Ekspres İnegöl Köftecisi",
     "lat": 40.990305,
     "lng": 29.023701,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Ekspres+%C4%B0neg%C3%B6l+K%C3%B6ftecisi/data=!4m2!3m1!1s0x14cab867ec230989:0xaf649ca70bb0f88b"
+    "maps_url": "https://www.google.com/maps/place/Ekspres+%C4%B0neg%C3%B6l+K%C3%B6ftecisi/data=!4m2!3m1!1s0x14cab867ec230989:0xaf649ca70bb0f88b",
+    "score": 7.1,
+    "price": 2,
+    "comment": "Very fast service at a central location, tasty meatballs and one of the oldest spots in Kadıköy. Meatballs are prepared in Inegöl style, which uses almost no spices and cooked on top of coal fire. They bring a pepper based sauce with the dish which elevated the dish significantly. Slightly overpriced, but worth giving it a try"
   },
   {
     "name": "Village Coffee + Eatery",
@@ -1193,90 +1269,119 @@
     "lng": 29.028895,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Village+Coffee+%2B+Eatery/data=!4m2!3m1!1s0x14cab86eac1d75c3:0xe071c9675ece6435",
-    "pin_unverified": true
+    "score": 6,
+    "price": 3,
+    "comment": "Cute little cafe in Kadıköy, nothing significant"
   },
   {
     "name": "Sinanın Yeri Et & Mangal",
     "lat": 40.870068,
     "lng": 29.335501,
     "subtitle": "Tuzla, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Sinan%C4%B1n+Yeri+Et+%26+Mangal/data=!4m2!3m1!1s0x14cad95adec4eec5:0x9117f2044d00a157"
+    "maps_url": "https://www.google.com/maps/place/Sinan%C4%B1n+Yeri+Et+%26+Mangal/data=!4m2!3m1!1s0x14cad95adec4eec5:0x9117f2044d00a157",
+    "score": 4,
+    "price": 4,
+    "comment": "The most overpriced kebap restaurant I have tried in Istanbul. Tastewise its actually not bad, but definitely not worth its price, also located at a very random location that you can access only by car"
   },
   {
     "name": "Kebap Diyarı",
     "lat": 40.868042,
     "lng": 29.381727,
     "subtitle": "Çayırova, Kocaeli, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Kebap+Diyar%C4%B1/data=!4m2!3m1!1s0x14cad8e614bf1a51:0xd85eb8ef68bc4213"
+    "maps_url": "https://www.google.com/maps/place/Kebap+Diyar%C4%B1/data=!4m2!3m1!1s0x14cad8e614bf1a51:0xd85eb8ef68bc4213",
+    "score": 8.2,
+    "price": 2,
+    "comment": "One of the best price performance kebap places we have tried. Their iftar menü especially is very worth its price, their meat is cooked and seasoned well with fresh side dishes. We came here and ate a lot of Cağ kebap after losing the election since any money we saved would be meaningless in a few years, would recommend this post traumatic experience to everyone"
   },
   {
     "name": "Antiochia",
     "lat": 41.029034,
     "lng": 28.973914,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Antiochia/data=!4m2!3m1!1s0x14cab9e0dcd98697:0xc915fef4eac14a29"
+    "maps_url": "https://www.google.com/maps/place/Antiochia/data=!4m2!3m1!1s0x14cab9e0dcd98697:0xc915fef4eac14a29",
+    "score": 6,
+    "price": 4,
+    "comment": "Upscale place, ideal for celebrations and dates. Overpriced but expected from a place like that but I bet there are better places around that location"
   },
   {
     "name": "Moda Ercan Döner",
     "lat": 40.985206,
     "lng": 29.024657,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Moda+Ercan+D%C3%B6ner/data=!4m2!3m1!1s0x14cab91bc8db37bd:0x8835065f1577046f"
+    "maps_url": "https://www.google.com/maps/place/Moda+Ercan+D%C3%B6ner/data=!4m2!3m1!1s0x14cab91bc8db37bd:0x8835065f1577046f",
+    "score": 5.8,
+    "price": 2,
+    "comment": "Very average döner, feels like a slight step above chain places. Not so much space to sit, meat itself is not bad but other ingredients and the bread feels meh. Price was okay"
   },
   {
     "name": "Chinese & Sushi Express",
     "lat": 40.98605,
     "lng": 29.025233,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Chinese+%26+Sushi+Express/data=!4m2!3m1!1s0x14cab860d3643f87:0xad75c6b7b6fbc25f"
+    "maps_url": "https://www.google.com/maps/place/Chinese+%26+Sushi+Express/data=!4m2!3m1!1s0x14cab860d3643f87:0xad75c6b7b6fbc25f",
+    "score": 5.7,
+    "price": 3,
+    "comment": "Just your average chain asian place in Istanbul, not too much flavour, nothing is too high quality and prices are more than how it should be. We need to step up our asian game in Istanbul guys cmon"
   },
   {
     "name": "Yüksel Uygur Restaurant",
     "lat": 41.009648,
     "lng": 28.946685,
     "subtitle": "Fatih, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Y%C3%BCksel+Uygur+Restaurant/data=!4m2!3m1!1s0x14cabb7a4a77c809:0xaf0eb7a65c2a9069"
+    "maps_url": "https://www.google.com/maps/place/Y%C3%BCksel+Uygur+Restaurant/data=!4m2!3m1!1s0x14cabb7a4a77c809:0xaf0eb7a65c2a9069",
+    "score": 7.8,
+    "price": 3,
+    "comment": "A nice Uyghur restaurant with cool owners, food was well spiced and hand pulled noodles are cooked well. Overall one of the better Uyghur places I have tried, slightly expensive but would recommend if you are around that area"
   },
   {
     "name": "Beyzade Döner",
     "lat": 40.891599,
     "lng": 29.261486,
     "subtitle": "Pendik, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Beyzade+D%C3%B6ner/data=!4m2!3m1!1s0x14cadb6ecc204bc5:0x3e8657f6a57a7355"
+    "maps_url": "https://www.google.com/maps/place/Beyzade+D%C3%B6ner/data=!4m2!3m1!1s0x14cadb6ecc204bc5:0x3e8657f6a57a7355",
+    "score": 6.2,
+    "price": 3,
+    "comment": "A very average neighborhood döner place. There is nothing too significant about it, won't disappoint you but wouldn't recommend to someone explicitly either"
   },
   {
     "name": "Kilci Restaurant",
     "lat": 40.999773,
     "lng": 29.180773,
     "subtitle": "Ümraniye, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Kilci+Restaurant/data=!4m2!3m1!1s0x14cacf0946a2d215:0x70f9862e40c7a48e"
+    "maps_url": "https://www.google.com/maps/place/Kilci+Restaurant/data=!4m2!3m1!1s0x14cacf0946a2d215:0x70f9862e40c7a48e",
+    "score": 7.7,
+    "price": 2,
+    "comment": "The definition of \"esnaf lokantası\" - I was never sad to eat there during lunch at our workplace, and they have different varieties of classical Turkish dishes, most of them are pretty tasty too with a reasonable price"
   },
   {
     "name": "Bizim Lokanta",
-    "lat": 40.999691,
-    "lng": 29.208188,
-    "subtitle": "Sancaktepe, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Bizim+Lokanta/data=!4m2!3m1!1s0x14cacffca7177e39:0xec80f75d5704ffe9"
+    "lat": 40.997612,
+    "lng": 29.172581,
+    "subtitle": "Ümraniye, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Bizim+Lokanta/data=!4m2!3m1!1s0x14cacffca7177e39:0xec80f75d5704ffe9",
+    "score": 8.2,
+    "price": 1,
+    "comment": "A more professional take on classical \"esnaf lokantası\". Very good prices and portions and almost everything they cook is tasty. Good interior with multiple seating options and tea offerings too"
   },
   {
     "name": "Suflör Kadıköy",
     "lat": 40.989284,
     "lng": 29.029913,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Sufl%C3%B6r+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab98c7222d6bf:0xda9b6be121c3e1e0"
+    "maps_url": "https://www.google.com/maps/place/Sufl%C3%B6r+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab98c7222d6bf:0xda9b6be121c3e1e0",
+    "score": 7.5,
+    "price": 3,
+    "comment": "One of the coolest interior designs I've seen from a cafe. Their souffle is very tasty, well baked outside with runny inside, but pretty expensive for its size"
   },
   {
     "name": "Kayseri Mutfağı World Atlantis Avm",
-    "lat": 40.888336,
-    "lng": 29.284579,
+    "lat": 40.927217,
+    "lng": 29.309807,
     "subtitle": "Pendik, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Kayseri+Mutfa%C4%9F%C4%B1+World+Atlantis+Avm/data=!4m2!3m1!1s0x14cadb9932513689:0x6800ecdf4aa8e860"
+    "maps_url": "https://www.google.com/maps/place/Kayseri+Mutfa%C4%9F%C4%B1+World+Atlantis+Avm/data=!4m2!3m1!1s0x14cadb9932513689:0x6800ecdf4aa8e860",
+    "score": 6,
+    "price": 2,
+    "comment": "A chain place for Kayseri cuisine. A good place to use your Sodexo and try some mantı and other Kayseri dishes, but nothing too significant and wouldn't explicitly recommend"
   },
   {
     "name": "Vertical",
@@ -1284,343 +1389,468 @@
     "lng": 29.070968,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Vertical/data=!4m2!3m1!1s0x14cac70b171c0517:0x2f6be1b83029a9d6",
-    "pin_unverified": true
+    "score": 6.9,
+    "price": 3,
+    "comment": "A foodhal like place with common sitting area for different food options, Vertical was more like upscale food and cocktail place and they actually had some very nice cocktails. Their cafe de paris steak was cooked well, but not the best and slightly overpriced. Though I have to admit when your boss buys the dinner everything tastes better"
   },
   {
     "name": "Rulo Ezberbozan Lezzetler",
     "lat": 40.98866,
     "lng": 29.026184,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Rulo+Ezberbozan+Lezzetler/data=!4m2!3m1!1s0x14cab8665053a68d:0x1eb81bdfb8851dd9"
+    "maps_url": "https://www.google.com/maps/place/Rulo+Ezberbozan+Lezzetler/data=!4m2!3m1!1s0x14cab8665053a68d:0x1eb81bdfb8851dd9",
+    "score": 8.7,
+    "price": 1,
+    "comment": "The man the myth the legend best price to food ratio place in all of Kadıköy, doesn't even taste bad they have some nice vegetarian options (mostly like falafel and mücver). If you are hungry and don't want to spend much time and money its the ideal place"
   },
   {
     "name": "Şile Mersin Tantuni",
     "lat": 41.173926,
     "lng": 29.609917,
     "subtitle": "Şile, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/%C5%9Eile+Mersin+Tantuni/data=!4m2!3m1!1s0x409e32f5be4c4ebf:0xb1acd8d8ba19db48"
+    "maps_url": "https://www.google.com/maps/place/%C5%9Eile+Mersin+Tantuni/data=!4m2!3m1!1s0x409e32f5be4c4ebf:0xb1acd8d8ba19db48",
+    "score": 5.9,
+    "price": 2,
+    "comment": "Tasty, but very oily and slightly upsets your stomach. But from my experience most of the time thats what you get when you order Tantuni, so not bad overall"
   },
   {
     "name": "Vanilya Sile",
     "lat": 41.171646,
     "lng": 29.626923,
     "subtitle": "Şile, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Vanilya+Sile/data=!4m2!3m1!1s0x409e337aee413e71:0xb6c6a5accc48bf53"
+    "maps_url": "https://www.google.com/maps/place/Vanilya+Sile/data=!4m2!3m1!1s0x409e337aee413e71:0xb6c6a5accc48bf53",
+    "score": 8.8,
+    "price": 3,
+    "comment": "One of the best views for a caffee I have seen. Their San Sebastian is one of the best I have tasted as well. If you are in Şile, definitely worth giving a try wouldn't disappoint, only downside is its slightly expensive but worth it"
   },
   {
     "name": "Ismail Usta Kokoreç",
     "lat": 40.916607,
     "lng": 29.304874,
     "subtitle": "Pendik, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Ismail+Usta+Kokore%C3%A7/data=!4m2!3m1!1s0x14cada391db26427:0x8fc952b324e0fb97"
+    "maps_url": "https://www.google.com/maps/place/Ismail+Usta+Kokore%C3%A7/data=!4m2!3m1!1s0x14cada391db26427:0x8fc952b324e0fb97",
+    "score": 6,
+    "price": 2,
+    "comment": "The only kokoreç I have eaten in my life, but my friends say its a good place so there is that. It is just a small shop next to the door with good prices, so if you are around there try it why not"
   },
   {
     "name": "AYUMİ SUSHİ BAR",
-    "lat": 40.972714,
-    "lng": 29.183345,
+    "lat": 40.922473,
+    "lng": 29.159248,
     "subtitle": "Maltepe, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/AYUM%C4%B0+SUSH%C4%B0+BAR/data=!4m2!3m1!1s0x14cac58052b1b271:0x1f9120535b910de3"
+    "maps_url": "https://www.google.com/maps/place/AYUM%C4%B0+SUSH%C4%B0+BAR/data=!4m2!3m1!1s0x14cac58052b1b271:0x1f9120535b910de3",
+    "score": 6,
+    "price": 4,
+    "comment": "My guilty pleasure, used a lot of yemeksepeti discount coupons here while watching Prens. Again, not a very good asian quality dish, but very tasty because it has a lot of oil and msg. Portions are okay but prices are high, worth only with those yemeksepeti coupons"
   },
   {
     "name": "Antephan Künefe Kurtköy",
     "lat": 40.914985,
     "lng": 29.302815,
     "subtitle": "Pendik, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Antephan+K%C3%BCnefe+Kurtk%C3%B6y/data=!4m2!3m1!1s0x14cadb5efb8caca9:0xe4a0bc0195f5d531"
+    "maps_url": "https://www.google.com/maps/place/Antephan+K%C3%BCnefe+Kurtk%C3%B6y/data=!4m2!3m1!1s0x14cadb5efb8caca9:0xe4a0bc0195f5d531",
+    "score": 6.5,
+    "price": 3,
+    "comment": "A chain künefe shop for apk supporters, but overall not bad tastewise. Price is slightly high, but wouldn't disappoint if you prefer to eat there"
   },
   {
     "name": "TT Tantuni",
-    "lat": 40.874687,
-    "lng": 29.342156,
+    "lat": 40.872139,
+    "lng": 29.326836,
     "subtitle": "Tuzla, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/TT+Tantuni/data=!4m2!3m1!1s0x14cad9421c913533:0x828e5fead481d3a6"
+    "maps_url": "https://www.google.com/maps/place/TT+Tantuni/data=!4m2!3m1!1s0x14cad9421c913533:0x828e5fead481d3a6",
+    "score": 7.7,
+    "price": 2,
+    "comment": "One of the better tantuni places I have tried in Istanbul. It doesn't leave an unpleasant feeling in your stomach after you eat unlike most other tantuni places, and the portions & prices are pretty reasonable too, location is a bit random"
   },
   {
     "name": "Dönerci Ali Usta",
     "lat": 40.920697,
     "lng": 29.156683,
     "subtitle": "Maltepe, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/D%C3%B6nerci+Ali+Usta/data=!4m2!3m1!1s0x14cac413df29966b:0x67f0c68c497a09f2"
+    "maps_url": "https://www.google.com/maps/place/D%C3%B6nerci+Ali+Usta/data=!4m2!3m1!1s0x14cac413df29966b:0x67f0c68c497a09f2",
+    "score": 8.3,
+    "price": 2,
+    "comment": "Possibly the best \"chain\" döner place out there. They offer steak döner, and it is pretty fresh since its crowded and the meat doesn't go stale for a long time. There are many seating options with multiple floors, the side dishes are also well prepared. It is not like a very \"gourmet\" and the best döner out there, but definitely one of the most solid choices"
   },
   {
     "name": "EHDİŞAM KÜNEFE",
-    "lat": 40.941196,
-    "lng": 29.222743,
-    "subtitle": "Kartal, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/EHD%C4%B0%C5%9EAM+K%C3%9CNEFE/data=!4m2!3m1!1s0x14cac5372ddcbe7f:0x67345a5ce786a2b8"
-  },
-  {
-    "name": "-",
-    "lat": 41.043538,
-    "lng": 29.005235,
-    "subtitle": "Beşiktaş, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/-/data=!4m2!3m1!1s0x14cab7a1f5f48747:0x1e098dd54cacde70"
+    "lat": 40.915583,
+    "lng": 29.148623,
+    "subtitle": "Maltepe, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/EHD%C4%B0%C5%9EAM+K%C3%9CNEFE/data=!4m2!3m1!1s0x14cac5372ddcbe7f:0x67345a5ce786a2b8",
+    "score": 9,
+    "price": 3,
+    "comment": "Best künefe I ate in Istanbul. Very fresh, crispy, tasty and prepared well. Ambiance is nice and spacious, with multiple different dessert options as well. Would definitely recommend, albeit the price is slightly expensive"
   },
   {
     "name": "Midpoint",
     "lat": 41.031448,
     "lng": 28.97596,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Midpoint/data=!4m2!3m1!1s0x14cab9e008f5aeed:0x847914abee075d94"
+    "maps_url": "https://www.google.com/maps/place/Midpoint/data=!4m2!3m1!1s0x14cab9e008f5aeed:0x847914abee075d94",
+    "score": 5.8,
+    "price": 3,
+    "comment": "Just your casual Midpoint chain, interior design is really good and spacious in a central location, but rest of the things (taste, quality of the food etc) are just average and price is above average, so not the worst but not good either"
   },
   {
     "name": "Pizza Circasso",
     "lat": 41.043645,
     "lng": 29.009826,
     "subtitle": "Beşiktaş, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Pizza+Circasso/data=!4m2!3m1!1s0x14cab7a2df7c1d47:0x1c18c163a9b05eb1"
+    "maps_url": "https://www.google.com/maps/place/Pizza+Circasso/data=!4m2!3m1!1s0x14cab7a2df7c1d47:0x1c18c163a9b05eb1",
+    "score": 8.7,
+    "price": 2,
+    "comment": "One of the tastiest Italian style pizza I have tried in Istanbul. They have a pizza oven which elevates the taste and baking of the dough significantly. Tried both the classical margarita and also one of their specialty and both were pretty good. Interior design is also very cool with reasonable prices, would recommend giving it a try"
   },
   {
     "name": "Geççi Maslak",
     "lat": 41.113728,
     "lng": 29.01882,
     "subtitle": "Sarıyer, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Ge%C3%A7%C3%A7i+Maslak/data=!4m2!3m1!1s0x14cab5f3f1f69357:0xcb01b215a67c22d7"
+    "maps_url": "https://www.google.com/maps/place/Ge%C3%A7%C3%A7i+Maslak/data=!4m2!3m1!1s0x14cab5f3f1f69357:0xcb01b215a67c22d7",
+    "score": 7,
+    "price": 4,
+    "comment": "A very \"extreme\" place - authentic, tasty, small and expensive. Their concept is being \"yörük (like nomad)\" and using goat meat. Tried a few of their items and they were actually very tasty, cooked well so you don't get disturbed by the natural odor of goat and it melts in your mouth, but the place is small, crowded and very expensive in a very random location inside an industrial zone. Overall if you somehow come around this area worth giving it a try"
   },
   {
     "name": "Beşiktaş Zeytindalı Kahvaltı",
     "lat": 41.043554,
     "lng": 29.002946,
     "subtitle": "Beşiktaş, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Be%C5%9Fikta%C5%9F+Zeytindal%C4%B1+Kahvalt%C4%B1/data=!4m2!3m1!1s0x14cab7a1d0cfa4e3:0xf670f905d4bbfba8"
+    "maps_url": "https://www.google.com/maps/place/Be%C5%9Fikta%C5%9F+Zeytindal%C4%B1+Kahvalt%C4%B1/data=!4m2!3m1!1s0x14cab7a1d0cfa4e3:0xf670f905d4bbfba8",
+    "score": 7.1,
+    "price": 2,
+    "comment": "My friend says its the second best breakfast place in the breakfast street of Beşiktaş - when you set foot in that street you are welcomed by different workers that try to sit you down in their restaurant. It was better than I expected, the street overall had a tourist-trap vibe (which is probably the case) but the pastries here were tasty, with nice outdoor seating and reasonable prices"
   },
   {
     "name": "Swivel Cafe & Bakery",
     "lat": 40.990398,
     "lng": 29.024714,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Swivel+Cafe+%26+Bakery/data=!4m2!3m1!1s0x14cab93a33f1e299:0x9c20fd47a879b89d"
+    "maps_url": "https://www.google.com/maps/place/Swivel+Cafe+%26+Bakery/data=!4m2!3m1!1s0x14cab93a33f1e299:0x9c20fd47a879b89d",
+    "score": 4.4,
+    "price": 4,
+    "comment": "Social media hyped chimney cake spot. Chimney cake itself is very overrated in the first place (yes, in Europe too) and this place doesn't even make them good. Wouldn't recommend (it is funny that while I am writing this review they are baking Chimney cake on Masterchef lol)"
   },
   {
     "name": "Asuman Moda",
     "lat": 40.983705,
     "lng": 29.026518,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Asuman+Moda/data=!4m2!3m1!1s0x14cab86108de955f:0xe4d33df65916b71f"
+    "maps_url": "https://www.google.com/maps/place/Asuman+Moda/data=!4m2!3m1!1s0x14cab86108de955f:0xe4d33df65916b71f",
+    "score": 6.4,
+    "price": 4,
+    "comment": "One of the most popular cafe/chocolateries in Kadıköy, the decorations & interior is really cute especially around new year. Their chocolates and pastries are tasty too, but very overpriced and you have to wait in a queue to find seating because of all the hype"
   },
   {
     "name": "Lacolli Tiramisu",
     "lat": 40.984649,
     "lng": 29.023773,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Lacolli+Tiramisu/data=!4m2!3m1!1s0x14cab912c9a7eecf:0x190fb1b06d252254"
+    "maps_url": "https://www.google.com/maps/place/Lacolli+Tiramisu/data=!4m2!3m1!1s0x14cab912c9a7eecf:0x190fb1b06d252254",
+    "score": 7.1,
+    "price": 2,
+    "comment": "A very solid tiramisu option, nice little place with a few options, has indoor and outdoor seating options and prices are fair too"
   },
   {
     "name": "Moda da Nata",
     "lat": 40.985954,
     "lng": 29.027313,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Moda+da+Nata/data=!4m2!3m1!1s0x14cab9b60159f7a3:0x8669fea19bb0c628"
+    "maps_url": "https://www.google.com/maps/place/Moda+da+Nata/data=!4m2!3m1!1s0x14cab9b60159f7a3:0x8669fea19bb0c628",
+    "score": 6.6,
+    "price": 3,
+    "comment": "The most popular nata place possibly in all of Turkiye. Tasty and well made, with various flavour options. However, very limited seating and there is always some queue outside. It is also overpriced fwiw, therefore definitely worth giving it a try but wouldn't be a regular there"
   },
   {
     "name": "Say Cheese",
     "lat": 40.98596,
     "lng": 29.027111,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Say+Cheese/data=!4m2!3m1!1s0x14cab929b6d392f3:0x8af4eaac444967d7"
+    "maps_url": "https://www.google.com/maps/place/Say+Cheese/data=!4m2!3m1!1s0x14cab929b6d392f3:0x8af4eaac444967d7",
+    "score": 6.7,
+    "price": 3,
+    "comment": "Pasta in cheese wheel. Nice concept but got hyped too much in social media, very limited seating with a long queue most of the time. Price is also a little expensive given its portion, so worth giving it a try but nothing more"
   },
   {
     "name": "Morn",
     "lat": 40.983797,
     "lng": 29.033333,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Morn/data=!4m2!3m1!1s0x14cab94fd2ec80c7:0xf703806dea35c255"
+    "maps_url": "https://www.google.com/maps/place/Morn/data=!4m2!3m1!1s0x14cab94fd2ec80c7:0xf703806dea35c255",
+    "score": 7.3,
+    "price": 3,
+    "comment": "A great brunch/breakfast option in Kadıköy. Very chill street, good indoor and outdoor seating options with various items in the menu. Their sucuklu yumurta was done well, but nothing exceptional. I really enjoyed their çılbır tho and would recommend it, my friend liked their french toast too"
   },
   {
     "name": "Tatar Salim",
     "lat": 40.989498,
     "lng": 29.024416,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Tatar+Salim/data=!4m2!3m1!1s0x14cab867bc394145:0xf1e4b12c689f9c6a"
+    "maps_url": "https://www.google.com/maps/place/Tatar+Salim/data=!4m2!3m1!1s0x14cab867bc394145:0xf1e4b12c689f9c6a",
+    "score": 6.3,
+    "price": 3,
+    "comment": "One of the most popular döner places, but I think it is very overrated. Both the portion and the price is not the best, there is only döner without any kind of proper side dish or other meal options. Quality of their meat is actually nice, but overall I think there are better options out there. (I brought my friends there to eat Tatar food without doing prior research, it was sad to see that it was actually just a regular döner place lol)"
   },
   {
     "name": "KROREN RESTAURANT LEVENT",
     "lat": 41.080065,
     "lng": 29.008837,
     "subtitle": "Şişli, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/KROREN+RESTAURANT+LEVENT/data=!4m2!3m1!1s0x14cab7929b25a625:0x9f1e7b07c0a9bf38"
+    "maps_url": "https://www.google.com/maps/place/KROREN+RESTAURANT+LEVENT/data=!4m2!3m1!1s0x14cab7929b25a625:0x9f1e7b07c0a9bf38",
+    "score": 7.3,
+    "price": 1,
+    "comment": "Large portions, hand pulled noodles. One of the better noodles I ate, but the broth is just mid. Price is pretty good as well, only issue is it took them very long to prepare our order, but overall would recommend giving it a try and you can watch them pull the noodles as well"
   },
   {
     "name": "Kadıköy Midyecisi",
     "lat": 40.988021,
     "lng": 29.02418,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Kad%C4%B1k%C3%B6y+Midyecisi/data=!4m2!3m1!1s0x14cab9de75f25501:0x3ed5ed4707b7f2be"
+    "maps_url": "https://www.google.com/maps/place/Kad%C4%B1k%C3%B6y+Midyecisi/data=!4m2!3m1!1s0x14cab9de75f25501:0x3ed5ed4707b7f2be",
+    "score": 6.9,
+    "price": 3,
+    "comment": "The most popular midye place in Kadıköy, it is a solid option to bring someone to try midye for the first time (well it was the same for me) and a large indoor seating option too"
   },
   {
     "name": "Konoha Suadiye",
     "lat": 40.956102,
     "lng": 29.088203,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Konoha+Suadiye/data=!4m2!3m1!1s0x14cac7bba327b161:0x35e5799342f74ac7"
+    "maps_url": "https://www.google.com/maps/place/Konoha+Suadiye/data=!4m2!3m1!1s0x14cac7bba327b161:0x35e5799342f74ac7",
+    "score": 6,
+    "price": 3,
+    "comment": "The \"mid\" location of Konoha. Again just like my other entries, it’s a regular asian place in Istanbul, but the regular asian places in Istanbul are not so good. Prices are slightly high, but on the upside the interior and overall decoration/ vibe is very cool. Fun fact I wont a free bento box when we went there as Sutjek (Japanese culture club in Sabancı) because I had the best university entrance exam score lol, it was the only time my 94th place had a good use for me"
   },
   {
     "name": "Konoha Akaretler",
-    "lat": 41.038335,
-    "lng": 29.00856,
-    "subtitle": "Fatih, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Konoha+Akaretler/data=!4m2!3m1!1s0x14cab799a22f19ff:0x42f499c6d1bba6f"
+    "lat": 41.044008,
+    "lng": 29.00298,
+    "subtitle": "Beşiktaş, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Konoha+Akaretler/data=!4m2!3m1!1s0x14cab799a22f19ff:0x42f499c6d1bba6f",
+    "score": 7.8,
+    "price": 3,
+    "comment": "The better Konoha location, again has a very nice interior design but also the taste was better overall. In addition, their tees are one of the best I have tried, so would definitely recommend it. Only downside is its slightly overpriced, and public transportation around that area is not so good"
   },
   {
     "name": "Konoha",
     "lat": 40.998729,
     "lng": 29.039267,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Konoha/data=!4m2!3m1!1s0x14cab80949a20e91:0xf2012787c787352"
+    "maps_url": "https://www.google.com/maps/place/Konoha/data=!4m2!3m1!1s0x14cab80949a20e91:0xf2012787c787352",
+    "score": 5.8,
+    "price": 3,
+    "comment": "The weakest konoha of the 3 I have visited, slightly overpriced regular asian place in Istanbul with nice ambiance"
   },
   {
     "name": "Kimyon Kadıköy",
     "lat": 40.98675,
     "lng": 29.02677,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Kimyon+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cad06877f41663:0x3521c8fc32bcf708"
+    "maps_url": "https://www.google.com/maps/place/Kimyon+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cad06877f41663:0x3521c8fc32bcf708",
+    "score": 6,
+    "price": 3,
+    "comment": "The most chain-like kebap restaurant out there without being bad, a decent place with many different food options and with decent prices"
   },
   {
     "name": "Cm Noodle",
     "lat": 40.988963,
     "lng": 29.027327,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Cm+Noodle/data=!4m2!3m1!1s0x14cab9eeff667023:0x1ea40458ada24151"
+    "maps_url": "https://www.google.com/maps/place/Cm+Noodle/data=!4m2!3m1!1s0x14cab9eeff667023:0x1ea40458ada24151",
+    "score": 5.9,
+    "price": 3,
+    "comment": "Yet another slightly overpriced regular asian restaurant in Istanbul. I don't know why but asian restaurants in Istanbul is always missing something compared to their european counterparts. You wouldn't be sad to eat here, but wouldn't recommend either"
   },
   {
     "name": "Burrito Shop Kadıköy",
     "lat": 40.988292,
     "lng": 29.026668,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Burrito+Shop+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9be0929fefd:0x6e92beec64ffec27"
+    "maps_url": "https://www.google.com/maps/place/Burrito+Shop+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9be0929fefd:0x6e92beec64ffec27",
+    "score": 4.3,
+    "price": 4,
+    "comment": "Small portions, cramped, below average taste, expensive price point. Just like asian, our mexican restaurant game has not been so good in Turkiye"
   },
   {
     "name": "Kebo Kadıköy",
     "lat": 40.990066,
     "lng": 29.022674,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Kebo+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9d446622819:0x9ae169bd190a5be"
+    "maps_url": "https://www.google.com/maps/place/Kebo+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9d446622819:0x9ae169bd190a5be",
+    "score": 6.6,
+    "price": 1,
+    "comment": "Out of all the chain döner places this one is one of the better ones unironically, quick tasty at a good price point. The meat is not high quality, but it doesnt matter since you get the flavour from the sauces and pickles etc. mostly. Also nice smelling wet wipes"
   },
   {
     "name": "1971Döner",
     "lat": 40.988339,
     "lng": 29.028326,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/1971D%C3%B6ner/data=!4m2!3m1!1s0x14cab9024ac2de13:0x5e3c2255c32388da"
+    "maps_url": "https://www.google.com/maps/place/1971D%C3%B6ner/data=!4m2!3m1!1s0x14cab9024ac2de13:0x5e3c2255c32388da",
+    "score": 8.9,
+    "price": 2,
+    "comment": "Close to being the best yaprak döner I ate in Istanbul, probably second place behind Bayramoğlu. Very small hole in the wall but very high quality meat at a reasonable price. Small interior, so ideal to grab and eat at moda sahil, would definitely recommend"
   },
   {
     "name": "tiramio tiramisu",
     "lat": 40.985274,
     "lng": 29.02606,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/tiramio+tiramisu/data=!4m2!3m1!1s0x14cab9a3206a8595:0x19d2f176faa61545"
+    "maps_url": "https://www.google.com/maps/place/tiramio+tiramisu/data=!4m2!3m1!1s0x14cab9a3206a8595:0x19d2f176faa61545",
+    "score": 7.5,
+    "price": 2,
+    "comment": "Good solid tiramisu at a reasonable price, you get what you expected. There is only 1 seat, so its more like a to-go place"
   },
   {
     "name": "Kızıl Sakal Sandviç",
     "lat": 40.987288,
     "lng": 29.027317,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/K%C4%B1z%C4%B1l+Sakal+Sandvi%C3%A7/data=!4m2!3m1!1s0x14cab94eb0629d87:0x6885505ae1d47eb0"
+    "maps_url": "https://www.google.com/maps/place/K%C4%B1z%C4%B1l+Sakal+Sandvi%C3%A7/data=!4m2!3m1!1s0x14cab94eb0629d87:0x6885505ae1d47eb0",
+    "score": 7,
+    "price": 3,
+    "comment": "Very popular and crowded, but overall it was pretty okay. Their bread is fresh and sauces they use (especially the eggplant one) are very tasty, rest of the ingredients are around average. Portion sizes are slightly small and a little on the expensive side, but overall not a bad experience (Owner is the Masterchef champion Eren Kaşıkçı who recently passed away, RIP)"
   },
   {
     "name": "Kızılkayalar Kadıköy",
     "lat": 40.990508,
     "lng": 29.024365,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/K%C4%B1z%C4%B1lkayalar+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab867dcaa822f:0x2744a611036ff09"
+    "maps_url": "https://www.google.com/maps/place/K%C4%B1z%C4%B1lkayalar+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab867dcaa822f:0x2744a611036ff09",
+    "score": 3.8,
+    "price": 2,
+    "comment": "I don't know why this place is so popular, just some quick and low quality food"
   },
   {
     "name": "COLD NERON",
     "lat": 40.988231,
     "lng": 29.028067,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/COLD+NERON/data=!4m2!3m1!1s0x14cab9d44b8c4029:0xc0f23b4ce2c76266"
+    "maps_url": "https://www.google.com/maps/place/COLD+NERON/data=!4m2!3m1!1s0x14cab9d44b8c4029:0xc0f23b4ce2c76266",
+    "score": 9,
+    "price": 4,
+    "comment": "My favourite ice cream place in Istanbul. They don't have that many flavours but all of them are really high quality and delicious. They bake their cones on spot fresh as well. Everything tastewise is very good, only downsides are it is expensive and there isn't much seating options, but overall would definitely recommend"
   },
   {
     "name": "Sayla Manti",
     "lat": 40.988763,
     "lng": 29.024954,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Sayla+Manti/data=!4m2!3m1!1s0x14cab867a8bd08f5:0x2d1b71cbc4adf4d8"
+    "maps_url": "https://www.google.com/maps/place/Sayla+Manti/data=!4m2!3m1!1s0x14cab867a8bd08f5:0x2d1b71cbc4adf4d8",
+    "score": 7,
+    "price": 2,
+    "comment": "A nice place in Kadıköy to eat some mantı and çiğbörek. Tasty but nothing extraordinary, at a reasonable price and a reasonable portion"
   },
   {
     "name": "Sliceguy Pizza",
     "lat": 40.986504,
     "lng": 29.026709,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Sliceguy+Pizza/data=!4m2!3m1!1s0x14cab9723a023f4b:0xd8db29fb427230db"
+    "maps_url": "https://www.google.com/maps/place/Sliceguy+Pizza/data=!4m2!3m1!1s0x14cab9723a023f4b:0xd8db29fb427230db",
+    "score": 4.8,
+    "price": 2,
+    "comment": "Just your regular chain 2 a.m. pizza spot. One thing to note is that they have the most powerful garlic bread I have ever eaten, you can smell it from 2 blocks away and its very sharp, so if you are into that give it a try"
   },
   {
     "name": "Paitan Ramen and Gyoza House",
     "lat": 40.995133,
     "lng": 29.030155,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Paitan+Ramen+and+Gyoza+House/data=!4m2!3m1!1s0x14cab93782d6d739:0xac51f8d2c2db0999"
+    "maps_url": "https://www.google.com/maps/place/Paitan+Ramen+and+Gyoza+House/data=!4m2!3m1!1s0x14cab93782d6d739:0xac51f8d2c2db0999",
+    "score": 8.8,
+    "price": 4,
+    "comment": "Possibly the best ramen meat I have eaten (including the ones I tried in Europe), for some reason that slice of meat (beef chashu) they put on top of their ramen is so tasty and rich. The rest of the ingredients (noodles, broth, vegetables) are above average for Istanbul standards, but subpar compared to upper tier european counterparts. Price is a bit expensive and portions are on the smaller side. Interior is cozy and nice, service took some time but overall it was a pleasant experience, one of the better options for asian food in Istanbul"
   },
   {
     "name": "2Bites",
     "lat": 40.985392,
     "lng": 29.025775,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/2Bites/data=!4m2!3m1!1s0x14cab9c86e0c1df7:0x9248478cff091c21"
+    "maps_url": "https://www.google.com/maps/place/2Bites/data=!4m2!3m1!1s0x14cab9c86e0c1df7:0x9248478cff091c21",
+    "score": 8,
+    "price": 3,
+    "comment": "One of the tastiest burgers I have eaten. But it is very very oily so most of the taste comes from that. It is a really popular spot and took quite some time to prepare our dishes, and price is a bit expensive but worth giving it a try"
   },
   {
     "name": "Magnus Handmade Burgers",
     "lat": 40.988831,
     "lng": 29.027609,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Magnus+Handmade+Burgers/data=!4m2!3m1!1s0x14cab982ed32ef03:0x1f2c24cef7f770b9"
+    "maps_url": "https://www.google.com/maps/place/Magnus+Handmade+Burgers/data=!4m2!3m1!1s0x14cab982ed32ef03:0x1f2c24cef7f770b9",
+    "score": 5.9,
+    "price": 3,
+    "comment": "Had higher expectations from there, overall a solid burger but the place is a bit cramped and the service took quite some time. Portion sizes are relatively small and on the higher end for the price, overall not the worst but wouldn't recommend."
   },
   {
     "name": "Basta! Street Food Bar",
     "lat": 40.989222,
     "lng": 29.02688,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Basta!+Street+Food+Bar/data=!4m2!3m1!1s0x14cab8663f76a41d:0xa306aea5a27ed1df"
+    "maps_url": "https://www.google.com/maps/place/Basta!+Street+Food+Bar/data=!4m2!3m1!1s0x14cab8663f76a41d:0xa306aea5a27ed1df",
+    "score": 8,
+    "price": 3,
+    "comment": "The famous Vedat Milör place. Very popular, hyped and crowded with little space to sit. However, both the burger and wrap is tasty and somewhat unique, would recommend them for those that like lamb meat especially. The portions are small and the price is high, so just give it a try to see if it is something for you during a non-peak hour"
   },
   {
     "name": "Betro Burger Kadıköy",
-    "lat": 41.021148,
-    "lng": 28.973658,
-    "subtitle": "Fatih, Istanbul, Turkey",
-    "pin_unverified": true,
-    "maps_url": "https://www.google.com/maps/place/Betro+Burger+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9e9acb2f707:0x806d0be4a6d6390d"
+    "lat": 40.993928,
+    "lng": 29.051436,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "maps_url": "https://www.google.com/maps/place/Betro+Burger+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9e9acb2f707:0x806d0be4a6d6390d",
+    "score": 6,
+    "price": 2,
+    "comment": "Their burger is \"closed\" so wrapped around a circular burger bun. Price and ambiance is okay, tastewise its nothing too significant, just an overall solid option if you are hungry"
   },
   {
     "name": "Miso Ramen Moda",
     "lat": 40.984092,
     "lng": 29.02941,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Miso+Ramen+Moda/data=!4m2!3m1!1s0x14cab944f8ac53a1:0x9c0cd3249dd85151"
+    "maps_url": "https://www.google.com/maps/place/Miso+Ramen+Moda/data=!4m2!3m1!1s0x14cab944f8ac53a1:0x9c0cd3249dd85151",
+    "score": 5.7,
+    "price": 3,
+    "comment": "Assemble-your-bowl kind of ramen place. Pretty similar to average asian places in Istanbul with a slightly smaller portion. Overall wouldn't recommend, but not like a very bad place, just carries the \"unexplained-reason-behind-why-most-asian-places-in-Istanbul-is-the-same-mid-taste\" banner like most other places"
   },
   {
     "name": "Ümran",
     "lat": 40.978164,
     "lng": 29.070849,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/%C3%9Cmran/data=!4m2!3m1!1s0x14cac771e93e4e35:0xc934bfe7f4fd3212"
+    "maps_url": "https://www.google.com/maps/place/%C3%9Cmran/data=!4m2!3m1!1s0x14cac771e93e4e35:0xc934bfe7f4fd3212",
+    "score": 7,
+    "price": 3,
+    "comment": "One of their sandwiches (with pesto and fumed meat) was one of the tastiest sandwiches I have ever tried. But location is a bit off, portions are kind of small and price is slightly high, and not all of their sandwiches are at that level"
   },
   {
     "name": "frunch",
     "lat": 40.985011,
     "lng": 29.026685,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/frunch/data=!4m2!3m1!1s0x14cab9ef502cee89:0x8fe62a056f4437b5"
+    "maps_url": "https://www.google.com/maps/place/frunch/data=!4m2!3m1!1s0x14cab9ef502cee89:0x8fe62a056f4437b5",
+    "score": 5.5,
+    "price": 3,
+    "comment": "On the lower end of the spectrum for sandwich places category, something was off about it and its closed now too, sadge"
   },
   {
     "name": "Vico Sandwiches & More",
     "lat": 40.981006,
     "lng": 29.023311,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Vico+Sandwiches+%26+More/data=!4m2!3m1!1s0x14cab9c9a5315fef:0xa3a615ef65716365"
+    "maps_url": "https://www.google.com/maps/place/Vico+Sandwiches+%26+More/data=!4m2!3m1!1s0x14cab9c9a5315fef:0xa3a615ef65716365",
+    "score": 9.1,
+    "price": 3,
+    "comment": "The \"spot\" for me and Cem to eat sandwiches. Very tasty, multiple different options to choose from and all of them are very solid. Both the focaccia bread and the ingredients are very fresh. Location is ideal to grab and eat at moda sahil, not much seating options in there anyways. Portion sizes are okay, price is slightly high but overall worth it for us"
   },
   {
     "name": "Bubada Club Sandwiches & More",
     "lat": 40.98463,
     "lng": 29.026971,
     "subtitle": "Kadıköy, Istanbul, Turkey",
-    "maps_url": "https://www.google.com/maps/place/Bubada+Club+Sandwiches+%26+More/data=!4m2!3m1!1s0x14cab8613fa396a9:0xb509bf3e4bd5189f"
+    "maps_url": "https://www.google.com/maps/place/Bubada+Club+Sandwiches+%26+More/data=!4m2!3m1!1s0x14cab8613fa396a9:0xb509bf3e4bd5189f",
+    "score": 5.9,
+    "price": 3,
+    "comment": "Mediocre sandwich, not like its bad or does something specifically wrong but there are better options out there to eat your regular italian style focaccio sandwiches"
   }
 ]

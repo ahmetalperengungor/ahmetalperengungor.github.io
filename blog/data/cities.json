@@ -1,8 +1,342 @@
 [
-  {"name": "Tübingen", "subtitle": "Baden-Württemberg, Germany", "score": 9.0, "date": "2025-10",
-   "comment": "SAMPLE entry: replace with your own rating. Colourful riverside old town, very student-y.", "tags": ["old town", "river"],
-   "lat": 48.5216, "lng": 9.0576},
-  {"name": "Barcelona", "subtitle": "Catalonia, Spain", "score": 8.7, "date": "2026-05",
-   "comment": "SAMPLE entry: replace with your own rating. Beach and architecture in one trip.", "tags": ["coast", "architecture"],
-   "lat": 41.3874, "lng": 2.1686}
+  {
+    "name": "Ordu",
+    "score": 3.1,
+    "subtitle": "Turkey",
+    "ratings": {
+      "charm": 1,
+      "food": 6.5,
+      "nature": 8,
+      "walk": 2,
+      "things": 2,
+      "afford": 9.5,
+      "sights": 3
+    },
+    "lat": 40.981977,
+    "lng": 37.88129,
+    "comment": "Nice nature nothing else"
+  },
+  {
+    "name": "Batumi",
+    "score": 9.1,
+    "subtitle": "Georgia",
+    "ratings": {
+      "charm": 8.5,
+      "food": 10,
+      "nature": 8.5,
+      "walk": 8.5,
+      "things": 7,
+      "afford": 9,
+      "sights": 6.5
+    },
+    "lat": 41.649286,
+    "lng": 41.638846,
+    "comment": "One of my fav cities, incredible food at a very good price. Good nature, walkable, dogs everywehere"
+  },
+  {
+    "name": "Ankara",
+    "score": 5.7,
+    "subtitle": "Turkey",
+    "ratings": {
+      "charm": 2,
+      "food": 9.5,
+      "nature": 1.5,
+      "walk": 1,
+      "things": 6.5,
+      "afford": 9,
+      "sights": 8
+    },
+    "lat": 39.925261,
+    "lng": 32.836749,
+    "comment": "To eat good food at a decent price, visit some musems and most importantly anıtkabir"
+  },
+  {
+    "name": "Denizli",
+    "score": 6.1,
+    "subtitle": "Turkey",
+    "comment": "Only for eating good food and travertenler & ancient cities",
+    "ratings": {
+      "charm": 3,
+      "food": 7.5,
+      "nature": 5,
+      "walk": 3,
+      "things": 9.5,
+      "sights": 9.5,
+      "afford": 8
+    },
+    "lat": 37.780826,
+    "lng": 29.087566
+  },
+  {
+    "name": "Izmir",
+    "score": 7,
+    "subtitle": "Turkey",
+    "comment": "One of the best sea's and beaches, good food and weather",
+    "ratings": {
+      "charm": 5,
+      "food": 9,
+      "nature": 4.5,
+      "walk": 3,
+      "sights": 6.5,
+      "afford": 7
+    },
+    "lat": 38.430743,
+    "lng": 27.162781
+  },
+  {
+    "name": "Manisa",
+    "score": 3.8,
+    "subtitle": "Turkey",
+    "comment": "Only good optipn is to visit ancient cities and niobe, and to eat some good cheap food",
+    "ratings": {
+      "charm": 2,
+      "food": 7,
+      "nature": 4,
+      "walk": 6,
+      "sights": 5.5,
+      "afford": 9.5
+    },
+    "lat": 38.619424,
+    "lng": 27.428576
+  },
+  {
+    "name": "Çanakkale",
+    "score": 7.1,
+    "subtitle": "Turkey",
+    "comment": "Some important historical (mostly ww1 related) sights to see, some ancient cities, some nice beaches and nature etc.",
+    "ratings": {
+      "charm": 6.5,
+      "food": 9,
+      "nature": 6.5,
+      "walk": 6,
+      "sights": 7.5,
+      "afford": 9
+    },
+    "lat": 40.165041,
+    "lng": 26.422341
+  },
+  {
+    "name": "Bursa",
+    "score": 7,
+    "subtitle": "Turkey",
+    "comment": "One of the best culinary cities, quite some historical sightseeings and also natural spots",
+    "ratings": {
+      "charm": 3.5,
+      "food": 9.5,
+      "nature": 7,
+      "walk": 3,
+      "sights": 6.5,
+      "afford": 9
+    },
+    "lat": 40.203361,
+    "lng": 29.045979
+  },
+  {
+    "name": "Kocaeli",
+    "score": 2.1,
+    "subtitle": "Turkey",
+    "comment": "Only positive thing is its close to istanbul and have a few good food spots and is not very expensive",
+    "ratings": {
+      "charm": 1,
+      "food": 8.5,
+      "nature": 4,
+      "walk": 1,
+      "sights": 2,
+      "afford": 8
+    },
+    "lat": 40.748887,
+    "lng": 29.963978
+  },
+  {
+    "name": "Rome",
+    "score": 9.2,
+    "subtitle": "Italy",
+    "comment": "One city cannot have that many sightseeing spots, just so good",
+    "ratings": {
+      "charm": 9.5,
+      "food": 6.5,
+      "nature": 6,
+      "walk": 8.5,
+      "sights": 10,
+      "afford": 3.5
+    },
+    "lat": 41.89678,
+    "lng": 12.482467
+  },
+  {
+    "name": "Vatican City",
+    "score": 8.5,
+    "subtitle": "Vatican City",
+    "comment": "The vatican museum is so good, defnitely a must see, same for the basilica but incredibly crowded",
+    "ratings": {
+      "charm": 6.5,
+      "food": 5,
+      "nature": 2,
+      "walk": 10,
+      "sights": 10,
+      "afford": 3
+    },
+    "lat": 41.902175,
+    "lng": 12.453312
+  },
+  {
+    "name": "Milan",
+    "score": 6.6,
+    "subtitle": "Italy",
+    "comment": "actually almost nothing to do for such a large city",
+    "ratings": {
+      "charm": 6,
+      "food": 7.5,
+      "nature": 3,
+      "walk": 7.5,
+      "sights": 3.5,
+      "afford": 3.5
+    },
+    "lat": 45.465646,
+    "lng": 9.18347
+  },
+  {
+    "name": "Como",
+    "score": 7.9,
+    "subtitle": "Italy",
+    "comment": "incredible nature, lake and mountains, but overpriced and incredibly overcrowded",
+    "ratings": {
+      "charm": 7.5,
+      "food": 6.5,
+      "nature": 10,
+      "walk": 9,
+      "sights": 5,
+      "afford": 3
+    },
+    "lat": 45.806049,
+    "lng": 9.085836
+  },
+  {
+    "name": "Bellagio & Varenna",
+    "score": 7.8,
+    "subtitle": "Italy",
+    "comment": "Incredible atmosphere, nature, gardens and ambiance. But also incredibly crowded and expensive",
+    "ratings": {
+      "charm": 8,
+      "food": 3,
+      "nature": 10,
+      "walk": 10,
+      "sights": 6.5,
+      "afford": 1
+    },
+    "lat": 45.999517,
+    "lng": 9.274185
+  },
+  {
+    "name": "Lugano",
+    "score": 8.4,
+    "subtitle": "Switzerland",
+    "comment": "good nature, good. vibes, not crowded , lake como but without the crowd",
+    "ratings": {
+      "charm": 8.5,
+      "food": 4,
+      "nature": 9.5,
+      "walk": 8,
+      "sights": 5.5,
+      "afford": 2.5
+    },
+    "lat": 46.004883,
+    "lng": 8.95334
+  },
+  {
+    "name": "Zurich",
+    "score": 8.2,
+    "subtitle": "Switzerland",
+    "comment": "overhated, the lake has public transportation which is surreal on the foot of alps",
+    "ratings": {
+      "charm": 5.5,
+      "food": 2,
+      "nature": 9.5,
+      "walk": 8.5,
+      "sights": 6.5,
+      "afford": 2
+    },
+    "lat": 47.368644,
+    "lng": 8.537022
+  },
+  {
+    "name": "Basel",
+    "score": 6.7,
+    "subtitle": "Switzerland",
+    "comment": "very chill town, good vibes but not much to do and expensive",
+    "ratings": {
+      "charm": 8,
+      "food": 3.5,
+      "nature": 7,
+      "walk": 8.5,
+      "sights": 5.5,
+      "afford": 2.5
+    },
+    "lat": 47.559099,
+    "lng": 7.588601
+  },
+  {
+    "name": "Schaffhausen",
+    "score": 7.1,
+    "subtitle": "Switzerland",
+    "comment": "Rhinefalls is a must see, pther than that not much",
+    "ratings": {
+      "charm": 4,
+      "food": 2,
+      "nature": 8,
+      "walk": 7,
+      "sights": 9.5,
+      "afford": 2.5
+    },
+    "lat": 47.694755,
+    "lng": 8.63541
+  },
+  {
+    "name": "Konstanz",
+    "score": 8.7,
+    "subtitle": "Germany",
+    "comment": "Such a great vibe, great lake with alp views, nice old town, good swimming options",
+    "ratings": {
+      "charm": 8,
+      "sights": 6,
+      "food": 4,
+      "nature": 9,
+      "walk": 7.5,
+      "afford": 6
+    },
+    "lat": 47.671142,
+    "lng": 9.176134
+  },
+  {
+    "name": "Überlingen & Friedrichshafen",
+    "score": 6.2,
+    "subtitle": "Germany",
+    "comment": "Great for swimming, nice public and private beaches",
+    "ratings": {
+      "charm": 6,
+      "sights": 3,
+      "food": 4,
+      "nature": 9,
+      "walk": 9,
+      "afford": 7.5
+    },
+    "lat": 47.719308,
+    "lng": 9.306038
+  },
+  {
+    "name": "Füssen & Schwangau",
+    "score": 9.7,
+    "subtitle": "Germany",
+    "comment": "One of the best views - neuschwanstein, so special for me",
+    "ratings": {
+      "charm": 6,
+      "sights": 10,
+      "food": 5.5,
+      "nature": 10,
+      "walk": 9.5,
+      "afford": 6.5
+    },
+    "lat": 47.559445,
+    "lng": 10.743121
+  }
 ]

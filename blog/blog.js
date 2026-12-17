@@ -1,11 +1,23 @@
 /* Blog: categories, data loading, map and list rendering.
    To add a category: add it to GROUPS below and create data/<id>.json.
-   To add an entry: add an object to the matching data/<id>.json file (see data/README.md). */
+   To add an entry: add an object to the matching data/<id>.json file (see data/README.md).
+   A category may define `ratings` (extra 0-10 sub-scores, stored per entry as "ratings": {id: value}). */
+
+// Sub-scores for cities & towns, each 1 to 10 in steps of 0.5. All read the same way: 10 is always the
+// good end (so Affordability: 10 = very cheap, 1 = very expensive). `w` is the weight in the average.
+const CITY_RATINGS = [
+  { id: 'charm',     w: 3, label: 'Charm & crowd', hint: 'old town, architecture, atmosphere; 10 = uncrowded and genuine, 1 = overrun by tourists' },
+  { id: 'sights',    w: 3, label: 'To see',        hint: 'everything worth seeing: museums, historic and natural sights, landmarks' },
+  { id: 'food',      w: 2, label: 'Food',          hint: 'overall food scene' },
+  { id: 'nature',    w: 2, label: 'Nature',        hint: 'how much nature is part of the city\'s feel: green space, sea, river, mountains, views' },
+  { id: 'walk',      w: 1, label: 'Walkability',   hint: 'compact, pleasant on foot, public transport' },
+  { id: 'afford',    w: 1, label: 'Affordability', hint: '10 = very cheap, 1 = very expensive' },
+];
 
 const GROUPS = [
   { id: 'places', label: 'Places', map: true, cats: [
     { id: 'food',        label: 'Food places' },
-    { id: 'cities',      label: 'Cities & towns' },
+    { id: 'cities',      label: 'Cities & towns', ratings: CITY_RATINGS, evenScale: true },
     { id: 'museums',     label: 'Museums' },
     { id: 'churches',    label: 'Churches' },
     { id: 'sights',      label: 'Sights & other' },
@@ -112,6 +124,22 @@ function scoreColor(s, angle = 135) {
   const mix = (p, q) => p.map((v, k) => v + (q[k] - v) * t);
   return `linear-gradient(${angle}deg, ${hslStr(mix(a0, a1))}, ${hslStr(mix(b0, b1))})`;
 }
+// Categories with sub-scores (evenScale) use a plain linear red -> green scale over 1..10, because their
+// scores are spread across the whole range. The food scale above is deliberately skewed to 4..10.
+function evenColor(s) {
+  const f = (Math.max(1, Math.min(10, Number(s))) - 1) / 9;
+  return hslStr([8 + 142 * f, 32 + 43 * f, 31 + 8 * f]);
+}
+const colorFor = (s, angle) => current?.cat.evenScale ? evenColor(s) : scoreColor(s, angle);
+// Weighted mean of the sub-scores that are filled in (weights: `w` in CITY_RATINGS); null when none are
+function ratingAvg(e, ratings) {
+  let sum = 0, wsum = 0, n = 0;
+  for (const r of ratings || []) {
+    const v = parseFloat(e.ratings?.[r.id]);
+    if (isFinite(v)) { sum += v * (r.w || 1); wsum += r.w || 1; n++; }
+  }
+  return n ? { avg: sum / wsum, n } : null;
+}
 const mapsUrl = (e) => e.maps_url ||
   `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}`;
 
@@ -154,7 +182,15 @@ function cardHTML(e, isMap) {
   // the first tag is the main one (cuisine / kind): shown in the row itself, the rest only when expanded
   const main = e.tags?.[0], more = (e.tags || []).slice(1);
   const tags = more.length ? `<p class="tags">${more.map((t) => `<span>${esc(t)}</span>`).join('')}</p>` : '';
-  const expandable = !!(e.comment || facts.length || tags || urls.length);
+  const rated = (current.cat.ratings || []).filter((r) => isFinite(parseFloat(e.ratings?.[r.id])));
+  const rtRow = (label, v, cls = '', title = '') =>
+    `<div class="rt${cls}" title="${esc(title)}"><span class="rl">${esc(label)}</span>` +
+    `<span class="rbar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%;background:${evenColor(v)}"></i></span>` +
+    `<span class="rv">${scoreText(v)}</span></div>`;
+  const avg = ratingAvg(e, current.cat.ratings);
+  const ratings = rated.length ? `<div class="ratings">${rated.map((r) => rtRow(r.label, Number(e.ratings[r.id]), '', r.hint)).join('')}` +
+    (avg && avg.n > 1 ? rtRow('Average', avg.avg, ' avg', `Weighted mean of the sub-scores above (${current.cat.ratings.map((r) => `${r.label} ×${r.w || 1}`).join(', ')})`) : '') + `</div>` : '';
+  const expandable = !!(e.comment || facts.length || tags || urls.length || ratings);
   const open = expandable && current.open.has(e.id);
 
   const name = expandable
@@ -166,7 +202,7 @@ function cardHTML(e, isMap) {
   return `
     <li class="item${open ? ' open' : ''}" data-id="${esc(e.id)}">
       <div class="ihead${expandable ? '' : ' static'}">
-        <span class="score" style="--sc:${scoreColor(e.score)}">${scoreText(e.score)}</span>
+        <span class="score" style="--sc:${colorFor(e.score)}">${scoreText(e.score)}</span>
         <span><span class="iname">${name}${main ? `<span class="mtag">${esc(main)}</span>` : ''}</span>${loc ? `<span class="iloc">${loc}</span>` : ''}</span>
         ${expandable ? '<span class="chev" aria-hidden="true">▼</span>' : ''}
       </div>
@@ -174,6 +210,7 @@ function cardHTML(e, isMap) {
         <div>
           ${e.comment ? `<p>${esc(e.comment)}</p>` : ''}
           ${facts.length ? `<div class="facts">${facts.join('')}</div>` : ''}
+          ${ratings}
           ${tags}
         </div>
         ${urls.length ? carouselHTML(e, urls) : ''}
@@ -194,11 +231,16 @@ function visibleEntries() {
   const sort = $('sort').value;
   let list = current.entries.filter((e) => !q ||
     [e.name, e.subtitle, e.comment, ...(e.tags || [])].join(' ').toLowerCase().includes(q));
-  const by = {
-    score: (a, b) => b.score - a.score,
-    'score-asc': (a, b) => a.score - b.score,
-    name:  (a, b) => a.name.localeCompare(b.name),
-  }[sort];
+  const rv = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : -1; };   // unrated sinks to the bottom
+  const av = (e) => ratingAvg(e, current.cat.ratings)?.avg ?? -1;
+  const by = sort === 'avg' ? (a, b) => av(b) - av(a) || b.score - a.score
+    : sort.startsWith('r:')
+    ? (a, b) => rv(b, sort.slice(2)) - rv(a, sort.slice(2)) || b.score - a.score
+    : {
+      score: (a, b) => b.score - a.score,
+      'score-asc': (a, b) => a.score - b.score,
+      name:  (a, b) => a.name.localeCompare(b.name),
+    }[sort];
   return list.sort(by);
 }
 
@@ -236,7 +278,7 @@ function renderMarkers(list) {
     if (e.lat == null || e.lng == null) continue;
     const icon = L.divIcon({
       className: '',
-      html: `<div class="pin" style="background:${scoreColor(e.score, 180)}"><span>${scoreText(e.score)}</span></div>`,
+      html: `<div class="pin" style="background:${colorFor(e.score, 180)}"><span>${scoreText(e.score)}</span></div>`,
       iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28],
     });
     const m = L.marker([e.lat, e.lng], { icon, title: e.name })
@@ -295,6 +337,11 @@ async function show(catId) {
   $('view-title').textContent = cat.label;
   $('view-meta').textContent = 'Loading…';
   $('search').value = '';
+  // categories with sub-scores get one extra "Best <rating>" sort option each
+  $('sort').querySelectorAll('option[value^="r:"], option[value="avg"]').forEach((o) => o.remove());
+  if (cat.ratings) $('sort').add(new Option('Highest weighted average', 'avg'));
+  (cat.ratings || []).forEach((r) => $('sort').add(new Option(`Best ${r.label.toLowerCase()}`, `r:${r.id}`)));
+  if (!$('sort').value) $('sort').value = 'score';
 
   const entries = (await loadEntries(cat.id)).filter((e) => e.score != null).map((e, i) => ({ ...e, id: e.id || `${cat.id}-${i}` }));
   if (token !== showToken) return;   // the visitor already switched to another category

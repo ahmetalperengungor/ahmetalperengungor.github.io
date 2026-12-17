@@ -49,6 +49,7 @@
   #elist .pinq { font-size:.7rem; color:#2F3932; background:var(--accent); border-radius:5px; padding:0 5px; font-weight:700; white-space:nowrap; }
   #elist .pinq.weak { background:transparent; color:var(--accent); border:1px solid var(--accent); }
   #pinWarn { background:color-mix(in srgb, var(--accent) 14%, transparent); border:1px solid var(--accent); border-radius:8px; padding:8px 10px; margin-bottom:8px; font-size:.86rem; }
+  .rtavg { float:right; color:var(--accent); font-size:.74rem; }
   .chk { display:flex; gap:7px; align-items:center; margin-top:8px; color:var(--text); font-size:.86rem; } .chk input { width:auto; }
   /* place box */
   #placeBox { border:1px solid color-mix(in srgb, var(--places) 40%, transparent); border-radius:10px; padding:10px 12px 12px; margin:6px 0 4px; background:color-mix(in srgb, var(--places) 6%, transparent); }
@@ -111,17 +112,25 @@
         <input id="maps_url" placeholder="filled automatically; empty = built from coordinates">
       </div>
 
-      <div class="row" style="grid-template-columns: 2fr 1fr">
+      <div class="row" id="nameRow" style="grid-template-columns: 2fr 1fr">
         <div><label for="name">Name *</label><input id="name" required>
           <div id="nameWarn" class="hide" style="color:var(--accent);font-size:.82rem;margin-top:3px">Google has no name for this place (it is literally “-”): type its real name.</div></div>
-        <div><label for="score">Score (0–10) *</label><input id="score" type="number" min="0" max="10" step="0.1" required></div>
+        <div id="scoreWrap"><label for="score"><span id="scoreLbl">Score (0–10)</span> *</label><input id="score" type="number" min="0" max="10" step="0.1" required></div>
       </div>
       <label for="subtitle">Subtitle (city, brand, author, cuisine …)</label>
       <input id="subtitle">
-      <div class="row" style="grid-template-columns: 1fr 2fr">
+      <div class="row" id="priceRow" style="grid-template-columns: 1fr 2fr">
         <div><label for="price"><span id="priceLbl">Price level</span></label>
           <select id="price"><option value="">—</option><option value="1">1 · €</option><option value="2">2 · €€</option><option value="3">3 · €€€</option><option value="4">4 · €€€€</option></select></div>
         <div></div>
+      </div>
+      <div id="ratingsBox" class="hide">
+        <label style="margin-top:14px">Sub-scores * (1–10 in steps of 0.5, 10 = best; all are required; the average of your other entries is shown for each).</label>
+        <div id="ratingsGrid" class="row" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr))"></div>
+        <div class="row" id="finalRow" style="grid-template-columns: 1fr 1fr; margin-top:4px">
+          <div><label for="ravg">Weighted average of the sub-scores (automatic)</label><input id="ravg" readonly tabindex="-1" style="opacity:.8"></div>
+          <div id="scoreSlot"></div>
+        </div>
       </div>
       <label for="comment">Comment</label>
       <textarea id="comment"></textarea>
@@ -174,7 +183,9 @@ function pinMoved() {
     const lat = $('lat').value, lng = $('lng').value;
     if (!lat || !lng || $('subtitle').value !== origSub || origSub.includes('·')) return;
     try { const r = await api(`/api/reverse?lat=${lat}&lng=${lng}`);
-      if (r.label && $('subtitle').value === origSub) { $('subtitle').value = r.label; origSub = r.label; } } catch (x) {}
+      // cities & towns: the name is the place itself, so the subtitle is only the country (last part of "City, Country")
+      const label = cat.id === 'cities' ? r.label.split(',').pop().trim() : r.label;
+      if (label && $('subtitle').value === origSub) { $('subtitle').value = label; origSub = label; } } catch (x) {}
   }, 700);
 }
 
@@ -205,7 +216,8 @@ async function api(path, opts) {
 async function loadGroups() {
   const src = await (await fetch('/blog/blog.js', { cache: 'no-store' })).text();
   const m = src.match(/const GROUPS = (\[[\s\S]*?\n\]);/);
-  GROUPS = new Function('return ' + m[1])();
+  const rt = src.match(/const CITY_RATINGS = (\[[\s\S]*?\n\]);/);     // sub-score definitions GROUPS refers to
+  GROUPS = new Function('CITY_RATINGS', 'return ' + m[1])(rt ? new Function('return ' + rt[1])() : []);
   $('cats').innerHTML = GROUPS.map((g) => `<div class="grp ${g.id}">${g.cats.map((c) =>
     `<button type="button" class="pill" data-cat="${c.id}">${esc(c.label)}</button>`).join('')}</div>`).join('');
 }
@@ -223,8 +235,17 @@ async function openCat(id) {
   $('previewLink').href = '/blog/#' + id;
   $('placeBox').classList.toggle('hide', !group.map);
   $('linkRow').classList.toggle('hide', !!group.map);
+  $('ratingsBox').classList.toggle('hide', !cat.ratings);
+  // with sub-scores, your own final score sits at the end, after the automatic average
+  (cat.ratings ? $('scoreSlot') : $('nameRow')).appendChild($('scoreWrap'));
+  $('nameRow').style.gridTemplateColumns = cat.ratings ? '1fr' : '2fr 1fr';
+  $('scoreLbl').textContent = cat.ratings ? 'Final score (0–10, yours, independent of the average)' : 'Score (0–10)';
+  $('ratingsGrid').innerHTML = (cat.ratings || []).map((r) =>
+    `<div><label for="rt_${r.id}" title="${esc(r.hint || '')}">${esc(r.label)} <span class="muted">×${r.w || 1}</span> *<span class="rtavg" data-rtavg="${r.id}"></span></label>` +
+    `<input id="rt_${r.id}" data-rt="${r.id}" type="number" min="1" max="10" step="0.5" required placeholder="${esc(r.hint || '')}"></div>`).join('');
   // required: score always; price + pin location for the Google-Maps categories
-  ['price', 'lat', 'lng'].forEach((k) => $(k).required = !!group.map);
+  $('priceRow').classList.toggle('hide', !!cat.ratings);          // cities & towns rate affordability as a sub-score instead
+  ['price', 'lat', 'lng'].forEach((k) => $(k).required = !!group.map && !(k === 'price' && cat.ratings));
   $('priceLbl').textContent = group.map ? 'Price level *' : 'Price level';
   entries = await api('/api/data/' + id);
   renderList(); clearForm();
@@ -232,7 +253,17 @@ async function openCat(id) {
 }
 
 // ---------- entry list ----------
+// next to each sub-score: the average of your other saved entries, as a reference while rating
+function updateRatingStats() {
+  if (!cat?.ratings) return;
+  for (const r of cat.ratings) {
+    const v = entries.filter((e, i) => i !== editIdx).map((e) => parseFloat(e.ratings?.[r.id])).filter(isFinite);
+    document.querySelector(`[data-rtavg="${r.id}"]`).textContent =
+      v.length ? `avg ${(v.reduce((a, b) => a + b, 0) / v.length).toFixed(1)} · ${v.length}` : 'no data yet';
+  }
+}
 function renderList() {
+  updateRatingStats();
   $('listTitle').textContent = `${cat.label} (${entries.length})`;
   const q = $('efilter').value.trim().toLowerCase();
   const nUnv = entries.filter((e) => e.pin_unverified).length;
@@ -276,6 +307,7 @@ const F = ['name','score','subtitle','price','comment','link','lat','lng','maps_
 function clearForm() {
   editIdx = null; photos = []; dirty = false; pinUnv = false; $('pin_ok').checked = false;
   F.forEach((k) => $(k).value = '');
+  document.querySelectorAll('[data-rt]').forEach((i) => i.value = ''); updateAvg();
   $('tags').value = ''; $('gurl').value = ''; $('results').innerHTML = ''; origSub = ''; updateNameWarn();
   $('formTitle').textContent = 'New entry'; $('saveBtn').textContent = 'Add entry';
   renderPhotos(); syncPin(); renderList(); updateTest(); updatePinUI();
@@ -285,12 +317,22 @@ function loadForm(i) {
   F.forEach((k) => $(k).value = e[k] ?? '');
   $('tags').value = (e.tags || []).join(', ');
   $('price').value = e.price ?? '';
+  document.querySelectorAll('[data-rt]').forEach((i) => i.value = e.ratings?.[i.dataset.rt] ?? ''); updateAvg();
   photos = [...(e.photos || [])];
   $('gurl').value = ''; $('results').innerHTML = ''; origSub = e.subtitle || ''; updateNameWarn();
   $('formTitle').textContent = 'Edit: ' + e.name; $('saveBtn').textContent = 'Save changes';
   renderPhotos(); syncPin(true); renderList(); updateTest(); updatePinUI();
 }
 $('f').addEventListener('input', () => dirty = true);
+function updateAvg() {
+  let sum = 0, wsum = 0, n = 0;                  // weighted by `w` from CITY_RATINGS
+  for (const r of cat?.ratings || []) {
+    const v = parseFloat($('rt_' + r.id)?.value);
+    if (isFinite(v)) { sum += v * (r.w || 1); wsum += r.w || 1; n++; }
+  }
+  $('ravg').value = n ? (sum / wsum).toFixed(2) + `  (${n} of ${cat.ratings.length} filled in)` : '';
+}
+$('ratingsGrid').addEventListener('input', updateAvg);
 
 $('f').addEventListener('submit', async (ev) => {
   ev.preventDefault();
@@ -305,6 +347,11 @@ $('f').addEventListener('submit', async (ev) => {
   set('comment', $('comment').value.trim());
   set('tags', $('tags').value.split(',').map((t) => t.trim()).filter(Boolean));
   set('photos', photos);
+  if (cat.ratings) {                                 // keeps sub-scores of ids this form doesn't show
+    const rt = { ...(old.ratings || {}) };
+    document.querySelectorAll('[data-rt]').forEach((i) => i.value.trim() === '' ? delete rt[i.dataset.rt] : (rt[i.dataset.rt] = Number(i.value)));
+    set('ratings', Object.keys(rt).length ? rt : '');
+  }
   if (group.map) {
     set('lat', num('lat')); set('lng', num('lng'));
     set('maps_url', $('maps_url').value.trim());
@@ -396,7 +443,8 @@ $('results').addEventListener('click', (ev) => {
   setLatLng(r.lat, r.lng); markPinOk(); pinMoved();
   if (!$('name').value) { $('name').value = r.name; updateNameWarn(); }
   const city = a.city || a.town || a.village || a.municipality || '';
-  if (!$('subtitle').value && (city || a.country)) $('subtitle').value = [city, a.country].filter(Boolean).join(', ');
+  const sub = cat.id === 'cities' ? a.country : [city, a.country].filter(Boolean).join(', ');
+  if (!$('subtitle').value && sub) $('subtitle').value = sub;
   // Name-based Google Maps search link: lands on the place itself rather than on a bare coordinate
   if (!$('maps_url').value) $('maps_url').value =
     'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([r.name, city, a.country].filter(Boolean).join(' '));

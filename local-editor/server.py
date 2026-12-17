@@ -28,6 +28,7 @@ CAT_RE = re.compile(r'^[a-z0-9-]+$')
 def known_categories():
     """Category ids are read from GROUPS in blog.js, so the editor can't drift from the site."""
     src = open(os.path.join(ROOT, 'blog', 'blog.js'), encoding='utf-8').read()
+    src = src[src.index('const GROUPS'):]          # skip the rating definitions above it (they look similar)
     return set(re.findall(r"\{\s*id:\s*'([a-z0-9-]+)',\s*label:", src)) - {'places', 'tastes', 'media'}
 
 
@@ -116,6 +117,11 @@ def validate(entries):
         sc = e.get('score')          # missing = unrated draft (hidden on the site)
         if sc is not None and (isinstance(sc, bool) or not isinstance(sc, (int, float)) or not 0 <= sc <= 10):
             raise ValueError(f'Entry {i} ({e["name"]}): score must be a number 0-10')
+        rt = e.get('ratings')
+        if rt is not None and (not isinstance(rt, dict) or any(
+                isinstance(v, bool) or not isinstance(v, (int, float)) or not 1 <= v <= 10 or v * 2 != int(v * 2)
+                for v in rt.values())):
+            raise ValueError(f'Entry {i} ({e["name"]}): ratings must be 1 to 10 in steps of 0.5')
         for p in e.get('photos', []):
             if not isinstance(p, str) or '/' in p and not re.match(r'^(https?:)?//', p):
                 raise ValueError(f'Entry {i}: bad photo name {p!r}')

@@ -1105,7 +1105,7 @@
     "lng": 29.097644,
     "subtitle": "Beykoz, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Bayramo%C4%9Flu+D%C3%B6ner/data=!4m2!3m1!1s0x14cacbb419e36903:0x1efbe2e59f28c49a",
-    "score": 8.9,
+    "score": 9.1,
     "price": 3,
     "comment": "The best döner spot in Istanbul, they have by far the best breads/yufka (they use a special oven) and also very good yaprak döner. Incredibly crowded but has a large interior, and service was faster than I expected. Location is very random, took me quite some time to reach via public transportation so a personal vehicle is recommended"
   },
@@ -1852,5 +1852,805 @@
     "score": 5.9,
     "price": 3,
     "comment": "Mediocre sandwich, not like its bad or does something specifically wrong but there are better options out there to eat your regular italian style focaccio sandwiches"
+  },
+  {
+    "name": "Güney Kebap Salonu",
+    "score": 5,
+    "subtitle": "Şehzadeler, Manisa, Turkey",
+    "price": 3,
+    "comment": "Overpriced, crowded and overrated. The taste is not the worst but wouldn't recommend, the attitude is also terrible",
+    "lat": 38.62347,
+    "lng": 27.454862,
+    "maps_url": "https://maps.app.goo.gl/CqyDneV3BDKtDctz8"
+  },
+  {
+    "name": "Menekşe Et Galerisi",
+    "score": 6,
+    "subtitle": "Şehzadeler, Manisa, Turkey",
+    "price": 4,
+    "comment": "Overall quality is not bad, but very inconsistent. Outside the city so the only option is having a car, price is above average for these kinds of spots",
+    "lat": 38.65769,
+    "lng": 27.447972,
+    "maps_url": "https://maps.app.goo.gl/Tw7UzRiquU7X7FmF6"
+  },
+  {
+    "name": "Manisaspor Kebapçısı",
+    "score": 6.5,
+    "subtitle": "Yunus Emre, Manisa, Turkey",
+    "price": 3,
+    "comment": "A bit overrated, but actually not bad. There are better spots that do Manisa kebabı, which is like iskender with meatballs, you would enjoy it if you like iskender",
+    "lat": 38.615667,
+    "lng": 27.381721,
+    "maps_url": "https://maps.app.goo.gl/vMwY7dr7safir6oo7"
+  },
+  {
+    "name": "Ohannes Burger",
+    "score": 6.9,
+    "subtitle": "Yunus Emre, Manisa, Turkey",
+    "price": 3,
+    "comment": "One of the oldest \"gourmet\" burger spots in Manisa, maybe the first one. Overall pretty tasty and good portions but the price is a bit on the higher end. You don't get to choose between many different options in Manisa anyways, so this one wouldn't disappoint",
+    "lat": 38.612011,
+    "lng": 27.388824,
+    "maps_url": "https://maps.app.goo.gl/ymz3ht5SAvcyo5v56"
+  },
+  {
+    "name": "Tiryaki Dürüm",
+    "score": 6.2,
+    "subtitle": "Yunus Emre, Manisa, Turkey",
+    "price": 2,
+    "comment": "A solid joint-like option for different kebap dishes. Their meat is cooked well on top of charcoal, but the bread/yufka is a bit below average. Overall not a bad option if you want to have a quick kebap bite",
+    "lat": 38.610818,
+    "lng": 27.388513,
+    "maps_url": "https://maps.app.goo.gl/xCd7SsegQVKVXdAEA"
+  },
+  {
+    "name": "Tunus Islak Hamburger",
+    "score": 6,
+    "subtitle": "Çankaya, Ankara, Turkey",
+    "price": 3,
+    "comment": "Popular spot because of social media (Tuna Tavus), overall not a bad Islak Hamburger (a small burger that is dipped into tomato based sauce) and the prices are slightly above average",
+    "lat": 39.908345,
+    "lng": 32.85871,
+    "maps_url": "https://maps.app.goo.gl/iEch56286Svfc1Ug9"
+  },
+  {
+    "name": "Gülçimen Aspava",
+    "score": 7.8,
+    "subtitle": "Çankaya, Ankara, Turkey",
+    "price": 2,
+    "comment": "For some reason there is an increasing amount of hate towards Aspava (Allah Sağlık Para Afiyet Versin Amin), but it is unjustified. For a very reasonable price you get unlimited side dishes including fries, çiğköfte, salads, mezes,mushroom tavas etc. Main dishes are not bad either, not the most gourmet option out there but pretty solid (SSK is the most popular item which is like a sloppy dürüm lol), and at the end you get a large desert platter with multiple options too. Service is fast and professional, and of course you get your unlimited Turkish tea. Overall I would recommend especially to tourists",
+    "lat": 39.91632,
+    "lng": 32.817073,
+    "maps_url": "https://maps.app.goo.gl/4LcpsFwY2kTXQ8my6"
+  },
+  {
+    "name": "Arapkaşı Restoran",
+    "score": 6,
+    "subtitle": "Fatsa, Ordu, Turkey",
+    "price": 3,
+    "comment": "There is nothing significant about the place itself, average food portions and the price but the view is one of the best you can find. They have a large terrace that peek into the Timsah adası (a small bay that looks like an alligator) and also you can see the Black Sea all the way to the horizon, very peaceful. But you might say what the fuck is this location who even goes there which is pretty understandable but its where our village is soooo you can sit and cry",
+    "lat": 41.063883,
+    "lng": 37.615533,
+    "maps_url": "https://maps.app.goo.gl/xdEixRoGbDqKJzCa6"
+  },
+  {
+    "name": "Yalıköy Köftecisi Burhan",
+    "score": 5.5,
+    "subtitle": "Fatsa, Ordu, Turkey",
+    "price": 3,
+    "comment": "Just a guilty pleasure meatball spot. Definitely not high quality, but there is something about it that attracts you. Very oily and with a lot of spices, price is slightly high but just give it a try to experience this weird meatball",
+    "lat": 41.02461,
+    "lng": 37.558839,
+    "maps_url": "https://maps.app.goo.gl/UTYNCe471yXx7o989"
+  },
+  {
+    "name": "Hünkar Restoran",
+    "score": 8.4,
+    "subtitle": "Fatsa, Ordu, Turkey",
+    "price": 3,
+    "comment": "Probably the best pide I have ever eaten. For some reason, the Karadeniz region makes really good pike although rest of their cuisine is one of the worst in Turkiye. It is incredibly crunchy and fresh, but also very oily. The view is very good as well right next to the Black Sea with seating options on top of a dock inside the sea",
+    "lat": 41.054762,
+    "lng": 37.478236,
+    "maps_url": "https://maps.app.goo.gl/o1r5PZ6SGvnrSiBFA"
+  },
+  {
+    "name": "Köfteci Yusuf",
+    "score": 8.5,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "price": 1,
+    "comment": "Köfteci Yusuf is one of the largest chains in Turkiye, I choose this spot to represent it but overall their branches are consistent in terms of taste and quality. It is like the only honourable chain in Turkiye, they provide good kebap and hamurişi options for a very good price, probably the best price-performance chain out there. Just try the kaymaklı ekmek kadayıfı which is like the best guilty pleasure desert you can find",
+    "lat": 40.98956,
+    "lng": 29.022508,
+    "maps_url": "https://maps.app.goo.gl/yxrzobbpM8sSF3Ub8"
+  },
+  {
+    "name": "Antakya Mutfağı",
+    "score": 6,
+    "subtitle": "Beyoğlu, Istanbul, Turkey",
+    "price": 4,
+    "comment": "A popular spot and the dishes are not bad overall. But very expensive and very cramped, inside a very crowded neighborhood. It is at the 6th floor of a random apartment building and it doesn't have any elevators so you better get ready to climb. They offer traditional dishes from Hatay region (which is like one of the best culinary regions out there), wouldn't say they do them justice but not the worst either",
+    "lat": 41.03502,
+    "lng": 28.982665,
+    "maps_url": "https://maps.app.goo.gl/1f9ExW5Jy2gGXumW9"
+  },
+  {
+    "name": "Kebapçı Ömer",
+    "score": 6.3,
+    "subtitle": "Tuzla, Istanbul, Turkey",
+    "price": 2,
+    "comment": "A solid option to order some kebap options in the middle of nowhere. Nothing stands out, you pay a decent price to eat a decent kebap",
+    "lat": 40.911307,
+    "lng": 29.387959,
+    "maps_url": "https://maps.app.goo.gl/AV959RAQekw7oK4o8"
+  },
+  {
+    "name": "Şark Kebap",
+    "score": 5.2,
+    "subtitle": "Tuzla, Istanbul, Turkey",
+    "price": 2,
+    "comment": "Just a slightly below average kebap shop in the middle of nowhere, prices are okay and the taste is also okay but nothing more",
+    "lat": 40.896367,
+    "lng": 29.35941,
+    "maps_url": "https://maps.app.goo.gl/AevS5U61BGV5yQV79"
+  },
+  {
+    "name": "Valeria Cafe",
+    "score": 6,
+    "subtitle": "Kadıköy, Istanbul, Turkey",
+    "price": 4,
+    "comment": "A luxury cafe inside a popular neighborhood. Prices are high, atmosphere is nice, taste is around average so you get what you expected",
+    "lat": 40.986028,
+    "lng": 29.025612,
+    "maps_url": "https://maps.app.goo.gl/rGom2qpDJMXiDeJb8"
+  },
+  {
+    "name": "seeRestaurant Eibsee",
+    "score": 8.8,
+    "subtitle": "Grainau, Germany",
+    "price": 4,
+    "comment": "One of the best views you get from a cafe in Europe. Just grab your hot chocolate (which was actually one of the tastiest I have tried) and enjoy the view after hiking in the Alps, %100 recommend",
+    "lat": 47.456552,
+    "lng": 10.988959,
+    "maps_url": "https://maps.app.goo.gl/754NW7D6Qojv8HXj9"
+  },
+  {
+    "name": "An An 2",
+    "score": 8.4,
+    "subtitle": "Tübingen, Germany",
+    "price": 3,
+    "comment": "The second location of An An, unlike the first one this place has more consistency in taste and quality. Most importantly, it has one of the best interior designs I have seen, truly a great ambiance and the perfect place for dates and semi-professional meetings. Their pho has one of the better boiled meats, not rubbery and cooked well. The noodles are slightly below average and the pho broth is very smooth with more of an herby, less spicy flavour. Wok dishes are tasty and decently portioned, but nothing too mindblowing. Their mochis were nice but overpriced. Overall, definitely worth trying especially for the ambiance",
+    "lat": 48.510844,
+    "lng": 9.042359,
+    "maps_url": "https://maps.app.goo.gl/Ttriwqu2ryXDqgSL7"
+  },
+  {
+    "name": "Burgermeister Feilitzschstraße",
+    "score": 6.5,
+    "subtitle": "Munich, Germany",
+    "price": 2,
+    "comment": "Yet another solid branch of burgermeister, one of the best price performance burger joints out there. We ate there at midnight after losing the national game, was a good experience",
+    "lat": 48.161224,
+    "lng": 11.589681,
+    "maps_url": "https://maps.app.goo.gl/1NX5p3VktZYTVRtx6"
+  },
+  {
+    "name": "Der Kastner",
+    "score": 7.5,
+    "subtitle": "Salzburg, Austria",
+    "price": 3,
+    "comment": "According to my friends they have one of the best beers they have tried, unfortunately I hate beer so couldn't try myself. Their schnitzel is solid but nothing too significant and the ambiance is suitable for a cold Salzburg winter day",
+    "lat": 47.806057,
+    "lng": 13.053703,
+    "maps_url": "https://maps.app.goo.gl/JGhVddEDGgdM5Gpy6"
+  },
+  {
+    "name": "Coop Supermarket City Restaurant",
+    "score": 7.5,
+    "subtitle": "Zurich, Switzerland",
+    "price": 2,
+    "comment": "Unironically together with Lidl bakeries only option in Switzerland to eat something proper without spending your fortune. Nice large interior, clean bathrooms, good lunch deals. Just eat some stuff, drink your water and use the bathroom then continue your trip lol",
+    "lat": 47.372784,
+    "lng": 8.537637,
+    "maps_url": "https://maps.app.goo.gl/D9fDQ86Fit2euZpVA"
+  },
+  {
+    "name": "PizzaRe",
+    "score": 6.9,
+    "subtitle": "Rome, Italy",
+    "price": 3,
+    "comment": "A pleasant location and nice interior. Food is slightly above average, but nothing too fancy. The same can be said about the price too, so overall not bad but there would definitely be better places out there",
+    "lat": 41.909234,
+    "lng": 12.476145,
+    "maps_url": "https://maps.app.goo.gl/Cbq4svPRWJd1QuVo9"
+  },
+  {
+    "name": "IJssalon Pistacchio",
+    "score": 6.1,
+    "subtitle": "Utrecht, Netherlands",
+    "price": 2,
+    "comment": "An average chain icecream place in Netharlands. Location is cute to eat next to the canal, pistachio flavour was nice vanilla was average, prices are average too",
+    "lat": 52.091962,
+    "lng": 5.11734,
+    "maps_url": "https://maps.app.goo.gl/aKHT6hJqfYtbnXGx8"
+  },
+  {
+    "name": "L'angolo Del Gelato",
+    "score": 5.8,
+    "subtitle": "Recklinghausen, Germany",
+    "price": 1,
+    "comment": "Just a cheap and average icecream place at one of the worst cities in Germany lol, i bet you won't ever come closeby it, but icecream itself wasn't that bad",
+    "lat": 51.6148,
+    "lng": 7.200056,
+    "maps_url": "https://maps.app.goo.gl/g8BfReXUV1U2Lc4UA"
+  },
+  {
+    "name": "Anita Gelato",
+    "score": 7.5,
+    "subtitle": "Barcelona, Spain",
+    "price": 3,
+    "comment": "A very tasty icecream at a central location. Price is slightly average but definitely worth giving it a try",
+    "lat": 41.400133,
+    "lng": 2.157403,
+    "maps_url": "https://maps.app.goo.gl/T8566fhN4beEMSCS8"
+  },
+  {
+    "name": "Gelateria Da Gallo",
+    "score": 8.2,
+    "subtitle": "Barcelona, Spain",
+    "price": 3,
+    "comment": "One of the better ice creams I have eaten in Europe, especially the pistachio flavour was very high quality. Price is slightly on the high side but worth trying",
+    "lat": 41.395053,
+    "lng": 2.163765,
+    "maps_url": "https://maps.app.goo.gl/zgpiCBqfSXMMx4GS9"
+  },
+  {
+    "name": "Rocambolesc Gelateria",
+    "score": 8,
+    "subtitle": "Girona, Spain",
+    "price": 4,
+    "comment": "The ice cream place of the 3 michelin starred Roca Brothers (which won the best restaurant in the world award). Definitely very delicious and worth giving it a try, they have weird flavours as well. But one of the most expensive ice creams I have tried, and a bit crowded",
+    "lat": 41.984737,
+    "lng": 2.823514,
+    "maps_url": "https://maps.app.goo.gl/A53EWaTV1ZR9UL7a8"
+  },
+  {
+    "name": "Eiscafé Venezia Steinfurt-Borghorst",
+    "score": 6,
+    "subtitle": "Steinfurt, Germany",
+    "price": 2,
+    "comment": "Just a random ice cream shop at a random town. Both the price and the flavour is average, nothing too significant to note, cone was not very good",
+    "lat": 52.123875,
+    "lng": 7.394331,
+    "maps_url": "https://maps.app.goo.gl/HNLZB6H92gQLrTBq8"
+  },
+  {
+    "name": "IJssalon Bella Italia",
+    "score": 5.6,
+    "subtitle": "Enschede, Netherlands",
+    "price": 2,
+    "comment": "Nice outside sitting options, the ice cream itself is not the highest quality and price is slightly high, but what would you expect from a shop at the Netherlands? Unlucky man if you were 100 meters to the east you would be in Germany, which means an automatic 1.0 point increase most of the time",
+    "lat": 52.214959,
+    "lng": 6.973822,
+    "maps_url": "https://maps.app.goo.gl/K11y5ZLAy5JG6b3U8"
+  },
+  {
+    "name": "a Restaurant",
+    "score": 7,
+    "subtitle": "Barcelona, Spain",
+    "price": 3,
+    "comment": "A nice tapas place where you can try many different foods in small portions. Atmosphere is nice and is located at a central place, prices are slightly high expected from such a place",
+    "lat": 41.38327,
+    "lng": 2.175221,
+    "maps_url": "https://maps.app.goo.gl/u5utTzjs2RfaUafi8"
+  },
+  {
+    "name": "Los Caracoles",
+    "score": 8.5,
+    "subtitle": "Barcelona, Spain",
+    "price": 4,
+    "comment": "An upscale place in the heart of Barcelona, it is one of the oldest operating restaurants in Spain. I tried their rotisserie chicken which is probably the best I have tried in my life. Atmosphere is great, service is fast and very polite. They have a desert with a combination of peach, creme brulee and ice cream, which was also incredibly tasty. Price is on the higher end, but definitely worth giving it a try",
+    "lat": 41.379651,
+    "lng": 2.176524,
+    "maps_url": "https://maps.app.goo.gl/1RkXnpeMhRGsbDJa7"
+  },
+  {
+    "name": "txalaka Girona",
+    "score": 8,
+    "subtitle": "Girona, Spain",
+    "price": 4,
+    "comment": "A great tapas place in Girona with nice indoor and outdoor seating options. They have an open buffet-like concept where you just grab whatever you want from the options and then pay for it at the end, most of the items we tried were tasty. Overall a good option to try out local dishes without having to pay too much for each of them, but total price would come up to something slightly expensive",
+    "lat": 41.985746,
+    "lng": 2.820147,
+    "maps_url": "https://maps.app.goo.gl/YAkaYyzTTTauWZh7A"
+  },
+  {
+    "name": "1810 Tacos",
+    "score": 7.2,
+    "subtitle": "Girona, Spain",
+    "price": 3,
+    "comment": "A nice little location in the center of Girona. Interior design is very mexico-like and dishes were also not bad. Overall a pleasant location and average taste and prices",
+    "lat": 41.985391,
+    "lng": 2.824903,
+    "maps_url": "https://maps.app.goo.gl/Emsejg938mx5bz6f9"
+  },
+  {
+    "name": "Obe Belgian Waffles",
+    "score": 6.3,
+    "subtitle": "Brussels, Belgium",
+    "price": 3,
+    "comment": "Slightly above average tastewise, same for the price. In a central location with not much seating options, so overall an okay option to give it a try but there would definitely be better places out there",
+    "lat": 50.845815,
+    "lng": 4.351544,
+    "maps_url": "https://maps.app.goo.gl/Q7qLNMueip8uu8wG7"
+  },
+  {
+    "name": "Fritzguard",
+    "score": 5.2,
+    "subtitle": "Brussels, Belgium",
+    "price": 3,
+    "comment": "A very mid chain restaurant, nothing too significant about it. Price is on the higher end and the taste is below average, it wouldn't hurt to eat there but won't recommend to anybody",
+    "lat": 50.848258,
+    "lng": 4.348704,
+    "maps_url": "https://maps.app.goo.gl/atp8T1ac5w5ibY4CA"
+  },
+  {
+    "name": "Friterie Tabora",
+    "score": 7.1,
+    "subtitle": "Brussels, Belgium",
+    "price": 3,
+    "comment": "One of the better french fries out there. They were fresh and crispy, and their truffle mayo is very tasty. Not much seating options, but located centrally so better to grab and continue sightseeing",
+    "lat": 50.848112,
+    "lng": 4.351768,
+    "maps_url": "https://maps.app.goo.gl/ts3gZjMhQJYVG57N7"
+  },
+  {
+    "name": "Pizza Pronto",
+    "score": 6.9,
+    "subtitle": "Brussels, Belgium",
+    "price": 3,
+    "comment": "A decent option to sit down and eat some Italian style pizza. Overall it was better than I expected, but not something extraordinary. However, for some reason overall they make good pizza in Belgium, whereas it was the opposite for Germany",
+    "lat": 50.848411,
+    "lng": 4.3512,
+    "maps_url": "https://maps.app.goo.gl/hciFbpLapiFZL5KM9"
+  },
+  {
+    "name": "Xu Ji",
+    "score": 8,
+    "subtitle": "Brussels, Belgium",
+    "price": 2,
+    "comment": "Very tasty duck ramen, one of the best ones I have eaten. There are multiple seating options and located centrally in Brussels, price is also pretty okay compared to other options there. Didn't like their kimchi much, but most of the main dishes they had were tasty",
+    "lat": 50.849346,
+    "lng": 4.348544,
+    "maps_url": "https://maps.app.goo.gl/qc1i2WVRvcRXvPHQ9"
+  },
+  {
+    "name": "Thai-Viet Street Food Imbiss",
+    "score": 7.1,
+    "subtitle": "Cologne, Germany",
+    "price": 3,
+    "comment": "Authentic interior design, located centrally in Cologne. They have many different options as main dish, tried their Pod Thai and coconut soup where both were pretty tasty, but nothing too extraordinary. Overall not a bad option, it is underseasoned for a Thai place tho, probably germanifying it",
+    "lat": 50.939188,
+    "lng": 6.958967,
+    "maps_url": "https://maps.app.goo.gl/gHZJcZdpyfHxvk3t9"
+  },
+  {
+    "name": "Kiiro Japanese Curry House",
+    "score": 7.7,
+    "subtitle": "Rotterdam, Netherlands",
+    "price": 3,
+    "comment": "Tasty mochis at an expensive price point, especially their yuzu option was very fresh and delicious. A good option to grab a sweet inside the markethall",
+    "lat": 51.920274,
+    "lng": 4.486233,
+    "maps_url": "https://maps.app.goo.gl/PPNUn4MYG1EYW1PY6"
+  },
+  {
+    "name": "Domino's Pizza Enschede West",
+    "score": 6.7,
+    "subtitle": "Enschede, Netherlands",
+    "price": 2,
+    "comment": "For some reason they have a pretty good pizza dough, and pizzas are always fresh there. But at the end of the day its just a dominos chain soo there is that. And also Eren is in love with this place",
+    "lat": 52.229294,
+    "lng": 6.858969,
+    "maps_url": "https://maps.app.goo.gl/CWaYc5S386EKmeej8"
+  },
+  {
+    "name": "Fellini",
+    "score": 5.3,
+    "subtitle": "Enschede, Netherlands",
+    "price": 4,
+    "comment": "An expensive place with nice interior design, but its only that. Food is pretty expensive with around average taste and portions. Tried their chicken and it was cooked well, but not worth the price",
+    "lat": 52.221457,
+    "lng": 6.89528,
+    "maps_url": "https://maps.app.goo.gl/spg3zSx4RVbv4aM49"
+  },
+  {
+    "name": "Adjika Family Restaurant",
+    "score": 9.2,
+    "subtitle": "Batumi, Georgia",
+    "price": 2,
+    "comment": "Everything we tried was so incredibly tasty. I think in terms of ratiow Georgia is the best country for restaurant quality, almost all the places we have been to was top notch. We tried all flavours of khinkalis and especially garlic one was very good. Their lamb bozbashi and other main dishes were fresh, tasty and pretty filling. Overall both great service, great atmosphere, great taste, great portions and good prices. Would definitely recommend",
+    "lat": 41.65213,
+    "lng": 41.636096,
+    "maps_url": "https://maps.app.goo.gl/8WJUTtz81iZfe2ibA"
+  },
+  {
+    "name": "Laguna",
+    "score": 9.4,
+    "subtitle": "Batumi, Georgia",
+    "price": 1,
+    "comment": "The best haçapuri I ate, and also the largest one. Incredible portions for a really good price, if I lived at Batum I would %100 be a regular there. Additionally I discovered Zedazeni here, so it has a special place in my heart",
+    "lat": 41.647647,
+    "lng": 41.632204,
+    "maps_url": "https://maps.app.goo.gl/7iiZB3gKd5F8MJsP6"
+  },
+  {
+    "name": "Radisson Blu Batumi",
+    "score": 7.4,
+    "subtitle": "Batumi, Georgia",
+    "price": 4,
+    "comment": "Very luxurious, incredible view towards black sea. They offer mostly Japanese dishes and most of the things we tried were fresh and tasty. Tried 6-7 different sashimi options and especially their salmon and shrimp ones are delicious. But the catch is of course it is very expensive (from Georgian standards). I would recommend if your boss is the one paying (:",
+    "lat": 41.653484,
+    "lng": 41.637535,
+    "maps_url": "https://maps.app.goo.gl/Ts4rYACJGRvr7Lev5"
+  },
+  {
+    "name": "Mmaah!",
+    "score": 7.2,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "Most of the time Korean restaurants are high end and expensive, so its nice to have some that are more like joint/fast food places. Overall tasty and spicy korean food at a reasonable price",
+    "lat": 52.532501,
+    "lng": 13.387836,
+    "maps_url": "https://maps.app.goo.gl/pWazzWRiCC5RQ1c47"
+  },
+  {
+    "name": "Restaurace Mincovna",
+    "score": 9,
+    "subtitle": "Prague, Czechia",
+    "price": 4,
+    "comment": "Expensive and bad service with crowded interior, but, they had the tastiest european dish I have tried so far - svickova. At first glance it looks like a regular european dish with some boiled meat, gravy-like sauce and some potatoes inside but it was actually so good. And they had Czech coke too (the drink one), which was also very tasty. But the funny thing is we ran out of money after eating there and tried to collect some coins on the historical bridge to buy bus tickets with Anıl lmao. And after a divine intervention we found an unused bus ticket on the ground with my school number on it... damn",
+    "lat": 50.088279,
+    "lng": 14.421219,
+    "maps_url": "https://maps.app.goo.gl/g98UkTgSidYhuj5W8"
+  },
+  {
+    "name": "Faency Fries",
+    "score": 8,
+    "subtitle": "Prague, Czechia",
+    "price": 3,
+    "comment": "Very tasty fries, fresh and crunchy. At a very good location to grab and eat next to the river, with a reasonable price given its location",
+    "lat": 50.088123,
+    "lng": 14.416863,
+    "maps_url": "https://maps.app.goo.gl/VJ1ALFCAmNbYfeh68"
+  },
+  {
+    "name": "Curry 36",
+    "score": 5.1,
+    "price": 2,
+    "comment": "Just your regular currywurst. I never understand the deal with curry and ketchup, but then I remember those are north europeans so their opinion for food is not something that I can easily understand anyways. You get what you pay for, but nothing more",
+    "lat": 52.506465,
+    "lng": 13.332465,
+    "maps_url": "https://maps.app.goo.gl/szLC5TfN4zLirTwi6",
+    "subtitle": "Berlin, Germany"
+  },
+  {
+    "name": "Lon Men's Noodle House",
+    "score": 8.8,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "One of the tastiest ramen broths I have tried, very spicy but balanced. Rest of the ingredients (the meat, noodle, vegetables) are also above average in terms of taste, but especially the broth is really good. Compared to NRW and Munich, Berlin's asian game is slightly weak but this is a very solid option",
+    "lat": 52.506197,
+    "lng": 13.316592,
+    "maps_url": "https://maps.app.goo.gl/thfuJCGjJaMKxDYg6"
+  },
+  {
+    "name": "Shaam Restaurant",
+    "score": 6.9,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "A nice place if you want to eat some middle eastern food. Good portions and price is relatively good, ambiance is not the greatest but there are some space inside to sit. Close to average halloumi and falafel options, but their hummus and other mezes were pretty tasty, overall not bad not the greatest",
+    "lat": 52.474358,
+    "lng": 13.440167,
+    "maps_url": "https://maps.app.goo.gl/LRzNzYNhJv7w2vpr6"
+  },
+  {
+    "name": "Magic John's Pizza",
+    "score": 5,
+    "subtitle": "Berlin, Germany",
+    "price": 3,
+    "comment": "A very oily deep dish pizza. I had high expectations and the ingredients weren't bad, but its incredibly oily as if I am going on an operation under US spec ops. Also, no spaces to sit and very crowded, took us so long to get our food. Overhyped, wouldn't recommend",
+    "lat": 52.526182,
+    "lng": 13.389348,
+    "maps_url": "https://maps.app.goo.gl/zakoJvpe3VNq9ZG96"
+  },
+  {
+    "name": "Windburger",
+    "score": 7.3,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "A decent burger place. Nothing stands out, neither positively nor negatively. Has good seating options, above average buns with average meat and vegetables, price is also average. Wouldn't hurt to give it a try",
+    "lat": 52.506226,
+    "lng": 13.299499,
+    "maps_url": "https://maps.app.goo.gl/Zicz54SLiawFBKdj8"
+  },
+  {
+    "name": "El Amigo Taqueria",
+    "score": 7.5,
+    "subtitle": "Berlin, Germany",
+    "price": 4,
+    "comment": "I am unfortunately unfit to give an unbiased opinion here, because it was the first time I have encountered cilantro in my life, and therefore thought their food was straight dogshit - but it was because of that fucking cilantro piece of shit that makes everything go -10 points.  If I were to know this beforehand and ask them to remove it, overall ingredients and the taco itself felt high quality. It is a very praised spot and there were many customers too, so it should be a solid mexican option. Not much seating options, its like a caravan with some garden seating and took some time for them to prepare. Prices are very high, but it is almost always high for mexican spots soooo. Overall if you want to try mexican and prepared to pay high prices for small tacos its a good location",
+    "lat": 52.533086,
+    "lng": 13.400572,
+    "maps_url": "https://maps.app.goo.gl/kcE5oPSQCKk2tY5t5"
+  },
+  {
+    "name": "Al Mustafa",
+    "score": 6,
+    "subtitle": "Leipzig, Germany",
+    "price": 2,
+    "comment": "Your average german döner. Not bad, not very exceptional either. The outdoor seating felt very fresh I liked that street lol, so if you are hungry around that area not a bad option with decent prices",
+    "lat": 51.337488,
+    "lng": 12.38488,
+    "maps_url": "https://maps.app.goo.gl/1NYnwzkdDeEhub6K9"
+  },
+  {
+    "name": "Weisse Kebap Haus",
+    "score": 5.8,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "Slightly below average german döner, I doubt they think they are premium place either it is just a random spot next to the road where I live. Nice owners and they prepared quickly for an okay price, but thats that",
+    "lat": 52.555048,
+    "lng": 13.3909,
+    "maps_url": "https://maps.app.goo.gl/ZA1JAs2oCDkLRRmu9"
+  },
+  {
+    "name": "Bahar Imbiss",
+    "score": 4.8,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "A bad german döner, okay price okay portions but wouldn't recommend",
+    "lat": 52.555428,
+    "lng": 13.384266,
+    "maps_url": "https://maps.app.goo.gl/sm9aVyKfGcZJcQyj7"
+  },
+  {
+    "name": "Scurry Hub",
+    "score": 7,
+    "subtitle": "Copenhagen, Denmark",
+    "price": 2,
+    "comment": "Probably the only place in copenhagen that doesnt cost a fortune to eat. The taste was not bad either, overall a decent option and didn't upset my stomach",
+    "lat": 55.681502,
+    "lng": 12.572436,
+    "maps_url": "https://maps.app.goo.gl/ekT51TiNijb83tkT7"
+  },
+  {
+    "name": "Ikea Copenhagen",
+    "score": 8.5,
+    "subtitle": "Copenhagen, Denmark",
+    "price": 1,
+    "comment": "The best food option in Sweden and Denmark is actually ikea. Incredible prices, good portions, very tasty meatballs and sauces, many other different options as well, highly recommend just go there to eat during your Scandinavian trip",
+    "lat": 55.663753,
+    "lng": 12.561126,
+    "maps_url": "https://maps.app.goo.gl/5ZUwm7eMFC9wchY4A"
+  },
+  {
+    "name": "Ikea Malmö",
+    "score": 8.6,
+    "subtitle": "Malmö, Sweden",
+    "price": 1,
+    "comment": "One of the largest Ikeas I have seen. The best food option in Sweden and Denmark is actually ikea. Incredible prices, good portions, very tasty meatballs and sauces, many other different options as well, highly recommend just go there to eat during your Scandinavian trip",
+    "lat": 55.552362,
+    "lng": 12.985451,
+    "maps_url": "https://maps.app.goo.gl/Q1NexjkfPCCcSNES7"
+  },
+  {
+    "name": "Nordsee Gesundbrunnen",
+    "score": 7,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "First time I tried a chain fish place, and surprisingly good. It doesn't feel like other fast food places since you are eating fish at the end of the day, definitely a good option",
+    "lat": 52.549704,
+    "lng": 13.388043,
+    "maps_url": "https://maps.app.goo.gl/taHss4WnthhL1BbW7"
+  },
+  {
+    "name": "MacLaren's Pub",
+    "score": 6.5,
+    "subtitle": "Berlin, Germany",
+    "price": 3,
+    "comment": "Great if you like HIMYM, nothing significant otherwise. Themed pub with slightly high prices, but go ahead and experience the HIMYM themed things",
+    "lat": 52.513372,
+    "lng": 13.455203,
+    "maps_url": "https://maps.app.goo.gl/XG8qhKJZ6AxDwzit6"
+  },
+  {
+    "name": "China Thai Imbiss",
+    "score": 6.5,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "Tried their udon chicken and tofu soup, both were solid but nothing significant. Small interior but wasn't crowded anyways, overall feels like an average asian place in Germany (and unlike Istanbul, average asian place here is not something bad)",
+    "lat": 52.517799,
+    "lng": 13.30485,
+    "maps_url": "https://maps.app.goo.gl/oyy5XdasjAKETLAv9"
+  },
+  {
+    "name": "San Marco",
+    "score": 5.9,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "Just your average Italian place in Germany (and unlike average asian place in Germany, this is not something very positive), you wouldn't be sad to eat there but wouldn't recommend either, if someone finds a single good Italian place in Germany please let me know",
+    "lat": 52.553188,
+    "lng": 13.413181,
+    "maps_url": "https://maps.app.goo.gl/FPeTSSCUGsVS43S26"
+  },
+  {
+    "name": "Chutney Indian Food",
+    "score": 5.8,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "Again unfortunately another victim of cilantro, so I hated it. But the overall quality felt okay and the price is nice too, so you can give it a try",
+    "lat": 52.506146,
+    "lng": 13.331987,
+    "maps_url": "https://maps.app.goo.gl/iAbfCX7QbMVrWkUc6"
+  },
+  {
+    "name": "Amrit",
+    "score": 6.7,
+    "subtitle": "Berlin, Germany",
+    "price": 4,
+    "comment": "One of the most popular Indian spots in Berlin. The interior design is very good, feels like an authentic place. However, the food itself is very much germanified, neither hot nor spicy. Overall quality is not bad, but not sure how much it is worth for the price",
+    "lat": 52.510486,
+    "lng": 13.377119,
+    "maps_url": "https://maps.app.goo.gl/Fn4gW1vpUN7t6PBL6"
+  },
+  {
+    "name": "Rüyam Gemüse Kebap",
+    "score": 7.5,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "A very decent german gemüse döner option. Juicy and tasty chicken with fresh vegetables. However, very crowded and somewhat long waiting times. If you are nearby and there isn't much line I would recommend giving it a try",
+    "lat": 52.540505,
+    "lng": 13.412453,
+    "maps_url": "https://maps.app.goo.gl/SXx5fsJwHXhNn7oY8"
+  },
+  {
+    "name": "Mustafa's Gemüse Kebap",
+    "score": 7,
+    "subtitle": "Berlin, Germany",
+    "price": 3,
+    "comment": "Quite possibly the most popular döner place in all of Germany. I went by there a few times and the line was incredibly long so didn't bother, but when Anıl came to Berlin the line was almost half the average so decided to wait for it. Around minute 40 we realized that we have been tricked, this line lasts so long and we are at a point of no return, sunken cost fallacy at its finest. And I am pretty sure they do it on purpose in order to make it look more popular - there isn't even a place to sit down and eat, it is just a van distributing the goods. However, I have to admit that it was one of the best gemüse döners I have tried - it is chicken with grilled vegetables. Very juicy chicken, fresh ingredients and good bread. Overall, I wouldn't recommend it, but if you happen to be nearby and for some reason there is only 3-4 people in line give it a try",
+    "lat": 52.493501,
+    "lng": 13.388493,
+    "maps_url": "https://maps.app.goo.gl/VsKQUYQwq8iRfjMz5"
+  },
+  {
+    "name": "Rüya Gemüse Kebap",
+    "score": 8,
+    "subtitle": "Berlin, Germany",
+    "price": 2,
+    "comment": "A very solid option for german gemüse döner, high quality ingredients nice meat, one of the better bread options out there. Owners are very kind and enjoy what they do, there are multiple seats both inside and outside, overall would recommend",
+    "lat": 52.513671,
+    "lng": 13.316898,
+    "maps_url": "https://maps.app.goo.gl/mHRHijtTrf8Pfj4s5"
+  },
+  {
+    "name": "Winkel 43",
+    "score": 6,
+    "subtitle": "Amsterdam, Netherlands",
+    "price": 4,
+    "comment": "One of the most popular social media spots in Amsterdam. We somewhat tricked our ways into a seat, otherwise the line is very long and the prices are high. But, the apple cake was very delicious so there is that. If you happen to come by without a long line give it a try, otherwise not worth the hassle",
+    "lat": 52.379144,
+    "lng": 4.886146,
+    "maps_url": "https://maps.app.goo.gl/T6TBecwu7MEMFWnF7"
+  },
+  {
+    "name": "Manneken Pis Damrak",
+    "score": 5.8,
+    "subtitle": "Amsterdam, Netherlands",
+    "price": 3,
+    "comment": "Overrated, just like the Mannaken Pis landmark itself. Not bad but there is absolutely nothing significant about those fries to justify those prices and long lines",
+    "lat": 52.375749,
+    "lng": 4.896185,
+    "maps_url": "https://maps.app.goo.gl/iGRL1bXEvBAndxfe8"
+  },
+  {
+    "name": "Manhattn's Burgers",
+    "score": 6,
+    "subtitle": "Etterbeek, Belgium",
+    "price": 3,
+    "comment": "A slightly expensive, just your regular trying-to-be-gurme-burger place. Not bad, not great, nice ambiance",
+    "lat": 50.839007,
+    "lng": 4.398146,
+    "maps_url": "https://maps.app.goo.gl/8ww8nuUNd7oACQuDA"
+  },
+  {
+    "name": "Fritland",
+    "score": 7.5,
+    "subtitle": "Brussels, Belgium",
+    "price": 2,
+    "comment": "A very solid fry option, fries were fresh and crispy and they had many different sauces. I tried the Dallas and Samurai sauces both were great. There are many spaces to sit inside and located centrally, so ideal for a quick break",
+    "lat": 50.847408,
+    "lng": 4.350654,
+    "maps_url": "https://maps.app.goo.gl/z4juzWRPjXsG9Yjq7"
+  },
+  {
+    "name": "La Friterie",
+    "score": 5.3,
+    "subtitle": "Brussels, Belgium",
+    "price": 3,
+    "comment": "Overrated spot for French fries, there are definitely better options out there, slightly overpriced, crowded and no spaces to sit",
+    "lat": 50.846156,
+    "lng": 4.352036,
+    "maps_url": "https://maps.app.goo.gl/QbZhXFxoa3PTbZMz6"
+  },
+  {
+    "name": "Belchicken Brugge",
+    "score": 6.5,
+    "subtitle": "Bruges, Belgium",
+    "price": 1,
+    "comment": "One of the better fast food chicken joints, they prepared it pretty quickly and the sandwich was juicy. Their bread wasn't the best, but rest of the ingredients are okay too. Plenty of place to sit inside and had a clean toilet, so ideal while you are waiting for your flixbus",
+    "lat": 51.197761,
+    "lng": 3.219755,
+    "maps_url": "https://maps.app.goo.gl/NPPg4TjwFP4Tcm3e7"
+  },
+  {
+    "name": "Loco Chicken",
+    "score": 8.8,
+    "subtitle": "Ulm, Germany",
+    "price": 1,
+    "comment": "Unironically both the cheapest and tastiest chicken sandwich I have ever eaten. Their chipotle-like sauce is so tasty its weird how can they do it, it is just a random fast food spot near hbf (note that their spicy chicken sandwich however is not good, they use a different sauce and its not so good). Workers are cool, interior is spacious and they have a clean toilet. My to go spot for DB transfers at Ulm hbf, ate like 6-8 of them at once with Ay, would definitely recommend it.",
+    "lat": 48.399437,
+    "lng": 9.984738,
+    "maps_url": "https://maps.app.goo.gl/qQhD8dDCz9AM8RGU6"
+  },
+  {
+    "name": "Golden Fried Chicken",
+    "score": 7,
+    "subtitle": "Paris, France",
+    "price": 1,
+    "comment": "A very decent chicken joint to have a cheap bite around flixbus paris stop. Interior is large and they have a clean toilet. The chicken was tender and rest of the ingredients were okay too, but the bread was very bad so I will be getting the wrap next time, ideal if you are using the flixbus",
+    "lat": 48.82452,
+    "lng": 2.376434,
+    "maps_url": "https://maps.app.goo.gl/9jf6Rh7L7y7VqZFB6"
+  },
+  {
+    "name": "Flat Iron Cambridge",
+    "score": 9.4,
+    "subtitle": "Cambridge, United Kingdom",
+    "price": 3,
+    "comment": "The tastiest piece of meat I have ever eaten. So juicy, tender, well cooked, tasty and all the positive adjectives. And its price is not even that high compared to what you get.  They hand you a small bucket of popcorn to enjoy while waiting for your food, and at the end you get a free ice cream too (which was also pretty good). Would %100 recommend it",
+    "lat": 52.205889,
+    "lng": 0.119857,
+    "maps_url": "https://maps.app.goo.gl/6KfrFFwSSh4qkmqW9"
+  },
+  {
+    "name": "Baghettando in Toscana",
+    "score": 6.8,
+    "subtitle": "Rome, Italy",
+    "price": 2,
+    "comment": "A good small sandwich shop near Borghese gardens. Ingredients felt fresh and high quality, but overall somewhat small portions for its price, and not much space to sit inside so better to get a takeout to enjoy at the garden",
+    "lat": 41.909202,
+    "lng": 12.491182,
+    "maps_url": "https://maps.app.goo.gl/GdmchioqrYUKCrxN7"
+  },
+  {
+    "name": "Regenbogen Imbiss",
+    "score": 9,
+    "subtitle": "Stuttgart, Germany",
+    "price": 4,
+    "comment": "(Ay's review) The best yaprak döner I tasted in Europe, very good meat, fresh vegetables and good bread & sauces, definitely worth a try. Downsides are its a bit out of nowhere, worth going there if you are traveling to stuttgart airport and it is one of the most expensive döners out there",
+    "lat": 48.72892,
+    "lng": 9.146234,
+    "maps_url": "https://maps.app.goo.gl/KweqAZS9GkFCzYSo6"
+  },
+  {
+    "name": "Alaturka",
+    "score": 5.9,
+    "subtitle": "Stuttgart, Germany",
+    "price": 3,
+    "comment": "(Ay's review) Solid yaprak döner meat, but rest of the ingredients (sauces, vegetables and bread) was very underwhelming and the place is too cramped. Overall not the worst out there but wouldn't recommend, especially with 2 other very strong options in Stuttgart",
+    "lat": 48.770675,
+    "lng": 9.181941,
+    "maps_url": "https://maps.app.goo.gl/x8qyRF9q1AnMZF6v6"
   }
 ]

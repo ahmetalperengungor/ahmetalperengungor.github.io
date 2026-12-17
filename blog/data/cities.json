@@ -1,7 +1,7 @@
 [
   {
     "name": "Ordu",
-    "score": 3.1,
+    "score": 4.1,
     "subtitle": "Turkey",
     "ratings": {
       "charm": 1,
@@ -18,7 +18,7 @@
   },
   {
     "name": "Batumi",
-    "score": 9.1,
+    "score": 8.8,
     "subtitle": "Georgia",
     "ratings": {
       "charm": 8.5,
@@ -35,7 +35,7 @@
   },
   {
     "name": "Ankara",
-    "score": 5.7,
+    "score": 5,
     "subtitle": "Turkey",
     "ratings": {
       "charm": 2,
@@ -85,7 +85,7 @@
   },
   {
     "name": "Manisa",
-    "score": 3.8,
+    "score": 4.5,
     "subtitle": "Turkey",
     "comment": "Only good optipn is to visit ancient cities and niobe, and to eat some good cheap food",
     "ratings": {
@@ -149,7 +149,7 @@
   },
   {
     "name": "Rome",
-    "score": 9.2,
+    "score": 9.5,
     "subtitle": "Italy",
     "comment": "One city cannot have that many sightseeing spots, just so good",
     "ratings": {
@@ -181,9 +181,9 @@
   },
   {
     "name": "Milan",
-    "score": 6.6,
+    "score": 6.9,
     "subtitle": "Italy",
-    "comment": "actually almost nothing to do for such a large city",
+    "comment": "actually almost nothing to do for such a large city, score is just for the duomo",
     "ratings": {
       "charm": 6,
       "food": 7.5,
@@ -338,5 +338,837 @@
     },
     "lat": 47.559445,
     "lng": 10.743121
+  },
+  {
+    "name": "Grainau & Garmisch-Partenkirchen",
+    "score": 8.5,
+    "subtitle": "Germany",
+    "comment": "Incredible atmosphere, nature, eibsee is just magical",
+    "ratings": {
+      "charm": 9.5,
+      "sights": 7,
+      "food": 6.5,
+      "nature": 10,
+      "walk": 8.5,
+      "afford": 5
+    },
+    "lat": 47.47621,
+    "lng": 11.053748
+  },
+  {
+    "name": "Salzburg",
+    "score": 7.8,
+    "subtitle": "Austria",
+    "comment": "Charming little city with great alpine views",
+    "ratings": {
+      "charm": 9,
+      "sights": 7,
+      "food": 6.5,
+      "nature": 6,
+      "walk": 8,
+      "afford": 5
+    },
+    "lat": 47.804886,
+    "lng": 13.051182
+  },
+  {
+    "name": "Memmingen",
+    "score": 2.9,
+    "subtitle": "Germany",
+    "comment": "Just a small little city that has a cheap ryanair port",
+    "ratings": {
+      "charm": 5,
+      "sights": 2,
+      "food": 4,
+      "nature": 4,
+      "walk": 9,
+      "afford": 7.5
+    },
+    "lat": 47.979383,
+    "lng": 10.179323
+  },
+  {
+    "name": "Munich",
+    "score": 9.1,
+    "subtitle": "Germany",
+    "comment": "My favourite city to live in, purely from touristic perspective the score is 9.0 otherwise 10.0 for me",
+    "ratings": {
+      "charm": 8,
+      "sights": 8,
+      "food": 9,
+      "nature": 6.5,
+      "walk": 8,
+      "afford": 4
+    },
+    "lat": 48.134694,
+    "lng": 11.571995
+  },
+  {
+    "name": "Dachau",
+    "score": 2.8,
+    "subtitle": "Germany",
+    "comment": "One of the ugliest german cities i have seen, only thing is to visit the concentration camp and go back",
+    "ratings": {
+      "charm": 2,
+      "sights": 5,
+      "food": 3,
+      "nature": 2,
+      "walk": 7.5,
+      "afford": 5
+    },
+    "lat": 48.259211,
+    "lng": 11.442334
+  },
+  {
+    "name": "Nürnberg",
+    "score": 6.8,
+    "subtitle": "Germany",
+    "comment": "Good vibes, nice town",
+    "ratings": {
+      "charm": 8,
+      "sights": 6.5,
+      "food": 6,
+      "nature": 7,
+      "walk": 8.5,
+      "afford": 7
+    },
+    "lat": 49.465866,
+    "lng": 11.079409
+  },
+  {
+    "name": "Freiburg",
+    "score": 7,
+    "subtitle": "Germany",
+    "comment": "Not much to see but the most lively city i have seen in europe probably, overall it is avery positive, green and politically left city. For its size and population there is everything there",
+    "ratings": {
+      "charm": 5.5,
+      "sights": 5.5,
+      "food": 6,
+      "nature": 9,
+      "walk": 10,
+      "afford": 7
+    },
+    "lat": 48.009216,
+    "lng": 7.841464
+  },
+  {
+    "name": "Colmar",
+    "score": 6.9,
+    "subtitle": "France",
+    "comment": "A charming little town, one of the greatest christmas markets out there",
+    "ratings": {
+      "charm": 9.5,
+      "sights": 6,
+      "food": 7,
+      "nature": 5.5,
+      "walk": 9.5,
+      "afford": 4
+    },
+    "lat": 48.078914,
+    "lng": 7.343354
+  },
+  {
+    "name": "Strasbourg",
+    "score": 8.6,
+    "subtitle": "France",
+    "comment": "A large charming city, has a great vibe. Possibly the best christmas market. Cathedral is göz alıcı",
+    "ratings": {
+      "charm": 9,
+      "sights": 7,
+      "food": 8,
+      "nature": 4.5,
+      "walk": 9,
+      "afford": 4.5
+    },
+    "lat": 48.579548,
+    "lng": 7.745277
+  },
+  {
+    "name": "Karlsruhe",
+    "score": 5.8,
+    "subtitle": "Germany",
+    "comment": "It feels like one of the best cities to live in germany, probably the best city for regional train connections and ryanair port right nearby, vibes are good has a good university and job opportunities. But not exactly a touristic place, not much to do",
+    "ratings": {
+      "charm": 7.5,
+      "sights": 4.5,
+      "food": 6,
+      "nature": 3,
+      "walk": 6.5,
+      "afford": 6.5
+    },
+    "lat": 49.007927,
+    "lng": 8.394646
+  },
+  {
+    "name": "Stuttgart",
+    "score": 5.5,
+    "subtitle": "Germany",
+    "comment": "Has some good museums, but other than that not really touristic.",
+    "ratings": {
+      "charm": 4,
+      "sights": 5,
+      "food": 7,
+      "nature": 3,
+      "walk": 5,
+      "afford": 6.5
+    },
+    "lat": 48.780753,
+    "lng": 9.183747
+  },
+  {
+    "name": "Esslingen",
+    "score": 5.4,
+    "subtitle": "Germany",
+    "comment": "Only worth to see the christmas market, but definitely worth seeing it it is medieval themed",
+    "ratings": {
+      "charm": 8.5,
+      "sights": 3,
+      "food": 6,
+      "nature": 3,
+      "walk": 8.5,
+      "afford": 7
+    },
+    "lat": 48.747873,
+    "lng": 9.318084
+  },
+  {
+    "name": "Metzingen",
+    "score": 3.5,
+    "subtitle": "Germany",
+    "comment": "Basically an outlet village, nothing touristic but good outlet.",
+    "ratings": {
+      "charm": 3,
+      "sights": 5.5,
+      "food": 6,
+      "nature": 2,
+      "walk": 10,
+      "afford": 6
+    },
+    "lat": 48.54084,
+    "lng": 9.281461
+  },
+  {
+    "name": "Reutlingen",
+    "score": 2.5,
+    "subtitle": "Germany",
+    "comment": "Basically nothing for a tourist, just an immigrant heavy city that doesnt feel like a city in germany",
+    "ratings": {
+      "charm": 2,
+      "sights": 2,
+      "food": 4,
+      "nature": 2,
+      "walk": 7,
+      "afford": 7
+    },
+    "lat": 48.495547,
+    "lng": 9.204084
+  },
+  {
+    "name": "Tübingen",
+    "score": 8.7,
+    "subtitle": "Germany",
+    "comment": "Very charming small town like a fairytale, nice sightseeings, nature, town center etc.",
+    "ratings": {
+      "charm": 9.5,
+      "sights": 6.5,
+      "food": 7,
+      "nature": 8.5,
+      "walk": 8.5,
+      "afford": 4.5
+    },
+    "lat": 48.523025,
+    "lng": 9.056289
+  },
+  {
+    "name": "Würzburg",
+    "score": 7.7,
+    "subtitle": "Germany",
+    "comment": "Very peaceful,main river feels calmer than other rivers for some reason",
+    "ratings": {
+      "charm": 8,
+      "sights": 6,
+      "food": 6,
+      "nature": 7,
+      "walk": 9,
+      "afford": 6
+    },
+    "lat": 49.786663,
+    "lng": 9.951555
+  },
+  {
+    "name": "Luxembourg",
+    "score": 5.1,
+    "subtitle": "Luxembourg",
+    "comment": "Interesting topology, almost nothing to do, just a checklist of visitng a new country",
+    "ratings": {
+      "charm": 6,
+      "sights": 3,
+      "food": 2.5,
+      "nature": 4,
+      "walk": 6,
+      "afford": 3
+    },
+    "lat": 49.611139,
+    "lng": 6.128948
+  },
+  {
+    "name": "Bonn",
+    "score": 4.5,
+    "subtitle": "Germany",
+    "comment": "There is pretty much nothing for tourists here, one of the more liveable cities of nrw but nothing more",
+    "ratings": {
+      "charm": 4,
+      "sights": 3,
+      "food": 5,
+      "nature": 2,
+      "walk": 8,
+      "afford": 7
+    },
+    "lat": 50.734844,
+    "lng": 7.095159
+  },
+  {
+    "name": "Cologne",
+    "score": 5.4,
+    "subtitle": "Germany",
+    "comment": "A very lively city, but thats pretty much the only positive thing that I can tell about it, and the cologne cathedral of course while listening to Rammstein and getting out of the ubahn",
+    "ratings": {
+      "charm": 3,
+      "sights": 7.5,
+      "food": 6,
+      "nature": 3,
+      "walk": 7,
+      "afford": 6.5
+    },
+    "lat": 50.925815,
+    "lng": 6.950536
+  },
+  {
+    "name": "Aachen",
+    "score": 5.9,
+    "subtitle": "Germany",
+    "comment": "Nice little town, has a good atmosphere there is something charming about it, cute little town but not much to do",
+    "ratings": {
+      "charm": 8,
+      "sights": 5,
+      "food": 5,
+      "nature": 4,
+      "walk": 9.5,
+      "afford": 7
+    },
+    "lat": 50.771675,
+    "lng": 6.084532
+  },
+  {
+    "name": "Düsseldorf",
+    "score": 6.7,
+    "subtitle": "Germany",
+    "comment": "My favourite city in NRW, doesnt feel like one of them. Has a very strong asian scene, nice rhein river, good parks to walk at etc.but not much to do tbh",
+    "ratings": {
+      "charm": 7.5,
+      "sights": 5.5,
+      "food": 8,
+      "nature": 5,
+      "walk": 7.5,
+      "afford": 7
+    },
+    "lat": 51.219014,
+    "lng": 6.793874
+  },
+  {
+    "name": "Krefeld",
+    "score": 2.2,
+    "subtitle": "Germany",
+    "comment": "best thing to do here is getting on a db train and leave",
+    "ratings": {
+      "charm": 1.5,
+      "sights": 1.5,
+      "food": 3.5,
+      "nature": 1.5,
+      "walk": 7.5,
+      "afford": 8
+    },
+    "lat": 51.333369,
+    "lng": 6.569395
+  },
+  {
+    "name": "Duisburg",
+    "score": 1,
+    "subtitle": "Germany",
+    "comment": "\"The room\" of cities. Its so bad that you should come and visit some day. The only place apk won a local election, only place in germany that you shouldn't drink tap water. Its so bad that its so good, would give here either 1 or 10",
+    "ratings": {
+      "charm": 1,
+      "sights": 1,
+      "food": 6,
+      "nature": 1,
+      "walk": 6,
+      "afford": 8
+    },
+    "lat": 51.431996,
+    "lng": 6.765534
+  },
+  {
+    "name": "Essen",
+    "score": 2.7,
+    "subtitle": "Germany",
+    "comment": "The ugliest \"large\" city, again the best thing to do here is taking on a train and leave, but oh i forget every single db train in NRW has at least 40 minute delays sooo",
+    "ratings": {
+      "charm": 2,
+      "sights": 2,
+      "food": 4,
+      "nature": 1.5,
+      "walk": 5.5,
+      "afford": 7
+    },
+    "lat": 51.461155,
+    "lng": 7.016978
+  },
+  {
+    "name": "Bochum",
+    "score": 2.6,
+    "subtitle": "Germany",
+    "comment": "I have never seen an uni campus that bad, it is as if brutalism was born there, took a piss in the libraries toilet and left the city",
+    "ratings": {
+      "charm": 1.5,
+      "sights": 1.5,
+      "food": 4.5,
+      "nature": 1.5,
+      "walk": 7.5,
+      "afford": 8
+    },
+    "lat": 51.483635,
+    "lng": 7.218156
+  },
+  {
+    "name": "Gelsenkirchen",
+    "score": 2.9,
+    "subtitle": "Germany",
+    "comment": "Just see the schalke arena and leave",
+    "ratings": {
+      "charm": 2,
+      "sights": 3,
+      "food": 6,
+      "nature": 1.5,
+      "walk": 6.5,
+      "afford": 8
+    },
+    "lat": 51.519604,
+    "lng": 7.087741
+  },
+  {
+    "name": "Dortmund",
+    "score": 4.9,
+    "subtitle": "Germany",
+    "comment": "Actually one of the better cities in NRW, you have a very cool car/burger place and signal iduna park to see, but still an average city",
+    "ratings": {
+      "charm": 3,
+      "sights": 4,
+      "food": 7,
+      "nature": 2,
+      "walk": 7.5,
+      "afford": 7.5
+    },
+    "lat": 51.514065,
+    "lng": 7.461709
+  },
+  {
+    "name": "Weeze",
+    "score": 2.4,
+    "subtitle": "Germany",
+    "comment": "Ryanairport, one of the final bosses of deutsches bahn, it once took us more than 8 hours to commute for a place that is around 3 hours of distance.",
+    "ratings": {
+      "charm": 2.5,
+      "sights": 1,
+      "food": 5,
+      "nature": 1.5,
+      "walk": 7,
+      "afford": 8
+    },
+    "lat": 51.624853,
+    "lng": 6.196995
+  },
+  {
+    "name": "Münster",
+    "score": 8.6,
+    "subtitle": "Germany",
+    "comment": "I dont know why this place is at NRW, has nothing to do with NRW, they should divide these states more. The greenest, most bikeable city i have seen. If this was a rating of liveable cities it would be my number 2 or 3 in germany.",
+    "ratings": {
+      "charm": 8.5,
+      "sights": 7.5,
+      "food": 6,
+      "nature": 6.5,
+      "walk": 10,
+      "afford": 8
+    },
+    "lat": 51.963428,
+    "lng": 7.622593
+  },
+  {
+    "name": "Dülmen & Coesfeld & Epe",
+    "score": 3.1,
+    "subtitle": "Germany",
+    "comment": "Cute little towns, nothing significant but there is something peaceful visiting those places. Especially their cemeteries are very peaceful and well taken care of",
+    "ratings": {
+      "charm": 5.5,
+      "sights": 1.5,
+      "food": 3,
+      "nature": 6,
+      "walk": 10,
+      "afford": 8.5
+    },
+    "lat": 51.987543,
+    "lng": 7.154294
+  },
+  {
+    "name": "Steinfurt & Borghorst & Altenberge",
+    "score": 3,
+    "subtitle": "Germany",
+    "comment": "Another list of cute little towns, slightly smaller than the D C E trio but with more food options, but basically just some peaceful towns",
+    "ratings": {
+      "charm": 3.5,
+      "sights": 1.5,
+      "food": 4,
+      "nature": 3.5,
+      "walk": 10,
+      "afford": 8
+    },
+    "lat": 52.111446,
+    "lng": 7.395924
+  },
+  {
+    "name": "Gronau & Glanerburg",
+    "score": 3.6,
+    "subtitle": "Germany",
+    "comment": "Nothing to do, but for some reason really really good döner places in these random ass towns",
+    "ratings": {
+      "charm": 4,
+      "sights": 2,
+      "food": 9,
+      "nature": 3.5,
+      "walk": 9.5,
+      "afford": 6
+    },
+    "lat": 52.216354,
+    "lng": 6.988654
+  },
+  {
+    "name": "Ochtrup",
+    "score": 4.4,
+    "subtitle": "Germany",
+    "comment": "The man the myth the legend, my favourite city, i wish I gave 10 points. Probably the weirdest place, like why do they have the best restaurant in europe, the first church that i saw with a fully automatic sensor door, first church with fully ruby colored stained glasses, the best outlet with best discounts, the best tedi to hoard hot wheels etc. and a pretty nice park too. Just so weird and good. But have to give it a 4 as it doesnt have a strong touristic catch, although i would recommend it to everybody",
+    "ratings": {
+      "charm": 7,
+      "sights": 2.5,
+      "food": 9,
+      "nature": 3,
+      "walk": 10,
+      "afford": 9.5
+    },
+    "lat": 52.205236,
+    "lng": 7.187039
+  },
+  {
+    "name": "Berlin",
+    "score": 9.3,
+    "subtitle": "Germany",
+    "comment": "Very overhated city. I think the best set of museums there is, so many high quality options. Nice parks, sights, much to do, lively, has something for every kind of person. There are better. cities to live in, but from a touristic perspective berlin is so good",
+    "ratings": {
+      "charm": 6.5,
+      "sights": 9.5,
+      "food": 7,
+      "nature": 6.5,
+      "walk": 7,
+      "afford": 7
+    },
+    "lat": 52.522529,
+    "lng": 13.405321
+  },
+  {
+    "name": "Potsdam",
+    "score": 9.3,
+    "subtitle": "Germany",
+    "comment": "A very magical place, probably the city that felt most like a royalty to me. This city should be the capital of whatever european royalty you are, so chique and high class",
+    "ratings": {
+      "charm": 9.5,
+      "sights": 8,
+      "food": 5,
+      "nature": 6.5,
+      "walk": 9.5,
+      "afford": 6
+    },
+    "lat": 52.391208,
+    "lng": 13.06233
+  },
+  {
+    "name": "Dresden",
+    "score": 9.3,
+    "subtitle": "Germany",
+    "comment": "The only thing I can say is that this place would probably be the most stunning (in terms of historical \"doku\") if it wasn't bombed so heavily during ww2. Even now, its just stunning, such a great vibe",
+    "ratings": {
+      "charm": 9.5,
+      "sights": 7.5,
+      "food": 6,
+      "nature": 5.5,
+      "walk": 9,
+      "afford": 7
+    },
+    "lat": 51.054842,
+    "lng": 13.733396
+  },
+  {
+    "name": "Leipzig",
+    "score": 7.5,
+    "subtitle": "Germany",
+    "comment": "An unexpectedly cool city. For some reason vibes were there, very chill, spacious, fresh, positive vibes overall. I wish it was in west germany, would be one of the most livable cities in germany definitely.",
+    "ratings": {
+      "charm": 7.5,
+      "sights": 5.5,
+      "food": 6,
+      "nature": 4,
+      "walk": 9.5,
+      "afford": 8
+    },
+    "lat": 51.33887,
+    "lng": 12.384409
+  },
+  {
+    "name": "Prague",
+    "score": 9.4,
+    "subtitle": "Czechia",
+    "comment": "A fairytale of a town, but also a big one. A lot of things to do, so many different sights to see, and such a great historical touch. However, very crowded, and a little bit overrated, and everywhere smells weed",
+    "ratings": {
+      "charm": 9.5,
+      "sights": 9,
+      "food": 7.5,
+      "nature": 6,
+      "walk": 9,
+      "afford": 5
+    },
+    "lat": 50.083643,
+    "lng": 14.424903
+  },
+  {
+    "name": "Girona",
+    "score": 8.9,
+    "subtitle": "Spain",
+    "comment": "One of the most underrated cities in europe by far. Has historical cites, nice parks, nice cathedrals etc. Good food good weather overall good vibes, %100 recommend",
+    "ratings": {
+      "charm": 9,
+      "sights": 7,
+      "food": 8,
+      "nature": 6,
+      "walk": 9,
+      "afford": 7.5
+    },
+    "lat": 41.982419,
+    "lng": 2.81604
+  },
+  {
+    "name": "Barcelona",
+    "score": 9.8,
+    "subtitle": "Spain",
+    "comment": "The point is 9.8 purely because of la sagrada familia. By far the most stunning manmade thing I have seen. By far the best manmade sight I have visited. Even if it was located at Duisburg, the city would get 9.5+ just to witness it, I must admit i am very biased. But, even without it, it is a nice city. with a lot to do, good food and good weather. However, incredibly crowded and pretty expensive, with locals creating (to some extend justified) problems with tourists & expats",
+    "ratings": {
+      "charm": 7.5,
+      "sights": 10,
+      "food": 8.5,
+      "nature": 7,
+      "walk": 7,
+      "afford": 6
+    },
+    "lat": 41.396968,
+    "lng": 2.163218
+  },
+  {
+    "name": "Paris",
+    "score": 9.6,
+    "subtitle": "France",
+    "comment": "Another overhated city. I agree that its not the cleanest or \"chicque\"est, and overall an \"overrated\" city in terms of social media exposure, but louvre itself is enough to spend 2 days here. Incredible museums, a lot of sights to see, good food scene and this city can make every kind of person happy",
+    "ratings": {
+      "charm": 6,
+      "sights": 10,
+      "food": 8,
+      "nature": 5,
+      "walk": 7,
+      "afford": 7
+    },
+    "lat": 48.848413,
+    "lng": 2.337413
+  },
+  {
+    "name": "Brussels",
+    "score": 6.3,
+    "subtitle": "Belgium",
+    "comment": "Something is off with this city. No one ever likes it, i dont like it, it has a wrong feeling. But, there is both the modern skyline and also some historical touch to it, and kinda like the old city parts",
+    "ratings": {
+      "charm": 4,
+      "sights": 6.5,
+      "food": 6,
+      "nature": 3,
+      "walk": 6,
+      "afford": 5
+    },
+    "lat": 50.849664,
+    "lng": 4.357422
+  },
+  {
+    "name": "Antwerp",
+    "score": 9.1,
+    "subtitle": "Belgium",
+    "comment": "Another one of the most underrated cities out there. Very good artistic history, nice historical \"doku\", vibes are good and probably the best train station i have seen. The city feels correct. Very good food options, would definitely live there. For some reason we saw a lot of competitive Jewish persons throughout the city idk why",
+    "ratings": {
+      "charm": 9,
+      "sights": 7.5,
+      "food": 9,
+      "nature": 5,
+      "walk": 9.5,
+      "afford": 8
+    },
+    "lat": 51.217624,
+    "lng": 4.410916
+  },
+  {
+    "name": "Ghent",
+    "score": 9.1,
+    "subtitle": "Belgium",
+    "comment": "The most underrated city in Europe by far. So good, great vibes, great food, great streets, a lot of good historical sites to see, lively clean fresh, almost everything about here is positive. One of the most livable cities I have visited",
+    "ratings": {
+      "charm": 9.5,
+      "sights": 7,
+      "food": 8,
+      "nature": 5,
+      "walk": 9.5,
+      "afford": 8
+    },
+    "lat": 51.051932,
+    "lng": 3.730925
+  },
+  {
+    "name": "Bruges",
+    "score": 9,
+    "subtitle": "Belgium",
+    "comment": "Its like a fucking fairytale or something",
+    "ratings": {
+      "charm": 9,
+      "sights": 6,
+      "food": 5.5,
+      "nature": 5,
+      "walk": 10,
+      "afford": 7
+    },
+    "lat": 51.207903,
+    "lng": 3.222527
+  },
+  {
+    "name": "Eindhoven",
+    "score": 3,
+    "subtitle": "Netherlands",
+    "comment": "Not only that it has the disadvantage of being in the Netherlands, but it doesnt even have the good parts of being Netherlands.",
+    "ratings": {
+      "charm": 3,
+      "sights": 2,
+      "food": 2,
+      "nature": 2,
+      "walk": 8,
+      "afford": 6.5
+    },
+    "lat": 51.440252,
+    "lng": 5.47692
+  },
+  {
+    "name": "Rotterdam",
+    "score": 4.5,
+    "subtitle": "Netherlands",
+    "comment": "Doesnt feel like netherlands, very large and spacious and modern. Vibes were okay, but like no reason to come here",
+    "ratings": {
+      "charm": 6,
+      "sights": 4,
+      "food": 7,
+      "nature": 3,
+      "walk": 7,
+      "afford": 6
+    },
+    "lat": 51.923131,
+    "lng": 4.490162
+  },
+  {
+    "name": "The Hague",
+    "score": 6,
+    "subtitle": "Netherlands",
+    "comment": "One of the better cities in Netherlands to visit, has some very good museums and a nice pier",
+    "ratings": {
+      "charm": 6.5,
+      "sights": 6.5,
+      "food": 6.5,
+      "nature": 3,
+      "walk": 8,
+      "afford": 6.5
+    },
+    "lat": 52.069638,
+    "lng": 4.313377
+  },
+  {
+    "name": "Utrecht",
+    "score": 5.3,
+    "subtitle": "Netherlands",
+    "comment": "Fake amsterdam. Lately they want to frame this city as \"oh this is just like amsterdam but without the crowd\" but it is crowded anyways, not much to do, some nice canals and sights but just that",
+    "ratings": {
+      "charm": 7,
+      "sights": 4,
+      "food": 3,
+      "nature": 4.5,
+      "walk": 9.5,
+      "afford": 4
+    },
+    "lat": 52.092133,
+    "lng": 5.113594
+  },
+  {
+    "name": "Amsterdam",
+    "score": 6,
+    "subtitle": "Netherlands",
+    "comment": "My least favourite \"large and popular european city\" I have visited. Vibes are off, only positive thing is seeing a few canals and going through museums (but museums are good). Cramped, crowded, expensive, everywhere smells weed",
+    "ratings": {
+      "charm": 5,
+      "sights": 8,
+      "food": 5,
+      "nature": 6.5,
+      "walk": 8,
+      "afford": 3
+    },
+    "lat": 52.371768,
+    "lng": 4.893644
+  },
+  {
+    "name": "Zwolle",
+    "score": 6.6,
+    "subtitle": "Netherlands",
+    "comment": "The one place in Netherlands that actually felt like one of those social media posts that praise netherlands for being netherlands. Nice and cute vibes overall",
+    "ratings": {
+      "charm": 8,
+      "sights": 6.5,
+      "food": 3,
+      "nature": 4.5,
+      "walk": 10,
+      "afford": 5
+    },
+    "lat": 52.511775,
+    "lng": 6.093625
+  },
+  {
+    "name": "Enschede",
+    "score": 3.6,
+    "subtitle": "Netherlands",
+    "comment": "Nice and lively town but zero touristic value, good university campus but thats it. Best thing about here is it was close to germany so we got our groceries from a german lidl",
+    "ratings": {
+      "charm": 6.5,
+      "sights": 2,
+      "food": 3,
+      "nature": 3.5,
+      "walk": 9,
+      "afford": 6
+    },
+    "lat": 52.220338,
+    "lng": 6.890864
   }
 ]

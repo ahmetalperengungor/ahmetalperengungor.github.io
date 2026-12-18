@@ -146,3 +146,7 @@ footer {
   .entry-head { flex-direction: column; gap: 0; }
   #publications .pubs { grid-template-columns: 1fr; }
 }
+
+/* Blog switch (blog-switch.js): the blog's links are hidden until it is switched on */
+html:not(.blog-on) [data-blog] { display: none !important; }
+html.blog-off body { display: none; }

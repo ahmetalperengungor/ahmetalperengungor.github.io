@@ -258,3 +258,33 @@
   .item.open .ibody { padding-left: 14px; }
   .mid.has-photos { grid-template-columns: 1fr; }
 }
+
+/* ---------- Statistics box (categories without a map): sits where the map would, about a third smaller ---------- */
+#stats[hidden] { display: none; }
+#stats {
+  display: grid; grid-template-columns: minmax(190px, 0.8fr) 2fr; gap: 14px; align-items: stretch;
+  margin-bottom: 18px; padding: 14px;
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+}
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-content: start; }
+.tile { display: flex; flex-direction: column; gap: 1px; min-width: 0; padding: 8px 10px; background: rgba(255,255,255,0.05); border-radius: 8px; }
+.tile .tl { color: var(--muted); font-size: 0.68rem; letter-spacing: .06em; text-transform: uppercase; }
+.tile b { font-size: 1.35rem; font-weight: 600; color: var(--accent); line-height: 1.15; }
+.tile .ts { color: var(--muted); font-size: 0.72rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.schart { min-width: 0; }
+.stabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.stab { padding: 3px 12px; border: 1px solid var(--border); border-radius: 999px; background: none; color: var(--muted); font: inherit; font-size: 0.8rem; cursor: pointer; }
+.stab:hover { color: var(--text); border-color: var(--accent); }
+.stab.on { background: var(--accent); border-color: var(--accent); color: #2b3a31; font-weight: 600; }
+.stab:focus-visible, .srow:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.srow { display: grid; grid-template-columns: 8.4em 1fr 2.3em 1.8em; align-items: center; gap: 8px; width: 100%; padding: 1px 4px; border: 0; border-radius: 5px; background: none; font: inherit; font-size: 0.84rem; color: var(--text); text-align: left; cursor: pointer; }
+.srow:hover { background: rgba(255,255,255,0.06); }
+.sl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
+.srow:hover .sl { color: var(--text); }
+.sbar { height: 7px; border-radius: 4px; background: rgba(255,255,255,0.1); overflow: hidden; }
+.sbar i { display: block; height: 100%; border-radius: 4px; }
+.sv { font-variant-numeric: tabular-nums; text-align: right; }
+.sn { color: var(--muted); font-size: 0.74rem; text-align: right; font-variant-numeric: tabular-nums; }
+.snote { margin: 6px 0 0; color: var(--muted); font-size: 0.72rem; }
+.linkbtn { border: 0; background: none; padding: 0; font: inherit; color: var(--accent); cursor: pointer; text-decoration: underline; }
+@media (max-width: 640px) { #stats { grid-template-columns: 1fr; } }

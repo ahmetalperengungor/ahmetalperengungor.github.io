@@ -133,7 +133,7 @@
         <div></div>
       </div>
       <div id="ratingsBox" class="hide">
-        <label style="margin-top:14px">Sub-scores * (1–10 in steps of 0.5, 10 = best; all are required; the average of your other entries is shown for each).</label>
+        <label id="ratingsLbl" style="margin-top:14px">Sub-scores</label>
         <div id="ratingsGrid" class="row" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr))"></div>
         <div class="row" id="finalRow" style="grid-template-columns: 1fr 1fr; margin-top:4px">
           <div><label for="ravg">Weighted average of the sub-scores (automatic)</label><input id="ravg" readonly tabindex="-1" style="opacity:.8"></div>
@@ -229,8 +229,9 @@ async function api(path, opts) {
 async function loadGroups() {
   const src = await (await fetch('/blog/blog.js', { cache: 'no-store' })).text();
   const m = src.match(/const GROUPS = (\[[\s\S]*?\n\]);/);
-  const rt = src.match(/const CITY_RATINGS = (\[[\s\S]*?\n\]);/);     // sub-score definitions GROUPS refers to
-  GROUPS = new Function('CITY_RATINGS', 'return ' + m[1])(rt ? new Function('return ' + rt[1])() : []);
+  // sub-score definitions GROUPS refers to (CITY_RATINGS, CHEESE_RATINGS, …)
+  const defs = [...src.matchAll(/const ([A-Z]+_RATINGS) = (\[[\s\S]*?\n\]);/g)];
+  GROUPS = new Function(...defs.map((d) => d[1]), 'return ' + m[1].replace(/,\s*stats:\s*[A-Z_]+/g, ''))(...defs.map((d) => new Function('return ' + d[2])()));
   $('cats').innerHTML = GROUPS.map((g) => `<div class="grp ${g.id}">${g.cats.map((c) =>
     `<button type="button" class="pill" data-cat="${c.id}">${esc(c.label)}</button>`).join('')}</div>`).join('');
 }
@@ -249,16 +250,23 @@ async function openCat(id) {
   $('placeBox').classList.toggle('hide', !group.map);
   $('linkRow').classList.toggle('hide', !!group.map);
   $('ratingsBox').classList.toggle('hide', !cat.ratings);
-  // with sub-scores, your own final score sits at the end, after the automatic average
-  (cat.ratings ? $('scoreSlot') : $('nameRow')).appendChild($('scoreWrap'));
-  $('nameRow').style.gridTemplateColumns = cat.ratings ? '1fr' : '2fr 1fr';
-  $('scoreLbl').textContent = cat.ratings ? 'Final score (0–10, yours, independent of the average)' : 'Score (0–10)';
+  // cities: weighted sub-scores (average shown) and your own final score sits at the end, after the average.
+  // cheese: neutral traits (no `w`, so no average) and optional ones; the score stays up top, price stays
+  const withAvg = !!cat.ratings?.some((r) => r.w);
+  const costRated = !!cat.ratings?.some((r) => r.id === 'afford');   // cities rate affordability instead of a price level
+  $('ratingsLbl').textContent = withAvg
+    ? 'Sub-scores * (1–10 in steps of 0.5, 10 = best; all are required; the average of your other entries is shown for each).'
+    : 'Traits (1–10 in steps of 0.5; 10 is "more", not "better"; * = required; the average of your other entries is shown for each).';
+  $('finalRow').classList.toggle('hide', !withAvg);
+  (withAvg ? $('scoreSlot') : $('nameRow')).appendChild($('scoreWrap'));
+  $('nameRow').style.gridTemplateColumns = withAvg ? '1fr' : '2fr 1fr';
+  $('scoreLbl').textContent = withAvg ? 'Final score (0–10, yours, independent of the average)' : 'Score (0–10)';
   $('ratingsGrid').innerHTML = (cat.ratings || []).map((r) =>
-    `<div><label for="rt_${r.id}" title="${esc(r.hint || '')}">${esc(r.label)} <span class="muted">×${r.w || 1}</span> *<span class="rtavg" data-rtavg="${r.id}"></span></label>` +
-    `<input id="rt_${r.id}" data-rt="${r.id}" type="number" min="1" max="10" step="0.5" required placeholder="${esc(r.hint || '')}"></div>`).join('');
+    `<div><label for="rt_${r.id}" title="${esc(r.hint || '')}">${esc(r.label)} ${r.w ? `<span class="muted">×${r.w}</span> ` : ''}${r.optional ? '' : '*'}<span class="rtavg" data-rtavg="${r.id}"></span></label>` +
+    `<input id="rt_${r.id}" data-rt="${r.id}" type="number" min="1" max="10" step="0.5" ${r.optional ? '' : 'required'} placeholder="${esc(r.hint || '')}"></div>`).join('');
   // required: score always; price + pin location for the Google-Maps categories
-  $('priceRow').classList.toggle('hide', !!cat.ratings);          // cities & towns rate affordability as a sub-score instead
-  ['price', 'lat', 'lng'].forEach((k) => $(k).required = !!group.map && !(k === 'price' && cat.ratings));
+  $('priceRow').classList.toggle('hide', costRated);
+  ['price', 'lat', 'lng'].forEach((k) => $(k).required = !!group.map && !(k === 'price' && costRated));
   $('priceLbl').textContent = group.map ? 'Price level *' : 'Price level';
   entries = await api('/api/data/' + id);
   renderList(); clearForm();
@@ -339,11 +347,11 @@ function loadForm(i) {
 $('f').addEventListener('input', () => dirty = true);
 function updateAvg() {
   let sum = 0, wsum = 0, n = 0;                  // weighted by `w` from CITY_RATINGS
-  for (const r of cat?.ratings || []) {
+  for (const r of (cat?.ratings || []).filter((r) => r.w)) {
     const v = parseFloat($('rt_' + r.id)?.value);
     if (isFinite(v)) { sum += v * (r.w || 1); wsum += r.w || 1; n++; }
   }
-  $('ravg').value = n ? (sum / wsum).toFixed(2) + `  (${n} of ${cat.ratings.length} filled in)` : '';
+  $('ravg').value = n ? (sum / wsum).toFixed(2) + `  (${n} of ${cat.ratings.filter((r) => r.w).length} filled in)` : '';
 }
 $('ratingsGrid').addEventListener('input', updateAvg);
 

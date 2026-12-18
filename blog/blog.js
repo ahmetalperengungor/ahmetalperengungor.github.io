@@ -1,7 +1,7 @@
 /* Blog: categories, data loading, map and list rendering.
    To add a category: add it to GROUPS below and create data/<id>.json.
    To add an entry: add an object to the matching data/<id>.json file (see data/README.md).
-   A category may define `ratings` (extra 0-10 sub-scores, stored per entry as "ratings": {id: value}). */
+   A category may define `ratings` (extra 1-10 sub-scores, stored per entry as "ratings": {id: value}). */
 
 // Sub-scores for cities & towns, each 1 to 10 in steps of 0.5. All read the same way: 10 is always the
 // good end (so Affordability: 10 = very cheap, 1 = very expensive). `w` is the weight in the average.
@@ -14,6 +14,33 @@ const CITY_RATINGS = [
   { id: 'afford',    w: 1, label: 'Affordability', hint: '10 = very cheap, 1 = very expensive' },
 ];
 
+// Sub-scores for cheese, each 1 to 10 in steps of 0.5. Unlike the city ones these are TRAITS, not quality:
+// 10 is not "better", it is just "more" (harder, smellier, saltier), so the bars have a neutral colour and the
+// sort offers both directions (`top` = label of the 10 end, `bottom` = label of the 1 end). They have no weight
+// `w` because an average of them would mean nothing. `optional` entries may be left empty (Ay did not try everything).
+const CHEESE_RATINGS = [
+  { id: 'hard',   label: 'Hardness',   top: 'Hardest',        bottom: 'Softest',         hint: '1 = spreadable or very soft, 3 = soft and sliceable, 5 = semi-firm, 7 = firm, 10 = rock-hard, crystalline, for grating' },
+  { id: 'smooth', label: 'Smoothness', top: 'Smoothest',      bottom: 'Crumbliest',      hint: '1 = dry, crumbly, grainy or rubbery, 10 = buttery smooth, melts in the mouth' },
+  { id: 'aroma',  label: 'Flavour',    top: 'Strongest flavour', bottom: 'Mildest flavour', hint: 'How intense the taste is: 1 = very mild, 5 = clearly aromatic, 10 = very sharp and strong' },
+  { id: 'smell',  label: 'Smell',      top: 'Smelliest',      bottom: 'Least smelly',    hint: 'Smell of the cheese and especially the rind: 1 = almost none, 10 = very stinky' },
+  { id: 'salt',   label: 'Saltiness',  top: 'Saltiest',       bottom: 'Least salty',     hint: '1 = bland / unsalted, 5 = normal, 10 = very salty' },
+  { id: 'ay',     label: 'Ay\'s score', sortLabel: 'Ay\'s highest score', optional: true, hint: 'Ay\'s own score, 1 to 10. Empty when Ay did not try it' },
+];
+
+// Statistics box shown above the list (categories without a map): a few tiles and one bar chart with tabs.
+// Each group (= tab) charts the average score per tag; a row is a tag name or { label, any: [tags] };
+// `main: true` groups by the first (main) tag. Rows with fewer than `min` entries are left out (at most `max` rows).
+// `pair` = a second person's score kept in ratings[id].
+const CHEESE_STATS = {
+  min: 2, max: 8, pair: { id: 'ay', label: 'Ay' },
+  groups: [
+    { tab: 'Kind', main: true },
+    { tab: 'Country', tags: ['Netherlands', 'Switzerland', 'Austria', 'Germany', 'France', 'Italy', 'Spain', 'Denmark', 'Turkey', 'Ireland'] },
+    { tab: 'Type', tags: ['Gouda', 'Bergkäse', 'Kaltbach', 'Comté', 'Gruyère', 'Butterkäse', 'Emmental', 'Cheddar', 'Brie', 'Provolone', 'Blue cheese'] },
+    { tab: 'Character', tags: ['Aromatic', 'Buttery', 'Nutty', 'Creamy', 'Crystals', 'Salty', 'Tingling', 'Very smelly', 'Everyday', 'Breakfast cheese'] },
+  ],
+};
+
 const GROUPS = [
   { id: 'places', label: 'Places', map: true, cats: [
     { id: 'food',        label: 'Food places' },
@@ -23,7 +50,8 @@ const GROUPS = [
     { id: 'sights',      label: 'Sights & other' },
   ]},
   { id: 'tastes', label: 'Tastes', map: false, cats: [
-    { id: 'cheese',      label: 'Cheese' },
+    { id: 'cheese',      label: 'Cheese', ratings: CHEESE_RATINGS,
+                    guide: { vibe: 'About this cheese', do: 'How it is made & aged', tips: 'Good to know' }, stats: CHEESE_STATS },
     { id: 'chocolate',   label: 'Chocolate' },
     { id: 'alcohol',     label: 'Alcohol' },
     { id: 'iced-coffee', label: 'Iced coffee' },
@@ -197,11 +225,12 @@ const GUIDE_SECTIONS = [
   { key: 'do',   label: 'Things to do' },
   { key: 'tips', label: 'Tips & recommendations' },
 ];
-function guideHTML(g) {
+// A category can rename the three headings with `guide: { vibe: '…', do: '…', tips: '…' }` (cheese does)
+function guideHTML(g, labels = {}) {
   const parts = GUIDE_SECTIONS.map(({ key, label }) => {
     const v = g?.[key];
     if (!v || (Array.isArray(v) && !v.length)) return '';
-    return `<h4>${label}</h4>` + (Array.isArray(v)
+    return `<h4>${esc(labels[key] || label)}</h4>` + (Array.isArray(v)
       ? `<ul>${v.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(v)}</p>`);
   }).join('');
   return parts ? `<div class="guide">${parts}</div>` : '';
@@ -222,12 +251,12 @@ function cardHTML(e, isMap) {
   const main = e.tags?.[0], more = (e.tags || []).slice(1);
   const tags = more.length ? `<p class="tags">${more.map((t) => `<span>${esc(t)}</span>`).join('')}</p>` : '';
   const rated = (current.cat.ratings || []).filter((r) => isFinite(parseFloat(e.ratings?.[r.id])));
-  const rtRow = (label, v, cls = '', title = '') =>
+  const rtRow = (label, v, cls = '', title = '', neutral = false) =>
     `<div class="rt${cls}" title="${esc(title)}"><span class="rl">${esc(label)}</span>` +
-    `<span class="rbar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%;background:${colorFor(v, 90)}"></i></span>` +
+    `<span class="rbar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%;background:${neutral ? 'var(--accent)' : colorFor(v, 90)}"></i></span>` +
     `<span class="rv">${scoreText(v)}</span></div>`;
-  const ratings = rated.length ? `<div class="ratings">${rated.map((r) => rtRow(r.label, Number(e.ratings[r.id]), '', r.hint)).join('')}</div>` : '';
-  const guide = guideHTML(e.guide);
+  const ratings = rated.length ? `<div class="ratings">${rated.map((r) => rtRow(r.label, Number(e.ratings[r.id]), '', r.hint, !!r.top)).join('')}</div>` : '';
+  const guide = guideHTML(e.guide, current.cat.guide);
   const food = foodListHTML(current.foodByCity?.[e.name], e.name);
   const expandable = !!(e.comment || facts.length || tags || urls.length || ratings || guide || food);
   const open = expandable && current.open.has(e.id);
@@ -283,11 +312,14 @@ function popupHTML(e) {
 function visibleEntries() {
   const q = $('search').value.trim().toLowerCase();
   const sort = $('sort').value;
-  let list = current.entries.filter((e) => (!current.only || current.only.has(e.id)) && (!q ||
+  let list = current.entries.filter((e) => (!current.only || current.only.has(e.id)) && (!current.tag || current.tag.split('|').some((t) => (e.tags || []).includes(t))) && (!q ||
     [e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' ').toLowerCase().includes(q)));
   const rv = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : -1; };   // unrated sinks to the bottom
+  const rvLow = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : 99; };   // for lowest-first: unrated still last
   const by = sort.startsWith('r:')
     ? (a, b) => rv(b, sort.slice(2)) - rv(a, sort.slice(2)) || b.score - a.score
+    : sort.startsWith('rl:')
+    ? (a, b) => rvLow(a, sort.slice(3)) - rvLow(b, sort.slice(3)) || b.score - a.score
     : {
       score: (a, b) => b.score - a.score,
       'score-asc': (a, b) => a.score - b.score,
@@ -296,14 +328,63 @@ function visibleEntries() {
   return list.sort(by);
 }
 
+// ---------- Statistics box ----------
+const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
+function statsHTML(entries, cfg, tab = 0) {
+  if (!entries.length) return '';
+  const num = (e, id) => parseFloat(e.ratings?.[id]);
+  const sorted = [...entries].sort((a, b) => b.score - a.score);
+
+  const tiles = [['Entries', entries.length, ''], ['Average score', scoreText(mean(entries.map((e) => Number(e.score)))), '']];
+  if (cfg.pair) {
+    const both = entries.filter((e) => isFinite(num(e, cfg.pair.id)));
+    if (both.length) tiles.push([`${cfg.pair.label}'s average`, scoreText(mean(both.map((e) => num(e, cfg.pair.id)))),
+      `mine ${scoreText(mean(both.map((e) => Number(e.score))))} · same ${both.length}`]);
+  }
+  tiles.push(['Best', scoreText(sorted[0].score), esc(sorted[0].name)]);
+
+  const g = cfg.groups[tab] || cfg.groups[0];
+  const matches = (e, tag) => (e.tags || []).includes(tag);
+  let rows;
+  if (g.main) {
+    const by = new Map();
+    for (const e of entries) if (e.tags?.[0]) (by.get(e.tags[0]) || by.set(e.tags[0], []).get(e.tags[0])).push(Number(e.score));
+    rows = [...by].map(([label, v]) => ({ label, q: label, v }));
+  } else {
+    rows = g.tags.map((t) => typeof t === 'string'
+      ? { label: t, q: t, v: entries.filter((e) => matches(e, t)).map((e) => Number(e.score)) }
+      : { label: t.label, q: t.any.join('|'), v: entries.filter((e) => t.any.some((x) => matches(e, x))).map((e) => Number(e.score)) });
+  }
+  rows = rows.filter((r) => r.v.length >= (cfg.min || 2)).map((r) => ({ ...r, avg: mean(r.v) }))
+    .sort((a, b) => b.avg - a.avg || b.v.length - a.v.length).slice(0, cfg.max || 8);
+  const bar = (r) =>
+    `<button type="button" class="srow" data-tag="${esc(r.q)}" data-label="${esc(r.label)}" title="${r.v.length} entries · average ${scoreText(r.avg)}">` +
+    `<span class="sl">${esc(r.label)}</span><span class="sbar"><i style="width:${r.avg * 10}%;background:${colorFor(r.avg, 90)}"></i></span>` +
+    `<span class="sv">${scoreText(r.avg)}</span><span class="sn">${r.v.length}</span></button>`;
+
+  return `<div class="tiles">${tiles.map(([l, v, sub]) =>
+      `<div class="tile"><span class="tl">${esc(l)}</span><b>${v}</b>${sub ? `<span class="ts">${sub}</span>` : ''}</div>`).join('')}</div>` +
+    `<div class="schart"><div class="stabs" role="tablist" aria-label="Average score by">${cfg.groups.map((x, k) =>
+      `<button type="button" role="tab" class="stab${k === tab ? ' on' : ''}" aria-selected="${k === tab}" data-tab="${k}">${esc(x.tab)}</button>`).join('')}</div>` +
+    `<div class="spanel">${rows.map(bar).join('') || '<p class="snote">Not enough entries.</p>'}</div>` +
+    `<p class="snote">Average score · entries. Click a bar to filter the list.</p></div>`;
+}
+function renderStats() {
+  const cfg = current.cat.stats;
+  $('stats').hidden = !cfg;
+  $('stats').innerHTML = cfg ? statsHTML(current.entries, cfg, current.statTab || 0) : '';
+}
+
 function render() {
   const { group, entries } = current;
   const list = visibleEntries();
   $('count').textContent = `${list.length} of ${entries.length}`;
   const note = current.onlyLabel
     ? `<li class="filter-note">Food places in ${esc(current.onlyLabel)} · <a href="#food">show all</a></li>` : '';
+  const tagNote = current.tag
+    ? `<li class="filter-note">Showing “${esc(current.tagLabel)}” · <button type="button" class="linkbtn" data-clear-tag>show all</button></li>` : '';
   $('list').innerHTML = list.length
-    ? note + list.map((e) => cardHTML(e, group.map)).join('')
+    ? note + tagNote + list.map((e) => cardHTML(e, group.map)).join('')
     : `<li class="empty">${entries.length ? 'No matches.' : 'No entries yet.'}</li>`;
   if (group.map) renderMarkers(list);
 }
@@ -393,8 +474,13 @@ async function show(catId, params = {}) {
   $('view-meta').textContent = 'Loading…';
   $('search').value = '';
   // categories with sub-scores get one extra "Best <rating>" sort option each
-  $('sort').querySelectorAll('option[value^="r:"]').forEach((o) => o.remove());
-  (cat.ratings || []).forEach((r) => $('sort').add(new Option(`Best ${r.label.toLowerCase()}`, `r:${r.id}`)));
+  $('sort').querySelectorAll('option[value^="r:"], option[value^="rl:"]').forEach((o) => o.remove());
+  (cat.ratings || []).forEach((r) => {
+    if (r.top) {   // a trait (hardness, smell …): sort either way
+      $('sort').add(new Option(`${r.top} first`, `r:${r.id}`));
+      $('sort').add(new Option(`${r.bottom} first`, `rl:${r.id}`));
+    } else $('sort').add(new Option(r.sortLabel || `Best ${r.label.toLowerCase()}`, `r:${r.id}`));
+  });
   if (!$('sort').value) $('sort').value = 'score';
 
   const entries = withIds(cat.id, await loadEntries(cat.id));
@@ -415,6 +501,7 @@ async function show(catId, params = {}) {
 
   $('map').hidden = !group.map;
   if (group.map) { ensureMap(); setTimeout(() => map.invalidateSize(), 0); }
+  renderStats();
   render();
 }
 
@@ -434,8 +521,20 @@ function updateCarousel(slides) {
 buildNav();
 $('search').addEventListener('input', render);
 $('sort').addEventListener('change', render);
+$('stats').addEventListener('click', (ev) => {      // a bar in the statistics filters the list by that tag
+  const tab = ev.target.closest('[data-tab]');
+  if (tab && current) { current.statTab = +tab.dataset.tab; renderStats(); return; }
+  const b = ev.target.closest('[data-tag]');
+  if (!b || !current) return;
+  const off = current.tag === b.dataset.tag;      // clicking the same bar again clears the filter
+  current.tag = off ? null : b.dataset.tag;
+  current.tagLabel = b.dataset.label;
+  render();
+  document.querySelector('.toolbar').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
 $('list').addEventListener('click', (ev) => {
   const t = ev.target;
+  if (t.closest('[data-clear-tag]')) { current.tag = null; render(); return; }
 
   const arrow = t.closest('.arrow');             // photo arrows
   if (arrow) {

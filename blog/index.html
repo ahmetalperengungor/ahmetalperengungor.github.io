@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog · Ahmet Alperen Güngör</title>
   <meta name="description" content="My personal ratings of places, tastes and media.">
+  <!-- Blog on/off switch: redirects to the main page while the blog is off (see ../blog-switch.js) -->
+  <script src="../blog-switch.js"></script>
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="blog.css">
   <!-- Leaflet + OpenStreetMap: interactive map, no API key needed -->
@@ -28,6 +30,7 @@
         <div id="view-meta" class="tmeta"></div>
       </div>
       <div id="map" hidden></div>
+      <div id="stats" hidden></div>
       <div class="toolbar">
         <input id="search" type="search" placeholder="Filter by name, place, tag or comment…" aria-label="Filter">
         <select id="sort" aria-label="Sort">

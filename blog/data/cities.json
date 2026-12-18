@@ -5975,5 +5975,100 @@
         "A day is enough, and it is best in summer when the beach is open"
       ]
     }
+  },
+  {
+    "name": "Istanbul",
+    "score": 9.9,
+    "subtitle": "Turkey",
+    "comment": "Definitely not livable unless you are extremely rich and dont need to commute, but best city for a tourist imo. Just go there and visit the sights, eat good food, ride the vapur to bosphorus etc. If it was half the population (and a different government) easily best city to live in addition to being the best city to visit as a tourist",
+    "tags": [
+      "Big city",
+      "History",
+      "Museums",
+      "Food",
+      "UNESCO",
+      "Sea",
+      "Lively",
+      "Crowded"
+    ],
+    "ratings": {
+      "charm": 6,
+      "sights": 10,
+      "food": 10,
+      "nature": 7,
+      "walk": 6,
+      "afford": 5
+    },
+    "lat": 41.02524,
+    "lng": 29.003419,
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/960px-Istanbul_%2834223582516%29_%28cropped%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Galata_Bridge_from_Galata_Tower.JPG/960px-Galata_Bridge_from_Galata_Tower.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Balat_houses.jpg/960px-Balat_houses.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Historical peninsula and modern skyline of Istanbul",
+        "author": "Hunanuk",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg"
+      },
+      {
+        "title": "Hagia Sophia (228968325)",
+        "author": "Adli Wahid",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg"
+      },
+      {
+        "title": "Istanbul (34223582516) (cropped)",
+        "author": "Pedro Szekely from Los Angeles, USA",
+        "license": "CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg"
+      },
+      {
+        "title": "Galata Bridge from Galata Tower",
+        "author": "Rrburke",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Galata_Bridge_from_Galata_Tower.JPG"
+      },
+      {
+        "title": "Balat houses",
+        "author": "Antoloji",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Balat_houses.jpg"
+      }
+    ],
+    "guide": {
+      "vibe": "Huge, loud, hilly and completely addictive. Two continents, a strait full of ferries, mosques on every skyline, a bazaar in every direction and more stray cats than you can count. It is exhausting (traffic, crowds, distances) and at the same time the city where you can see the most important sights and eat the best food in one trip. As a tourist it is hard to beat, just do not try to see everything in a weekend.",
+      "do": [
+        "Hagia Sophia: the 1500 year old church that became a mosque, then a museum, and is a mosque again. The dome is unreal. Check the current entry rules and ticket situation for visitors before you go",
+        "Blue Mosque (Sultanahmet Mosque): free to enter outside prayer times, with a dress code (covered shoulders and knees, scarf for women). The Hippodrome square between the two is the centre of the old city",
+        "Topkapı Palace: the Ottoman sultans' palace with the Treasury and the Harem (separate ticket). Plan half a day, and check the closing day",
+        "Basilica Cistern and the Istanbul Archaeology Museums: the underground Roman water reservoir with the columns, and one of the best archaeology museums in the region, right next to the palace",
+        "Süleymaniye Mosque: the Ottoman masterpiece of the architect Sinan on a hill, with a terrace that has one of the best views of the Golden Horn. Much calmer than the Blue Mosque",
+        "Grand Bazaar and the Spice Bazaar (Mısır Çarşısı): huge, loud and touristy, but you have to see them once. The Grand Bazaar is closed on Sundays. The area around the Spice Bazaar in Eminönü is better for real shopping and food",
+        "Galata Tower, Galata Bridge and Karaköy: climb the tower for the view, then walk over the bridge with the fishermen and the fish restaurants underneath, and eat in Karaköy",
+        "Bosphorus ferry (vapur): the best thing in the city for the price. Take a public ferry to Kadıköy or Üsküdar, or the long one up the Bosphorus to Anadolu Kavağı, with palaces, fortresses and wooden mansions on both shores",
+        "Kadıköy and Moda on the Asian side: markets, food, cafes and bars where locals actually go, and a good place to spend an evening. A big part of the food lives here",
+        "Balat and Fener: colourful old houses, steep streets and cafes in the old Greek and Jewish districts. Chora Church (Kariye) is close by",
+        "Dolmabahçe Palace and Ortaköy: the 19th century palace on the Bosphorus, then a walk to Ortaköy for a stuffed baked potato (kumpir) by the water",
+        "Maiden's Tower (Kız Kulesi) and Üsküdar: the little tower on the water, best seen from the Üsküdar shore at sunset",
+        "İstiklal Avenue and Taksim: the busy pedestrian street with the old red tram. Not the nicest part, but you will walk through it",
+        "Rumeli Fortress and the Princes' Islands: a medieval fortress on the Bosphorus, and a day on Büyükada, where there are no cars and you move by bike or horse carriage",
+        "Museums: Istanbul Modern, Pera Museum and the Sakıp Sabancı Museum if you want something besides history"
+      ],
+      "tips": [
+        "Get an Istanbulkart. It works on the metro, tram, bus, Marmaray and the ferries, and is cheaper than single tickets. Public transport is the only sane way to move around",
+        "Take the ferries as much as possible, and avoid taxis for long distances because of the traffic. If you take one, use the meter or a taxi app",
+        "Eat simit, balık ekmek (fish sandwich) at Eminönü, midye dolma, kokoreç, kumpir, börek, a proper Turkish breakfast, baklava and Turkish coffee. Kadıköy and Karaköy are the best food areas, and prices change a lot between the touristy and the local places",
+        "Cluster your sights: Sultanahmet in one day, Galata, Karaköy and Beyoğlu in another, and the Asian side and Bosphorus on a third. Distances are bigger than they look",
+        "Many museums are closed on one day of the week (Topkapı and Dolmabahçe have different closing days), and the mosques are closed to visitors during prayer, especially on Friday around noon",
+        "Be careful with touts who invite you for tea or a carpet shop, and with restaurants that do not show prices. Check the bill",
+        "Best seasons are April to June and September to November. Summer is hot and humid and the crowds are bad, and winter is cold and rainy but empty",
+        "Give it at least 4 days, and 5 or 6 if you want to do the Asian side and the islands without rushing"
+      ]
+    }
   }
 ]

@@ -6,7 +6,7 @@
 // Sub-scores for cities & towns, each 1 to 10 in steps of 0.5. All read the same way: 10 is always the
 // good end (so Affordability: 10 = very cheap, 1 = very expensive). `w` is the weight in the average.
 const CITY_RATINGS = [
-  { id: 'charm',     w: 3, label: 'Charm & crowd', hint: 'old town, architecture, atmosphere; 10 = uncrowded and genuine, 1 = overrun by tourists' },
+  { id: 'charm',     w: 3, label: 'Feel',          hint: 'old town, architecture, atmosphere; 10 = uncrowded and genuine, 1 = overrun by tourists' },
   { id: 'sights',    w: 3, label: 'To see',        hint: 'everything worth seeing: museums, historic and natural sights, landmarks' },
   { id: 'food',      w: 2, label: 'Food',          hint: 'overall food scene' },
   { id: 'nature',    w: 2, label: 'Nature',        hint: 'how much nature is part of the city\'s feel: green space, sea, river, mountains, views' },
@@ -17,7 +17,7 @@ const CITY_RATINGS = [
 const GROUPS = [
   { id: 'places', label: 'Places', map: true, cats: [
     { id: 'food',        label: 'Food places' },
-    { id: 'cities',      label: 'Cities & towns', ratings: CITY_RATINGS, evenScale: true },
+    { id: 'cities',      label: 'Cities & towns', ratings: CITY_RATINGS },
     { id: 'museums',     label: 'Museums' },
     { id: 'churches',    label: 'Churches' },
     { id: 'sights',      label: 'Sights & other' },
@@ -83,6 +83,37 @@ function findCat(id) {
 }
 
 // ---------- Data ----------
+// ---------- Cities <-> food places ----------
+// A food place belongs to a city when one of the place names in its `subtitle` ("Kadıköy, Istanbul, Turkey")
+// is the city's name (the country, the last part, is ignored). Combined entries like "Dülmen & Coesfeld & Epe"
+// match on any of their parts. Nothing is stored: it is recomputed on load, so new food places show up by themselves.
+const norm = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase().trim();
+const CITY_ALIASES = { nuremberg: 'nurnberg', 'freiburg im breisgau': 'freiburg', izmit: 'kocaeli', glanerbrug: 'glanerburg', etterbeek: 'brussels' };
+function cityIndex(cities) {
+  const m = new Map();
+  for (const c of cities) for (const part of c.name.split('&')) m.set(norm(part), c.name);
+  return m;
+}
+function foodCity(f, idx) {
+  const parts = String(f.subtitle || '').split(',').map(norm).filter(Boolean);
+  for (const t of parts.length > 1 ? parts.slice(0, -1) : parts) {
+    const hit = idx.get(CITY_ALIASES[t] || t);
+    if (hit) return hit;
+  }
+  return null;
+}
+const withIds = (catId, list) => list.filter((e) => e.score != null).map((e, i) => ({ ...e, id: e.id || `${catId}-${i}` }));
+// { "Munich": [food entries, best first], … }
+async function loadFoodByCity(cities) {
+  const idx = cityIndex(cities), out = {};
+  for (const f of withIds('food', await loadEntries('food'))) {
+    const c = foodCity(f, idx);
+    if (c) (out[c] ||= []).push(f);
+  }
+  for (const list of Object.values(out)) list.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+  return out;
+}
+
 async function loadEntries(catId) {
   try {
     const res = await fetch(`data/${catId}.json`, { cache: 'no-cache' });
@@ -124,22 +155,7 @@ function scoreColor(s, angle = 135) {
   const mix = (p, q) => p.map((v, k) => v + (q[k] - v) * t);
   return `linear-gradient(${angle}deg, ${hslStr(mix(a0, a1))}, ${hslStr(mix(b0, b1))})`;
 }
-// Categories with sub-scores (evenScale) use a plain linear red -> green scale over 1..10, because their
-// scores are spread across the whole range. The food scale above is deliberately skewed to 4..10.
-function evenColor(s) {
-  const f = (Math.max(1, Math.min(10, Number(s))) - 1) / 9;
-  return hslStr([8 + 142 * f, 32 + 43 * f, 31 + 8 * f]);
-}
-const colorFor = (s, angle) => current?.cat.evenScale ? evenColor(s) : scoreColor(s, angle);
-// Weighted mean of the sub-scores that are filled in (weights: `w` in CITY_RATINGS); null when none are
-function ratingAvg(e, ratings) {
-  let sum = 0, wsum = 0, n = 0;
-  for (const r of ratings || []) {
-    const v = parseFloat(e.ratings?.[r.id]);
-    if (isFinite(v)) { sum += v * (r.w || 1); wsum += r.w || 1; n++; }
-  }
-  return n ? { avg: sum / wsum, n } : null;
-}
+const colorFor = (s, angle) => scoreColor(s, angle);
 const mapsUrl = (e) => e.maps_url ||
   `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}`;
 
@@ -159,15 +175,38 @@ const photoUrl = (catId, p) => /^(https?:)?\/\/|^\//.test(p) ? p : `photos/${cat
 
 function carouselHTML(e, urls) {
   const many = urls.length > 1;
-  return `<div class="car" data-n="${urls.length}">
+  // optional `photo_credits`: [{title, author, license, url}] for photos taken from Wikimedia Commons etc.
+  const credits = (e.photo_credits || []).length
+    ? `<details class="credits"><summary>Photo credits</summary><ul>${e.photo_credits.map((c) =>
+        `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>${c.author ? `, ${esc(c.author)}` : ''}${c.license ? `, ${esc(c.license)}` : ''}</li>`).join('')}</ul></details>`
+    : '';
+  return `<div class="carwrap"><div class="car" data-n="${urls.length}">
     <div class="slides">${urls.map((u, k) =>
       `<div class="slide"><img src="${esc(u)}" alt="${esc(e.name)}, photo ${k + 1} of ${urls.length}" loading="lazy" draggable="false"></div>`).join('')}</div>
     ${many ? `<button type="button" class="arrow prev" aria-label="Previous photo" hidden>‹</button>
       <button type="button" class="arrow next" aria-label="Next photo">›</button>
       <div class="count">1/${urls.length}</div>
       <div class="dots">${urls.map((_, k) => `<i class="${k ? '' : 'on'}"></i>`).join('')}</div>` : ''}
-  </div>`;
+  </div>${credits}</div>`;
 }
+
+// Optional long write-up of an entry (cities & towns): `guide: { vibe: "text", do: ["…"], tips: ["…"] }`.
+// Any of the three can be left out; a string renders as a paragraph, a list as bullets.
+const GUIDE_SECTIONS = [
+  { key: 'vibe', label: 'Overall vibe' },
+  { key: 'do',   label: 'Things to do' },
+  { key: 'tips', label: 'Tips & recommendations' },
+];
+function guideHTML(g) {
+  const parts = GUIDE_SECTIONS.map(({ key, label }) => {
+    const v = g?.[key];
+    if (!v || (Array.isArray(v) && !v.length)) return '';
+    return `<h4>${label}</h4>` + (Array.isArray(v)
+      ? `<ul>${v.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(v)}</p>`);
+  }).join('');
+  return parts ? `<div class="guide">${parts}</div>` : '';
+}
+const guideText = (g) => g ? GUIDE_SECTIONS.flatMap(({ key }) => [].concat(g[key] || [])).join(' ') : '';
 
 // One entry: a compact row (score, name, location + Google Maps link) that expands to
 // comment, details and optional photos. Entries without photos simply have no photo column.
@@ -185,12 +224,12 @@ function cardHTML(e, isMap) {
   const rated = (current.cat.ratings || []).filter((r) => isFinite(parseFloat(e.ratings?.[r.id])));
   const rtRow = (label, v, cls = '', title = '') =>
     `<div class="rt${cls}" title="${esc(title)}"><span class="rl">${esc(label)}</span>` +
-    `<span class="rbar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%;background:${evenColor(v)}"></i></span>` +
+    `<span class="rbar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%;background:${colorFor(v, 90)}"></i></span>` +
     `<span class="rv">${scoreText(v)}</span></div>`;
-  const avg = ratingAvg(e, current.cat.ratings);
-  const ratings = rated.length ? `<div class="ratings">${rated.map((r) => rtRow(r.label, Number(e.ratings[r.id]), '', r.hint)).join('')}` +
-    (avg && avg.n > 1 ? rtRow('Average', avg.avg, ' avg', `Weighted mean of the sub-scores above (${current.cat.ratings.map((r) => `${r.label} ×${r.w || 1}`).join(', ')})`) : '') + `</div>` : '';
-  const expandable = !!(e.comment || facts.length || tags || urls.length || ratings);
+  const ratings = rated.length ? `<div class="ratings">${rated.map((r) => rtRow(r.label, Number(e.ratings[r.id]), '', r.hint)).join('')}</div>` : '';
+  const guide = guideHTML(e.guide);
+  const food = foodListHTML(current.foodByCity?.[e.name], e.name);
+  const expandable = !!(e.comment || facts.length || tags || urls.length || ratings || guide || food);
   const open = expandable && current.open.has(e.id);
 
   const name = expandable
@@ -206,16 +245,31 @@ function cardHTML(e, isMap) {
         <span><span class="iname">${name}${main ? `<span class="mtag">${esc(main)}</span>` : ''}</span>${loc ? `<span class="iloc">${loc}</span>` : ''}</span>
         ${expandable ? '<span class="chev" aria-hidden="true">▼</span>' : ''}
       </div>
-      ${expandable ? `<div class="ibody${urls.length ? ' has-photos' : ''}">
-        <div>
-          ${e.comment ? `<p>${esc(e.comment)}</p>` : ''}
-          ${facts.length ? `<div class="facts">${facts.join('')}</div>` : ''}
-          ${ratings}
-          ${tags}
-        </div>
-        ${urls.length ? carouselHTML(e, urls) : ''}
+      ${expandable ? `<div class="ibody">
+        ${e.comment ? `<p class="lead">${esc(e.comment)}</p>` : ''}
+        ${facts.length || ratings || tags || food || urls.length ? `<div class="mid${urls.length ? ' has-photos' : ''}">
+          <div>
+            ${facts.length ? `<div class="facts">${facts.join('')}</div>` : ''}
+            ${ratings}
+            ${tags}
+            ${food}
+          </div>
+          ${urls.length ? carouselHTML(e, urls) : ''}
+        </div>` : ''}
+        ${guide}
       </div>` : ''}
     </li>`;
+}
+
+// Food places in this city (from the Food tab): the best three, then a link to the rest
+function foodListHTML(list, city) {
+  if (!list?.length) return '';
+  const shown = list.length <= 4 ? list : list.slice(0, 3);
+  const row = (f) => `<li><a href="#food?open=${encodeURIComponent(f.id)}"><span class="fscore" style="--sc:${colorFor(f.score)}">${scoreText(f.score)}</span>` +
+    `<span class="fname">${esc(f.name)}</span></a>${f.tags?.[0] ? `<span class="ftag">${esc(f.tags[0])}</span>` : ''}</li>`;
+  return `<div class="foodlist"><h4>Food places here</h4><ul>${shown.map(row).join('')}</ul>` +
+    (list.length > shown.length
+      ? `<a class="fmore" href="#food?city=${encodeURIComponent(city)}">+ ${list.length - shown.length} more in Food →</a>` : '') + `</div>`;
 }
 
 function popupHTML(e) {
@@ -229,12 +283,10 @@ function popupHTML(e) {
 function visibleEntries() {
   const q = $('search').value.trim().toLowerCase();
   const sort = $('sort').value;
-  let list = current.entries.filter((e) => !q ||
-    [e.name, e.subtitle, e.comment, ...(e.tags || [])].join(' ').toLowerCase().includes(q));
+  let list = current.entries.filter((e) => (!current.only || current.only.has(e.id)) && (!q ||
+    [e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' ').toLowerCase().includes(q)));
   const rv = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : -1; };   // unrated sinks to the bottom
-  const av = (e) => ratingAvg(e, current.cat.ratings)?.avg ?? -1;
-  const by = sort === 'avg' ? (a, b) => av(b) - av(a) || b.score - a.score
-    : sort.startsWith('r:')
+  const by = sort.startsWith('r:')
     ? (a, b) => rv(b, sort.slice(2)) - rv(a, sort.slice(2)) || b.score - a.score
     : {
       score: (a, b) => b.score - a.score,
@@ -248,8 +300,10 @@ function render() {
   const { group, entries } = current;
   const list = visibleEntries();
   $('count').textContent = `${list.length} of ${entries.length}`;
+  const note = current.onlyLabel
+    ? `<li class="filter-note">Food places in ${esc(current.onlyLabel)} · <a href="#food">show all</a></li>` : '';
   $('list').innerHTML = list.length
-    ? list.map((e) => cardHTML(e, group.map)).join('')
+    ? note + list.map((e) => cardHTML(e, group.map)).join('')
     : `<li class="empty">${entries.length ? 'No matches.' : 'No entries yet.'}</li>`;
   if (group.map) renderMarkers(list);
 }
@@ -281,7 +335,8 @@ function renderMarkers(list) {
       html: `<div class="pin" style="background:${colorFor(e.score, 180)}"><span>${scoreText(e.score)}</span></div>`,
       iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28],
     });
-    const m = L.marker([e.lat, e.lng], { icon, title: e.name })
+    // Leaflet stacks pins by screen position; this offset makes the best score win where pins overlap
+    const m = L.marker([e.lat, e.lng], { icon, title: e.name, zIndexOffset: Math.round((Number(e.score) || 0) * 1000) })
       .bindPopup(popupHTML(e), { maxWidth: 280 })
       .addTo(markerLayer);
     markers[e.id] = m;
@@ -316,7 +371,7 @@ function revealEntry(id) {
 
 // ---------- Routing ----------
 let showToken = 0;
-async function show(catId) {
+async function show(catId, params = {}) {
   const token = ++showToken;
   const found = findCat(catId) || findCat(GROUPS[0].cats[0].id);
   const { group, cat } = found;
@@ -338,14 +393,21 @@ async function show(catId) {
   $('view-meta').textContent = 'Loading…';
   $('search').value = '';
   // categories with sub-scores get one extra "Best <rating>" sort option each
-  $('sort').querySelectorAll('option[value^="r:"], option[value="avg"]').forEach((o) => o.remove());
-  if (cat.ratings) $('sort').add(new Option('Highest weighted average', 'avg'));
+  $('sort').querySelectorAll('option[value^="r:"]').forEach((o) => o.remove());
   (cat.ratings || []).forEach((r) => $('sort').add(new Option(`Best ${r.label.toLowerCase()}`, `r:${r.id}`)));
   if (!$('sort').value) $('sort').value = 'score';
 
-  const entries = (await loadEntries(cat.id)).filter((e) => e.score != null).map((e, i) => ({ ...e, id: e.id || `${cat.id}-${i}` }));
+  const entries = withIds(cat.id, await loadEntries(cat.id));
+  // cities list their food places; "#food?city=X" shows only the food places of one city
+  const foodByCity = cat.id === 'cities' ? await loadFoodByCity(entries) : null;
+  const cityIdx = cat.id === 'food' && params.city ? cityIndex(await loadEntries('cities')) : null;
   if (token !== showToken) return;   // the visitor already switched to another category
-  current = { group, cat, entries, open: new Set() };
+  current = { group, cat, entries, open: new Set(), foodByCity };
+  if (cityIdx) {
+    const want = cityIdx.get(norm(params.city.split('&')[0])) || params.city;
+    current.only = new Set(entries.filter((e) => foodCity(e, cityIdx) === want).map((e) => e.id));
+    current.onlyLabel = want;
+  }
 
   const n = entries.length;
   const avg = n ? (entries.reduce((s, e) => s + Number(e.score), 0) / n).toFixed(1) : null;
@@ -398,5 +460,14 @@ $('list').addEventListener('scroll', (ev) => {
 $('list').addEventListener('error', (ev) => {
   if (ev.target.tagName === 'IMG') ev.target.classList.add('broken');
 }, true);
-window.addEventListener('hashchange', () => show(location.hash.slice(1)));
-show(location.hash.slice(1));
+// "#food" or "#food?open=<id>" (open that entry) or "#food?city=<name>" (only that city's places)
+function route() {
+  const [id, qs = ''] = location.hash.slice(1).split('?');
+  const params = Object.fromEntries(new URLSearchParams(qs));
+  return show(id, params).then(() => {
+    if (!params.open || !current?.entries.some((e) => e.id === params.open)) return;
+    setTimeout(() => { revealEntry(params.open); if (current.group.map) focusEntry(params.open); }, 60);
+  });
+}
+window.addEventListener('hashchange', route);
+route();

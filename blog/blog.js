@@ -1,13 +1,14 @@
 /* Blog: categories, data loading, map and list rendering.
-   To add a category: add it to GROUPS below and create data/<id>.json.
+   To add a category: add it to GROUPS below and create data/<id>.json. `hidden: true` keeps a category out of the top bar
+   (its data file and config stay, remove the flag to bring it back); give it a colour in blog.css (.cat-<id>).
    To add an entry: add an object to the matching data/<id>.json file (see data/README.md).
    A category may define `ratings` (extra 1-10 sub-scores, stored per entry as "ratings": {id: value}). */
 
 // Sub-scores for cities & towns, each 1 to 10 in steps of 0.5. All read the same way: 10 is always the
 // good end (so Affordability: 10 = very cheap, 1 = very expensive). `w` is the weight in the average.
 const CITY_RATINGS = [
-  { id: 'charm',     w: 3, label: 'Feel',          hint: 'old town, architecture, atmosphere; 10 = uncrowded and genuine, 1 = overrun by tourists' },
-  { id: 'sights',    w: 3, label: 'To see',        hint: 'everything worth seeing: museums, historic and natural sights, landmarks' },
+  { id: 'charm',     w: 3, label: 'Feel' },
+  { id: 'sights',    w: 3, label: 'To do',         hint: 'everything worth doing and seeing: museums, historic and natural sights, landmarks' },
   { id: 'food',      w: 2, label: 'Food',          hint: 'overall food scene' },
   { id: 'nature',    w: 2, label: 'Nature',        hint: 'how much nature is part of the city\'s feel: green space, sea, river, mountains, views' },
   { id: 'walk',      w: 1, label: 'Walkability',   hint: 'compact, pleasant on foot, public transport' },
@@ -29,39 +30,44 @@ const CHEESE_RATINGS = [
 
 // Statistics box shown above the list (categories without a map): a few tiles and one bar chart with tabs.
 // Each group (= tab) charts the average score per tag; a row is a tag name or { label, any: [tags] };
-// `main: true` groups by the first (main) tag. Rows with fewer than `min` entries are left out (at most `max` rows).
+// `main: true` groups by the first (main) tag; `field: 'brand'` groups by that entry field (the brand is also a tag, so bars filter);
+// a group can set its own `max`, and `top: N` makes its bars the average of only the best N entries of each row. Rows with fewer than `min` entries are left out (at most `max` rows).
 // `pair` = a second person's score kept in ratings[id].
 const CHEESE_STATS = {
   min: 2, max: 8, pair: { id: 'ay', label: 'Ay' },
   groups: [
     { tab: 'Kind', main: true },
-    { tab: 'Country', tags: ['Netherlands', 'Switzerland', 'Austria', 'Germany', 'France', 'Italy', 'Spain', 'Denmark', 'Turkey', 'Ireland'] },
-    { tab: 'Type', tags: ['Gouda', 'Bergkäse', 'Kaltbach', 'Comté', 'Gruyère', 'Butterkäse', 'Emmental', 'Cheddar', 'Brie', 'Provolone', 'Blue cheese'] },
+    { tab: 'Country', top: 4, tags: ['Netherlands', 'Switzerland', 'Austria', 'Germany', 'France', 'Italy', 'Spain', 'Denmark', 'Turkey', 'Ireland'] },
+    { tab: 'Type', tags: ['Gouda', 'Bergkäse', 'Comté', 'Gruyère', 'Butterkäse', 'Emmental', 'Cheddar', 'Brie', 'Provolone', 'Blue cheese'] },
+    { tab: 'Brand', field: 'brand', max: 10 },
     { tab: 'Character', tags: ['Aromatic', 'Buttery', 'Nutty', 'Creamy', 'Crystals', 'Salty', 'Tingling', 'Very smelly', 'Everyday', 'Breakfast cheese'] },
   ],
 };
 
 const GROUPS = [
   { id: 'places', label: 'Places', map: true, cats: [
-    { id: 'food',        label: 'Food places' },
-    { id: 'cities',      label: 'Cities & towns', ratings: CITY_RATINGS },
-    { id: 'museums',     label: 'Museums' },
-    { id: 'churches',    label: 'Churches' },
-    { id: 'sights',      label: 'Sights & other' },
+    { id: 'food',        label: 'Food places',
+                    note: 'Very biased list of places I have tried, score includes everything from taste to price and portions.' },
+    { id: 'cities',      label: 'Cities & towns', ratings: CITY_RATINGS,
+                    note: 'Ranking based on how much I would recommend visiting as a tourist, tried to be unbiased (but still is) as much as possible. Todo suggestions are written by LLM, üşendim.' },
+    { id: 'museums',     label: 'Museums', hidden: true },
+    { id: 'churches',    label: 'Churches', hidden: true },
+    { id: 'sights',      label: 'Sights & other', hidden: true },
   ]},
   { id: 'tastes', label: 'Tastes', map: false, cats: [
     { id: 'cheese',      label: 'Cheese', ratings: CHEESE_RATINGS,
-                    guide: { vibe: 'About this cheese', do: 'How it is made & aged', tips: 'Good to know' }, stats: CHEESE_STATS },
-    { id: 'chocolate',   label: 'Chocolate' },
-    { id: 'alcohol',     label: 'Alcohol' },
-    { id: 'iced-coffee', label: 'Iced coffee' },
-    { id: 'drinks',      label: 'Drinks' },
+                    note: 'Ranking of my fully biased cheese list, price is not include in the ratings, purely how much I like it. Detailed explanations etc. are LLM generated based my initial comments',
+                    guide: { vibe: 'About this cheese', do: 'How it is made & aged', tips: 'Good to know' }, aged: true, stats: CHEESE_STATS },
+    { id: 'chocolate',   label: 'Chocolate', hidden: true },
+    { id: 'alcohol',     label: 'Alcohol', hidden: true },
+    { id: 'iced-coffee', label: 'Iced coffee', hidden: true },
+    { id: 'drinks',      label: 'Drinks', hidden: true },
   ]},
   { id: 'media', label: 'Media', map: false, cats: [
-    { id: 'books',       label: 'Books' },
-    { id: 'tv-shows',    label: 'TV shows' },
-    { id: 'anime',       label: 'Anime' },
-    { id: 'manga',       label: 'Manga' },
+    { id: 'books',       label: 'Books', hidden: true },
+    { id: 'tv-shows',    label: 'TV shows', hidden: true },
+    { id: 'anime',       label: 'Anime', hidden: true },
+    { id: 'manga',       label: 'Manga', hidden: true },
   ]},
 ];
 
@@ -76,11 +82,11 @@ let current = null;   // { group, cat, entries }
 function buildNav() {
   $('nav').innerHTML =
     `<button type="button" class="snav left" aria-label="Scroll categories left" hidden>‹</button>` +
-    `<div class="scroll"><div class="pgroups">` + GROUPS.map((g) =>
-    `<div class="pgroup g-${g.id}" role="group" aria-label="${esc(g.label)}">
-       ${g.cats.map((c) =>
-         `<a class="pill" href="#${c.id}" data-cat="${c.id}">${esc(c.label)}</a>`).join('')}
-     </div>`).join('') + `</div></div>` +
+    `<div class="scroll"><div class="pgroups">` + GROUPS.flatMap((g) => g.cats.filter((c) => !c.hidden).map((c) =>
+    // one capsule per category, each with its own colour (.cat-<id> in blog.css)
+    `<div class="pgroup g-${g.id} cat-${c.id}" role="group" aria-label="${esc(c.label)}">
+       <a class="pill" href="#${c.id}" data-cat="${c.id}">${esc(c.label)}</a>
+     </div>`)).join('') + `</div></div>` +
     `<button type="button" class="snav right" aria-label="Scroll categories right" hidden>›</button>`;
 
   // Scroll hint: arrows + edge fade appear only on the side where there is more to scroll to
@@ -218,8 +224,8 @@ function carouselHTML(e, urls) {
   </div>${credits}</div>`;
 }
 
-// Optional long write-up of an entry (cities & towns): `guide: { vibe: "text", do: ["…"], tips: ["…"] }`.
-// Any of the three can be left out; a string renders as a paragraph, a list as bullets.
+// Optional write-up of an entry: `guide: { vibe: "text", do: ["…"], tips: ["…"] }` (cities use only do + tips;
+// their overall feel is in `comment`). Any of the three can be left out; a string renders as a paragraph, a list as bullets.
 const GUIDE_SECTIONS = [
   { key: 'vibe', label: 'Overall vibe' },
   { key: 'do',   label: 'Things to do' },
@@ -239,12 +245,16 @@ const guideText = (g) => g ? GUIDE_SECTIONS.flatMap(({ key }) => [].concat(g[key
 
 // One entry: a compact row (score, name, location + Google Maps link) that expands to
 // comment, details and optional photos. Entries without photos simply have no photo column.
+// `aged` is stored in months; short ages read better in weeks
+const ageText = (m) => m < 3 ? `${Math.round(m * 4.345)} weeks` : `${+m.toFixed(1)} months`;
+
 function cardHTML(e, isMap) {
   const gmaps = isMap && (e.maps_url || (e.lat != null && e.lng != null)) ? mapsUrl(e) : null;
   const urls = (e.photos || []).map((p) => photoUrl(current.cat.id, p));
   const price = priceLevel(e.price);
   const facts = [];
   if (price)   facts.push(priceHTML(price));
+  if (e.aged != null) facts.push(`<span class="fact">Aged ${e.aged_min ? 'at least ' : ''}${ageText(e.aged)}</span>`);
   if (e.link)  facts.push(`<a href="${esc(e.link)}" target="_blank" rel="noopener">Link ↗</a>`);
 
   // the first tag is the main one (cuisine / kind): shown in the row itself, the rest only when expanded
@@ -312,7 +322,7 @@ function popupHTML(e) {
 function visibleEntries() {
   const q = $('search').value.trim().toLowerCase();
   const sort = $('sort').value;
-  let list = current.entries.filter((e) => (!current.only || current.only.has(e.id)) && (!current.tag || current.tag.split('|').some((t) => (e.tags || []).includes(t))) && (!q ||
+  let list = current.entries.filter((e) => (!current.only || current.only.has(e.id)) && (!current.tag || current.tag.split('|').some((t) => (e.tags || []).includes(t) || e.brand === t)) && (!q ||
     [e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' ').toLowerCase().includes(q)));
   const rv = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : -1; };   // unrated sinks to the bottom
   const rvLow = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : 99; };   // for lowest-first: unrated still last
@@ -324,6 +334,8 @@ function visibleEntries() {
       score: (a, b) => b.score - a.score,
       'score-asc': (a, b) => a.score - b.score,
       name:  (a, b) => a.name.localeCompare(b.name),
+      aged: (a, b) => (b.aged ?? -1) - (a.aged ?? -1) || b.score - a.score,                 // unknown age sinks to the bottom
+      'aged-asc': (a, b) => (a.aged ?? 999) - (b.aged ?? 999) || b.score - a.score,
     }[sort];
   return list.sort(by);
 }
@@ -332,16 +344,21 @@ function visibleEntries() {
 const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
 function statsHTML(entries, cfg, tab = 0) {
   if (!entries.length) return '';
-  const num = (e, id) => parseFloat(e.ratings?.[id]);
-  const sorted = [...entries].sort((a, b) => b.score - a.score);
 
-  const tiles = [['Entries', entries.length, ''], ['Average score', scoreText(mean(entries.map((e) => Number(e.score)))), '']];
-  if (cfg.pair) {
-    const both = entries.filter((e) => isFinite(num(e, cfg.pair.id)));
-    if (both.length) tiles.push([`${cfg.pair.label}'s average`, scoreText(mean(both.map((e) => num(e, cfg.pair.id)))),
-      `mine ${scoreText(mean(both.map((e) => Number(e.score))))} · same ${both.length}`]);
-  }
-  tiles.push(['Best', scoreText(sorted[0].score), esc(sorted[0].name)]);
+  // Donut: how the scores are spread over bands, average in the middle (colours match the bars).
+  const bands = [[9, 10.01, '9+'], [8, 9, '8–9'], [7, 8, '7–8'], [6, 7, '6–7'], [0, 6, 'under 6']]
+    .map(([lo, hi, label]) => ({ label, n: entries.filter((e) => e.score >= lo && e.score < hi).length, color: colorFor(Math.min(9.5, (lo + Math.min(hi, 10)) / 2), 90) }))
+    .filter((b) => b.n);
+  const R = 42, C = 2 * Math.PI * R, GAP = bands.length > 1 ? 1.5 : 0;
+  let off = 0;
+  const arcs = bands.map((b) => {
+    const len = b.n / entries.length * C, a = `<circle cx="60" cy="60" r="${R}" fill="none" stroke="${b.color}" stroke-width="14" stroke-dasharray="${Math.max(len - GAP, 0.01)} ${C}" stroke-dashoffset="${-off}" transform="rotate(-90 60 60)"><title>${b.label}: ${b.n}</title></circle>`;
+    off += len; return a;
+  }).join('');
+  const donut = `<div class="donut"><div class="dwrap"><svg viewBox="0 0 120 120" role="img" aria-label="Scores by band">` +
+    `<circle cx="60" cy="60" r="${R}" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="14"/>${arcs}</svg>` +
+    `<div class="dmid"><b>${Number(mean(entries.map((e) => Number(e.score)))).toFixed(2)}</b><span>average</span></div></div>` +
+    `<ul class="dleg">${bands.map((b) => `<li><i style="background:${b.color}"></i>${b.label}<em>${b.n}</em></li>`).join('')}</ul></div>`;
 
   const g = cfg.groups[tab] || cfg.groups[0];
   const matches = (e, tag) => (e.tags || []).includes(tag);
@@ -350,24 +367,28 @@ function statsHTML(entries, cfg, tab = 0) {
     const by = new Map();
     for (const e of entries) if (e.tags?.[0]) (by.get(e.tags[0]) || by.set(e.tags[0], []).get(e.tags[0])).push(Number(e.score));
     rows = [...by].map(([label, v]) => ({ label, q: label, v }));
+  } else if (g.field) {
+    const by = new Map();
+    for (const e of entries) if (e[g.field]) (by.get(e[g.field]) || by.set(e[g.field], []).get(e[g.field])).push(Number(e.score));
+    rows = [...by].map(([label, v]) => ({ label, q: label, v }));
   } else {
     rows = g.tags.map((t) => typeof t === 'string'
       ? { label: t, q: t, v: entries.filter((e) => matches(e, t)).map((e) => Number(e.score)) }
       : { label: t.label, q: t.any.join('|'), v: entries.filter((e) => t.any.some((x) => matches(e, x))).map((e) => Number(e.score)) });
   }
-  rows = rows.filter((r) => r.v.length >= (cfg.min || 2)).map((r) => ({ ...r, avg: mean(r.v) }))
-    .sort((a, b) => b.avg - a.avg || b.v.length - a.v.length).slice(0, cfg.max || 8);
+  const avgOf = (v) => g.top ? mean([...v].sort((x, y) => y - x).slice(0, g.top)) : mean(v);   // `top`: only the best N count
+  rows = rows.filter((r) => r.v.length >= (cfg.min || 2)).map((r) => ({ ...r, avg: avgOf(r.v) }))
+    .sort((a, b) => b.avg - a.avg || b.v.length - a.v.length).slice(0, g.max || cfg.max || 8);
   const bar = (r) =>
-    `<button type="button" class="srow" data-tag="${esc(r.q)}" data-label="${esc(r.label)}" title="${r.v.length} entries · average ${scoreText(r.avg)}">` +
+    `<button type="button" class="srow" data-tag="${esc(r.q)}" data-label="${esc(r.label)}" title="${r.v.length} entries · ${g.top ? `average of the best ${Math.min(g.top, r.v.length)}` : 'average'} ${scoreText(r.avg)}">` +
     `<span class="sl">${esc(r.label)}</span><span class="sbar"><i style="width:${r.avg * 10}%;background:${colorFor(r.avg, 90)}"></i></span>` +
     `<span class="sv">${scoreText(r.avg)}</span><span class="sn">${r.v.length}</span></button>`;
 
-  return `<div class="tiles">${tiles.map(([l, v, sub]) =>
-      `<div class="tile"><span class="tl">${esc(l)}</span><b>${v}</b>${sub ? `<span class="ts">${sub}</span>` : ''}</div>`).join('')}</div>` +
+  return donut +
     `<div class="schart"><div class="stabs" role="tablist" aria-label="Average score by">${cfg.groups.map((x, k) =>
       `<button type="button" role="tab" class="stab${k === tab ? ' on' : ''}" aria-selected="${k === tab}" data-tab="${k}">${esc(x.tab)}</button>`).join('')}</div>` +
     `<div class="spanel">${rows.map(bar).join('') || '<p class="snote">Not enough entries.</p>'}</div>` +
-    `<p class="snote">Average score · entries. Click a bar to filter the list.</p></div>`;
+    `<p class="snote">${g.top ? `Average of the best ${g.top} per row` : 'Average score'} · entries. Click a bar to filter the list.</p></div>`;
 }
 function renderStats() {
   const cfg = current.cat.stats;
@@ -469,12 +490,15 @@ async function show(catId, params = {}) {
     bar.scrollTo({ left: activePill.offsetLeft - (bar.clientWidth - activePill.offsetWidth) / 2, behavior: 'smooth' });
   }
 
-  $('view').className = `g-${group.id}`;
+  $('view').className = `g-${group.id} cat-${cat.id}`;
   $('view-title').textContent = cat.label;
   $('view-meta').textContent = 'Loading…';
+  $('view-note').textContent = cat.note || '';
+  $('view-note').hidden = !cat.note;
   $('search').value = '';
   // categories with sub-scores get one extra "Best <rating>" sort option each
-  $('sort').querySelectorAll('option[value^="r:"], option[value^="rl:"]').forEach((o) => o.remove());
+  $('sort').querySelectorAll('option[value^="r:"], option[value^="rl:"], option[value^="aged"]').forEach((o) => o.remove());
+  if (cat.aged) { $('sort').add(new Option('Longest aged first', 'aged')); $('sort').add(new Option('Shortest aged first', 'aged-asc')); }
   (cat.ratings || []).forEach((r) => {
     if (r.top) {   // a trait (hardness, smell …): sort either way
       $('sort').add(new Option(`${r.top} first`, `r:${r.id}`));

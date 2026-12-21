@@ -1,9 +1,11 @@
 [
   {
-    "name": "Old Amsterdam",
+    "name": "Gouda - Old Amsterdam",
+    "type": "Gouda",
+    "brand": "Old Amsterdam",
     "subtitle": "Netherlands",
-    "score": 10,
-    "comment": "My first favourite cheese. Great aroma, and it never gets cloying the way many strong cheeses do. It is a Westland brand of Dutch Gouda made from pasteurised cow's milk. The brand says its standard Old Amsterdam ripens for about 8 months on average and decides by taste rather than by the clock. Ay gave it a 9.",
+    "score": 9.9,
+    "comment": "My first favourite cheese. Great aroma, and it never gets cloying the way a lot of strong cheeses do. The Classic ripens about 8 months on average, and Westland says it decides by taste, not by the calendar. Nice story too: according to the brand the Westland family were fishermen until the Afsluitdijk closed off the Zuiderzee, so they switched to cheese, and Lambert Westland wanted to copy the mature cheese his mother used to bring from the Jordaan in Amsterdam. The name has nothing to do with the city though, the factory is in Huizen.",
     "ratings": {
       "hard": 8.5,
       "smooth": 6,
@@ -14,6 +16,7 @@
     },
     "tags": [
       "Hard cheese",
+      "Old Amsterdam",
       "Gouda",
       "Cow's milk",
       "Westland",
@@ -25,8 +28,9 @@
       "Netherlands",
       "Gold tier"
     ],
+    "aged": 8,
     "guide": {
-      "vibe": "A Gouda brand of the Dutch company Westland, first created in the 1940s by Lambert Westland and family. Westland says it uses Dutch meadow milk, and the classic one is a pasteurised cow's milk cheese.",
+      "vibe": "A Gouda brand of the Dutch company Westland, created by Lambert Westland and his family. The sources disagree on the date: retailers say the 1940s, while the brand's own site dates Westland Cheese to 1936 and the Old Amsterdam brand's launch in the Netherlands to 1985. Westland says it uses Dutch meadow milk, and the classic one is a pasteurised cow's milk cheese.",
       "do": [
         "Westland gives average ripening times: about 4 months for the Mild, about 8 months for the Classic (aged on wooden shelves) and about 18 months for the Reserve. The brand says it chooses the moment by taste, not by the calendar.",
         "The crunchy white specks in old Gouda are crystals (tyrosine, an amino acid, and/or calcium lactate), a normal sign of long ageing."
@@ -35,13 +39,16 @@
         "The brand suggests Rioja or Merlot, or a Tripel or amber ale, with the Classic. Aged Gouda in general goes well with strong pale beers (Tripel, Dubbel, Trappist), Pinot Noir or Barolo.",
         "On this list the closest relatives are Prima Donna and Old Amsterdam Pikant-würzig."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Prima Donna",
+    "name": "Gouda - Prima Donna",
+    "type": "Gouda",
+    "brand": "Prima Donna",
     "subtitle": "Netherlands",
-    "score": 9.5,
-    "comment": "For me this is the peak of Dutch cheese. The texture is hard but at the same time buttery, and the taste is very aromatic without being heavy, which is exactly the balance I like. The white crystals come from ageing, and one source says it uses an Italian-style culture that makes it sweeter than a typical Gouda. The brand has no fixed age and ages until the flavour profile is right. Ay gave it the same 9.5.",
+    "score": 9.7,
+    "comment": "For me this is the peak of Dutch cheese. Hard but buttery at the same time, and very aromatic without getting heavy, which is exactly the balance I like. The white crystals come from ageing. The Maturo won Best Dutch Cheese and Best European Cheese at the Global Cheese Awards in 2013, and the brand says it ages until the flavour is right instead of using a fixed time.",
     "ratings": {
       "hard": 8.5,
       "smooth": 7.5,
@@ -52,6 +59,7 @@
     },
     "tags": [
       "Hard cheese",
+      "Prima Donna",
       "Gouda",
       "Cow's milk",
       "Vandersterre",
@@ -71,15 +79,19 @@
       ],
       "tips": [
         "Check the label: Fino, Maturo and Forte differ a lot in age, sweetness and sharpness.",
-        "The producer's brochure says it won the Gold Award for 'Best Dutch Cheese' at the Global Cheese Awards in 2013, 2014 and 2015."
+        "Prima Donna Maturo was named best Dutch and best European cheese at the Global Cheese Awards in 2013 (Perishable News). The producer's brochure says the same for 2014 and 2015, which I could not confirm independently."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Kaltbach Cremig-würzig",
+    "name": "Schweizer Halbhartkäse - Cremig-würzig - Kaltbach",
+    "type": "Schweizer Halbhartkäse",
+    "variant": "Cremig-würzig",
+    "brand": "Kaltbach",
     "subtitle": "Switzerland",
-    "score": 9.5,
-    "comment": "Very successful for this texture and this aroma: creamy but still firm, with a clear flavour. Kaltbach cheeses are made in Swiss village dairies and finish their ageing in the Kaltbach sandstone cave in canton Lucerne (Emmi's own FAQ gives 4 to 12 months of maturation there). Ay gave it an 8.5.",
+    "score": 9.4,
+    "comment": "Very good for this texture and aroma: creamy but still firm, with a clear flavour. It spends about 4 months in the Kaltbach cave in Lucerne, a sandstone cave around 2.3 km long that holds over 150,000 wheels when it is full (Emmi).",
     "ratings": {
       "hard": 7.5,
       "smooth": 7.5,
@@ -100,23 +112,28 @@
       "Switzerland",
       "Silver tier"
     ],
+    "aged": 4,
     "guide": {
       "vibe": "Emmi sells it as 'Creamy & Tasty', a soft Kaltbach cheese that is made from the same stone and the same cave masters' handwork as the harder ones. Emmi lists 21 g protein and 1.8 g salt per 100 g, and REWE lists it as a Schnittkäse with 56% fat in dry matter.",
       "do": [
-        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne (in use since 1953), at about 94% humidity and 10 to 12.5 °C all year, with no artificial climate control.",
+        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne, where local cheesemakers reportedly began storing cheese in 1953. The air stays cool (about 10 °C) and very humid (sources give about 94 to 96%) all year round.",
         "The wheels are turned regularly and brushed with salt water, and the dark rind comes from the cave's own bacteria (Emmi's FAQ and Farmers Weekly).",
-        "Lebensmittelpraxis says the humid cave air makes the cheese ripen faster and gives it a creamier texture."
+        "Lebensmittelpraxis says the humid cave air makes the cheese ripen faster and gives it a creamier texture.",
+        "FD Business (2016) says it spends 4 months in the Kaltbach cave; that is the cave time, so the total age at the dairy plus cave may be longer."
       ],
       "tips": [
         "Compare it with the Kräftig-würzig (the stronger one) and the Gruyère from the same cave on this list."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Kaltbach Gruyère AOP",
+    "name": "Gruyère AOP - Kaltbach",
+    "type": "Gruyère AOP",
+    "brand": "Kaltbach",
     "subtitle": "Switzerland",
     "score": 9.5,
-    "comment": "Aromatic but not too heavy, and neither the rind nor the cheese smells much. It feels like solid quality. Gruyère AOP is made from raw cow's milk and has to age at least 5 months; this one finishes its ageing in the Kaltbach cave.",
+    "comment": "Aromatic but not too heavy, and neither the rind nor the cheese smells much. Feels like solid quality. Emmi calls it a 12 month cheese in total, and one trade article says only about 4% of the Le Gruyère AOP producers meet the criteria to supply Kaltbach.",
     "ratings": {
       "hard": 8,
       "smooth": 6.5,
@@ -140,23 +157,28 @@
       "Switzerland",
       "Silver tier"
     ],
+    "aged": 12,
     "guide": {
-      "vibe": "Le Gruyère AOP from the village dairies of western Switzerland, finished in the Kaltbach cave. Gruyère AOP may only be made in the cantons of Fribourg, Vaud, Neuchâtel, Jura and Bern, from raw cow's milk.",
+      "vibe": "Le Gruyère AOP from the village dairies of western Switzerland, finished in the Kaltbach cave. Gruyère AOP may only be made in the cantons of Fribourg, Vaud, Neuchâtel and Jura and in some communes of Bern, from raw cow's milk.",
       "do": [
-        "At the dairy a 4,800 litre vat of raw milk makes 12 wheels, and each wheel spends 24 hours in a 22% salt bath. During ageing the wheels are turned and rubbed with brine, which builds the rind and speeds ripening from the outside in.",
-        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne (in use since 1953), at about 94% humidity and 10 to 12.5 °C all year, with no artificial climate control."
+        "About 400 litres of raw milk go into one wheel (25 to 40 kg), and each wheel spends 24 hours in a salt bath after moulding. During ageing the wheels are turned and rubbed with brine, which builds the rind and speeds ripening from the outside in.",
+        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne, where local cheesemakers reportedly began storing cheese in 1953. The air stays cool (about 10 °C) and very humid (sources give about 94 to 96%) all year round.",
+        "Emmi describes it as a 12-month cheese in total (cheese.com says the same). A German trade article says the wheels first ripen about 6 months at the home dairy and then about 6 months in the cave."
       ],
       "tips": [
         "Young Gruyère (about 6 to 9 months) is mild and sweet with milk, butter and hazelnut notes. Older 'Réserve' wheels (10 months and more) go towards caramel, chocolate and toasted nuts. Which age this wheel was is not stated here.",
         "Gruyère pairs with Chasselas or an oaked Chardonnay, and malt-forward beers such as Dubbel, doppelbock or brown ale. It is also the core of fondue (at least 50% Gruyère)."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "La Leyenda Queso de Oveja",
+    "name": "Queso de Oveja - La Leyenda",
+    "type": "Queso de Oveja",
+    "brand": "La Leyenda",
     "subtitle": "Spain",
-    "score": 9,
-    "comment": "The most interesting cheese on the list for me: eating it felt like eating a full truffle pasta. It is a Spanish sheep's milk cheese. Ay gave it a 9 as well.",
+    "score": 9.3,
+    "comment": "The most interesting cheese on the list for me. Eating it felt like eating a full truffle pasta. A Spanish sheep's milk cheese. One shop says the rind is treated with lard and herbs and soaked in sherry or brandy, but I could not find the producer's own page, so take that with a grain of salt.",
     "ratings": {
       "hard": 7,
       "smooth": 7,
@@ -167,6 +189,7 @@
     },
     "tags": [
       "Semi-hard cheese",
+      "La Leyenda",
       "Sheep's milk",
       "Truffle-like",
       "Deep flavour",
@@ -183,12 +206,15 @@
       "tips": [
         "Sheep's milk is naturally richer in fat and has a stronger, sweeter taste than cow's milk, which fits the deep flavour you describe (general knowledge)."
       ]
-    }
+    },
+    "price": 4
   },
   {
-    "name": "Frech Kuch",
-    "score": 9,
-    "comment": "Surprisingly fruity and interesting aroma, with a really good texture as well. Ay also gave it a 9.",
+    "name": "Liechtensteiner Hartkäse - Freche Kuh",
+    "type": "Liechtensteiner Hartkäse",
+    "brand": "Freche Kuh",
+    "score": 8.9,
+    "comment": "Surprisingly fruity and interesting aroma, and a really good texture too. It is a Liechtenstein cheese: a magazine says it comes from the Kronen Käserei in Schaan, a family business founded in 2022 and the only commercial dairy processor in the whole principality.",
     "ratings": {
       "hard": 7.5,
       "smooth": 7,
@@ -199,15 +225,24 @@
     },
     "tags": [
       "Hard cheese",
+      "Freche Kuh",
       "Fruity",
       "Silver tier"
-    ]
+    ],
+    "aged": 6,
+    "subtitle": "Liechtenstein",
+    "guide": {
+      "vibe": "'Freche Kuh' is sold as a Liechtensteiner hard cheese, aged 6 months, from raw milk, with a würzig-kräftig taste. A magazine (Hier leben) says it is made at the Kronen Käserei in Schaan, a family business founded in 2022 and the only commercial milk processor in the principality. One Edeka offer calls it 'Schweizer Freche Kuh', which does not match the other listings."
+    },
+    "price": 2
   },
   {
-    "name": "Le Gruyère AOP",
+    "name": "Gruyère AOP - LE GRUYÈRE AOP",
+    "type": "Gruyère AOP",
+    "brand": "LE GRUYÈRE AOP",
     "subtitle": "Switzerland",
-    "score": 9,
-    "comment": "Very solid and tasty, but also mild at the same time, and the texture is lovely. The AOP rules say it has to be made from raw cow's milk and aged for at least 5 months before it can be sold. The classic Swiss all-rounder.",
+    "score": 9.3,
+    "comment": "Very solid and tasty, but also mild, and the texture is lovely. The classic Swiss all-rounder. By the AOP rules it has to be raw cow's milk and at least 5 months old, and one wheel takes about 400 litres of milk.",
     "ratings": {
       "hard": 7.5,
       "smooth": 7,
@@ -228,6 +263,8 @@
       "Switzerland",
       "Silver tier"
     ],
+    "aged": 5,
+    "aged_min": true,
     "guide": {
       "vibe": "The protected Swiss original. It is made from raw cow's milk (not pasteurised) and sold from 5 months of age, according to the producers' site.",
       "do": [
@@ -238,12 +275,16 @@
         "The classic fondue is 'moitié-moitié': half Gruyère AOP and half Vacherin Fribourgeois AOP (both are on this list).",
         "Pairs well with Chasselas, oaked Chardonnay, or a Dubbel or doppelbock."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Wolf's Sommelier Käse",
-    "score": 9,
-    "comment": "Quite aromatic with a nice texture, and a little on the heavy side. Ay gave it an 8.",
+    "name": "Hartkäse - Sommelier Käse - Wolf's",
+    "type": "Hartkäse",
+    "variant": "Sommelier Käse",
+    "brand": "Wolf's",
+    "score": 8.9,
+    "comment": "Quite aromatic with a nice texture, a little on the heavy side. CodeCheck lists the Sommelier No.1 as a hard cheese with at least 56% fat in dry matter.",
     "ratings": {
       "hard": 7.5,
       "smooth": 7,
@@ -256,20 +297,26 @@
       "Hard cheese",
       "Aromatic",
       "Wolf's",
-      "Silver tier"
+      "Silver tier",
+      "Switzerland"
     ],
     "guide": {
       "vibe": "A German brand (Wolf's). CodeCheck lists 'Wolf's Sommelier No.1' as a hard cheese with at least 56% fat in dry matter. Other Wolf's products are listed as coming from the Odenwälder Käsekeller (a German cheese cellar and ripener), but I could not confirm who made this exact one.",
       "do": [
         "German law defines hard cheese (Hartkäse) as having at most 56% water in the fat-free mass. Ripening runs from about 3 months to 2 years depending on the type, and the wheels are often brushed with salt, which builds the rind."
       ]
-    }
+    },
+    "subtitle": "Switzerland",
+    "price": 3
   },
   {
-    "name": "Marcel Petite Bio Comté",
+    "name": "Comté AOP - Bio - Marcel Petite",
+    "type": "Comté AOP",
+    "variant": "Bio",
+    "brand": "Marcel Petite",
     "subtitle": "Jura, France",
-    "score": 9,
-    "comment": "A very colourful aroma: fruit first, sometimes slightly heavier, and the texture is good too. There is no problem with the smell or taste near the rind, which is not true for every cheese on this list. Comté is a raw cow's milk AOP cheese. Marcel Petite ripens it in the old military Fort Saint-Antoine in the Jura, at around 1,100 m, and a retailer lists this one as organic.",
+    "score": 9.2,
+    "comment": "Very colourful aroma: fruit first, sometimes a bit heavier, and the texture is good too. Nothing off near the rind, which is not true for every cheese on this list. Marcel Petite turned an old military fort at 1,100 m into a ripening cellar in 1966, and it now holds around 100,000 Comté wheels.",
     "ratings": {
       "hard": 7.5,
       "smooth": 7,
@@ -302,13 +349,17 @@
       "tips": [
         "Compare it with the 6 month and the 30 month Comté on this list to taste what age does. Old Comté is dotted with tyrosine crystals."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Kaltbach Kräftig-würzig",
+    "name": "Schweizer Hartkäse - Kräftig-würzig - Kaltbach",
+    "type": "Schweizer Hartkäse",
+    "variant": "Kräftig-würzig",
+    "brand": "Kaltbach",
     "subtitle": "Switzerland",
-    "score": 9,
-    "comment": "A bit heavier than the other Kaltbach, with a really nice texture and aroma. Successful. Same cave-ageing idea (Kaltbach cave in Lucerne), just the stronger version.",
+    "score": 9.1,
+    "comment": "A bit heavier than the other Kaltbach, with a really nice texture and aroma. Successful. Same cave idea, just the stronger one. The cave in Lucerne has reportedly been used for cheese since 1953.",
     "ratings": {
       "hard": 8,
       "smooth": 6.5,
@@ -330,19 +381,23 @@
     "guide": {
       "vibe": "The stronger Kaltbach: REWE lists it as a Swiss hard cheese with 47% fat in dry matter. 'Kräftig' means strong and 'würzig' means spicy.",
       "do": [
-        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne (in use since 1953), at about 94% humidity and 10 to 12.5 °C all year, with no artificial climate control.",
+        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne, where local cheesemakers reportedly began storing cheese in 1953. The air stays cool (about 10 °C) and very humid (sources give about 94 to 96%) all year round.",
         "The wheels are turned regularly and brushed with salt water, and the dark rind comes from the cave's own bacteria (Emmi's FAQ and Farmers Weekly)."
       ],
       "tips": [
         "Emmi's FAQ says ageing in the cave takes between 4 months (semi-hard cheeses) and 12 months (hard cheeses)."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Old Amsterdam Pikant-würzig",
+    "name": "Gouda - Pikant-würzig - Old Amsterdam",
+    "type": "Gouda",
+    "variant": "Pikant-würzig",
+    "brand": "Old Amsterdam",
     "subtitle": "Netherlands",
     "score": 9,
-    "comment": "A lighter Old Amsterdam. Still good quality and nice to eat, and a perfect fit for Ay, who gave it a 9.5, even more than the original.",
+    "comment": "A lighter Old Amsterdam. Still good quality and nice to eat. I could only find it as 'Pikant & Cremig' on the brand's site, so the German name is probably a local label (my guess).",
     "ratings": {
       "hard": 8,
       "smooth": 6.5,
@@ -353,6 +408,7 @@
     },
     "tags": [
       "Hard cheese",
+      "Old Amsterdam",
       "Gouda",
       "Cow's milk",
       "Westland",
@@ -365,17 +421,18 @@
       "vibe": "A variant in the Old Amsterdam family from Westland. The brand's own pages list Mild, Classic and Reserve, and I could not find 'Pikant-würzig' there, so it is probably a German market label (my inference).",
       "do": [
         "Westland's averages: Mild about 4 months, Classic about 8 months, Reserve about 18 months."
-      ],
-      "tips": [
-        "Ay liked this one even more than the original (9.5 against 9)."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Alma Vorarlberger Bergkäse",
+    "name": "Bergkäse - Vorarlberger - Alma",
+    "type": "Bergkäse",
+    "variant": "Vorarlberger",
+    "brand": "Alma",
     "subtitle": "Vorarlberg, Austria",
-    "score": 9,
-    "comment": "Taste, texture, the feeling it leaves in the mouth and the aroma are all successful. It is aromatic without being too heavy, and reminded me a bit of Old Amsterdam. There was a light tingling in the mouth, and a slightly sour taste the second time. Alma is a Vorarlberg brand, and Vorarlberger Bergkäse has EU protected origin (g.U.) status; the rules require milk from mostly grassland farms that do not use silage. Ay gave it an 8.5.",
+    "score": 8.8,
+    "comment": "Taste, texture, the feel in the mouth and the aroma all work for me. Aromatic without being too heavy, and it reminded me a bit of Old Amsterdam. Light tingling in the mouth, and a slightly sour taste the second time. Vorarlberger Bergkäse is g.U. protected and the milk has to come from grassland farms without silage. Alma used to be a cooperative, until the members voted in 2008 to sell the production to Rupp.",
     "ratings": {
       "hard": 8,
       "smooth": 6.5,
@@ -397,6 +454,8 @@
       "Austria",
       "Bronze tier"
     ],
+    "aged": 3,
+    "aged_min": true,
     "guide": {
       "vibe": "Alma is a Vorarlberg cheese brand (Rupp, Hörbranz, according to one source). Vorarlberger Bergkäse has EU protected origin (g.U.) status, and the official specification calls the taste 'pikant' (piquant), stronger or milder depending on ripeness.",
       "do": [
@@ -406,14 +465,18 @@
       "tips": [
         "Pairs well with a powerful white wine such as Pinot Blanc (Weissburgunder)."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Salzburgmilch Heujuwel",
+    "name": "Heumilchkäse - Heujuwel - SalzburgMilch",
+    "type": "Heumilchkäse",
+    "variant": "Heujuwel",
+    "brand": "SalzburgMilch",
     "subtitle": "Salzburg, Austria",
-    "score": 8.5,
+    "score": 8.7,
     "price": 1,
-    "comment": "Light, aromatic and nicely textured, and cheap too, so a very successful everyday cheese (and Ay gave it a 9). It is a hay-milk (Heumilch) hard cheese, a protected 'traditional speciality' (g.t.S.) category where the cows are fed fresh grass and herbs in summer and dried hay in winter. The maker lists it at 50% fat in dry matter.",
+    "comment": "Light, aromatic, nice texture, and cheap, so a very good everyday cheese. It is a hay-milk (Heumilch) cheese: the cows get fresh grass and herbs in summer and dried hay in winter, and silage is banned. Heumilch g.t.S. has been an EU 'traditional speciality' since 2016.",
     "ratings": {
       "hard": 7,
       "smooth": 7.5,
@@ -448,10 +511,13 @@
     }
   },
   {
-    "name": "Unser Heimat 12 Monate Allgäuer Bergkäse",
+    "name": "Bergkäse - Allgäuer - Edeka",
+    "type": "Bergkäse",
+    "variant": "Allgäuer",
+    "brand": "Edeka",
     "subtitle": "Allgäu, Germany",
     "score": 8.5,
-    "comment": "Nice, aromatic, clean and fresh. Aged for 12 months, which shows in the flavour without it getting sharp. Ay gave it an 8.5 as well.",
+    "comment": "Nice, aromatic, clean and fresh. The 12 months show in the flavour without it getting sharp. The protected Allgäuer Bergkäse g.U. only has to age 4 months, so 12 is long.",
     "ratings": {
       "hard": 7.5,
       "smooth": 6.5,
@@ -472,22 +538,27 @@
       "Germany",
       "Bronze tier"
     ],
+    "aged": 12,
     "guide": {
       "vibe": "Allgäuer Bergkäse g.U. is an EU protected cheese (since 1997) from the German Allgäu, made only from raw cow's milk. The taste is described as mild to very spicy, with the aroma of alpine pastures. I could not confirm that this Edeka product carries the g.U.",
       "do": [
         "The milk is heated to under 40 °C before the rennet goes in. The wheels weigh 15 to 50 kg and have a few pea-sized holes. Fat is at least 45 to 49% in dry matter.",
-        "The g.U. only requires 4 months of ripening and German law requires at least 3 months for any Bergkäse, so 12 months is long."
+        "The g.U. only requires 4 months of ripening, so 12 months is long."
       ],
       "tips": [
         "The Allgäu producers describe it as a Brotzeit cheese that goes with beer or wine."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Kaltbach Gold",
+    "name": "Schweizer Hartkäse - Gold - Kaltbach",
+    "type": "Schweizer Hartkäse",
+    "variant": "Gold",
+    "brand": "Kaltbach",
     "subtitle": "Switzerland",
-    "score": 8.5,
-    "comment": "Buttery, light and aromatic. It is one of the softer-feeling Kaltbach cheeses, more about the smooth texture than about strength.",
+    "score": 8.9,
+    "comment": "Buttery, light and aromatic. One of the softer-feeling Kaltbach cheeses, more about the smooth texture than strength. I could not find a product page for this exact one, only the general Kaltbach range.",
     "ratings": {
       "hard": 7,
       "smooth": 8,
@@ -511,19 +582,21 @@
     "guide": {
       "vibe": "Another variant from Emmi's Kaltbach range. I could not find a product page that describes this one, so here is only what applies to the whole range.",
       "do": [
-        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne (in use since 1953), at about 94% humidity and 10 to 12.5 °C all year, with no artificial climate control.",
+        "Emmi ages its Kaltbach cheeses in a sandstone cave in canton Lucerne, where local cheesemakers reportedly began storing cheese in 1953. The air stays cool (about 10 °C) and very humid (sources give about 94 to 96%) all year round.",
         "The wheels are turned regularly and brushed with salt water, and the dark rind comes from the cave's own bacteria (Emmi's FAQ and Farmers Weekly)."
       ],
       "tips": [
         "Emmi's own FAQ: maturation takes between 4 months for semi-hard cheese and 12 months for hard cheese."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Comté AOP 30 Monate",
+    "name": "Comté AOP - Reserve - Rivoire-Jacquemin",
+    "type": "Comté AOP",
     "subtitle": "Jura, France",
-    "score": 8.5,
-    "comment": "Starts to turn into a Parmesan: a kaşar-like aroma, good and clearly high quality. Comté AOP only has to age at least 4 months, so 30 months is very long, and you can feel it in the dry, crystalline texture.",
+    "score": 8.7,
+    "comment": "Starts to turn into a Parmesan: kaşar-like aroma, good and clearly high quality. Comté only has to age 4 months, so 30 is very long, and you can feel it in the dry, crystalline texture. The crunch is tyrosine crystals.",
     "ratings": {
       "hard": 9,
       "smooth": 4.5,
@@ -545,6 +618,7 @@
       "France",
       "Honorable tier"
     ],
+    "aged": 30,
     "guide": {
       "vibe": "The same raw-milk Jura cheese as the other Comtés, but kept far longer. Comté is made in village dairies from Montbéliarde or French Simmental cows' milk, heated only once, and may be aged for years (Wikipedia gives a range of 4 to 36 months).",
       "do": [
@@ -553,13 +627,19 @@
       "tips": [
         "Compare with the 6 month Comté and with Parmigiano Reggiano, which develops the same crystals."
       ]
-    }
+    },
+    "variant": "Reserve",
+    "brand": "Rivoire-Jacquemin",
+    "price": 4
   },
   {
-    "name": "Enschede Farmers Market Black Gouda",
+    "name": "Gouda - Black - Enschede Farmers Market",
+    "type": "Gouda",
+    "variant": "Black",
+    "brand": "Enschede Farmers Market",
     "subtitle": "Netherlands",
-    "score": 8.5,
-    "comment": "Bought at the farmers market in Enschede. A very good Gouda.",
+    "score": 8.8,
+    "comment": "Bought at the farmers market in Enschede. A very good Gouda. Black wax is just custom for aged Gouda in the Netherlands, there is no rule about it.",
     "ratings": {
       "hard": 8,
       "smooth": 6,
@@ -569,6 +649,7 @@
     },
     "tags": [
       "Hard cheese",
+      "Enschede Farmers Market",
       "Gouda",
       "Cow's milk",
       "Farmers market",
@@ -586,13 +667,17 @@
       "tips": [
         "I could not find out which dairy this stall's cheese came from, so ask the stall for the age."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Thise Bio Nordsee",
+    "name": "Hartkäse - Bio Nordsee - Thise",
+    "type": "Hartkäse",
+    "variant": "Bio Nordsee",
+    "brand": "Thise",
     "subtitle": "Denmark",
-    "score": 8.5,
-    "comment": "A fruity, slightly sea-like aroma and a nice texture that is not heavy. Thise is a Danish dairy cooperative that has been fully organic since 1988. According to a retailer, this cheese is made from pasteurised organic cow's milk and aged for about 30 weeks, with a nutty flavour. Ay gave it an 8.5.",
+    "score": 8.4,
+    "comment": "Fruity, slightly sea-like aroma and a nice texture that is not heavy. A retailer says it is pasteurised organic cow's milk aged about 30 weeks, with a nutty flavour. Thise is a Danish dairy that has been organic since 1988.",
     "ratings": {
       "hard": 7,
       "smooth": 7,
@@ -615,6 +700,7 @@
       "Denmark",
       "Honorable tier"
     ],
+    "aged": 7,
     "guide": {
       "vibe": "Thise Mejeri is a Danish dairy founded in 1886 that became an organic cooperative in 1988, in north-west Jutland. A retailer lists the Nordsee cheese as a hard, nutty cheese with 48% fat in dry matter.",
       "do": [
@@ -623,13 +709,15 @@
       "tips": [
         "The cooperative's biggest customer is the Coop supermarket chain."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Bregenzerwälder Bergkäse 12 Monate",
+    "name": "Bergkäse - Bregenzerwälder",
+    "type": "Bergkäse",
     "subtitle": "Bregenzerwald, Austria",
-    "score": 8,
-    "comment": "It looks heavy, but is actually light, aromatic and buttery in the mouth. Ay liked it too, and also gave it an 8. From the Bregenzerwald in Vorarlberg, where the local cheese route says its cheeses are made from 100% silage-free cow's milk.",
+    "score": 7.8,
+    "comment": "Looks heavy, but is light, aromatic and buttery in the mouth. From the Bregenzerwald, where the local cheese route says all 22 of its cheeses are made from 100% silage-free cow's milk.",
     "ratings": {
       "hard": 8,
       "smooth": 7,
@@ -651,6 +739,7 @@
       "Austria",
       "Honorable tier"
     ],
+    "aged": 12,
     "guide": {
       "vibe": "A mountain cheese from the Bregenzerwald, in Vorarlberg. The cheese route (KäseStrasse) says its 22 cheeses are all made from 100% silage-free cow's milk, grouped into Alpkäse, Bergkäse, Schnittkäse and Weichkäse.",
       "do": [
@@ -659,13 +748,18 @@
       "tips": [
         "Compare with Alma's Vorarlberger Bergkäse on this list."
       ]
-    }
+    },
+    "brand": "Bregenzerwälder",
+    "price": 2
   },
   {
-    "name": "Thise Bio Leuchtturm",
+    "name": "Halbhartkäse - Bio Leuchtturm - Thise",
+    "type": "Halbhartkäse",
+    "variant": "Bio Leuchtturm",
+    "brand": "Thise",
     "subtitle": "Denmark",
-    "score": 8,
-    "comment": "Nice texture and taste, and the aroma is not heavy. Ay gave it a 7.5. Same Danish organic dairy as the Nordsee.",
+    "score": 7.9,
+    "comment": "Nice texture and taste, and the aroma is not heavy. Same Danish organic dairy as the Nordsee. 'Leuchtturm' means lighthouse; I could not find a product page for it.",
     "ratings": {
       "hard": 6.5,
       "smooth": 7,
@@ -688,12 +782,16 @@
       "tips": [
         "Compare with the Thise Nordsee on this list (a hard cheese aged about 30 weeks, per a retailer)."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Jakobskäse",
-    "score": 8,
-    "comment": "Texture, feeling and aroma are all really good and exactly the type I like. Towards the rind it becomes a bit too intense and the smell is slightly too strong, but apart from that very successful.",
+    "name": "Schweizer Hartkäse - Jakobskäse - Hamburger Käselager",
+    "type": "Schweizer Hartkäse",
+    "variant": "Jakobskäse",
+    "brand": "Hamburger Käselager",
+    "score": 7.7,
+    "comment": "Texture, feeling and aroma are all really good, exactly the type I like. Towards the rind it gets a bit too intense and the smell is slightly too strong, but otherwise very successful. It is a Swiss cheese sold in Germany by the Hamburger Käselager, aged 6 months, with crystals in the paste, and the rind is not meant to be eaten.",
     "ratings": {
       "hard": 7,
       "smooth": 6.5,
@@ -703,23 +801,33 @@
     },
     "tags": [
       "Hard cheese",
+      "Hamburger Käselager",
       "Strong rind",
       "Smelly rind",
       "Aromatic",
-      "Honorable tier"
+      "Honorable tier",
+      "Aged 6 months",
+      "Switzerland"
     ],
+    "aged": 6,
     "guide": {
-      "vibe": "If it is the Güntensperger one: REWE lists Güntensperger Jakobskäse as a Swiss hard cheese with at least 55% fat in dry matter, made from thermised cow's milk and animal rennet. Güntensperger Käse AG is a family-owned cheese maker in Bütschwil (St. Gallen) with over 130 years of tradition. I could not confirm that yours is this product.",
+      "vibe": "Sold by HKL Hamburger Käselager as part of its 'Editions Käse' range (the ones from this line on the same page are Anton and Anna). It is a Swiss cow's milk cheese made from thermised milk, with a supple paste, a balanced spicy taste, ripening crystals in the paste and a well-kept rind. The Käselager does not name the Swiss dairy that makes it.",
       "do": [
-        "No ageing time is given for it; the rind is not meant to be eaten."
+        "Facts from the maker's page: aged 6 months, 55% fat in dry matter, lactose-free, animal rennet. The rind is not meant to be eaten.",
+        "The Käselager suggests it with fruit juices with pulp, fruit or peppermint tea, a dry fruity white wine, a mild red wine, dark wheat beer, strawberries and raspberries."
       ]
-    }
+    },
+    "subtitle": "Switzerland",
+    "price": 3
   },
   {
-    "name": "Der Scharfe Maxx",
+    "name": "Schweizer Halbhartkäse - Der Scharfe Maxx - Käserei Studer",
+    "type": "Schweizer Halbhartkäse",
+    "variant": "Der Scharfe Maxx",
+    "brand": "Käserei Studer",
     "subtitle": "Thurgau, Switzerland",
-    "score": 8,
-    "comment": "Nice aroma. Near the rind it gets a bit meh, but the taste and texture are good. Culture magazine lists the producer as Käserei Studer in Thurgau, and a retailer sells it as raw milk with 58% fat in dry matter, extra würzig (spicy).",
+    "score": 7.9,
+    "comment": "Nice aroma. Near the rind it gets a bit meh, but taste and texture are good. According to the maker's interview it started as a mistake, when someone put too much cream in the vat. A Kaufland listing says raw milk with 58% fat in dry matter.",
     "ratings": {
       "hard": 7.5,
       "smooth": 6,
@@ -738,20 +846,25 @@
       "Switzerland",
       "Honorable tier"
     ],
+    "aged": 5,
     "guide": {
-      "vibe": "A Swiss cheese; the Culture cheese magazine lists the producer as Käserei Studer in Thurgau and the milk as cow's milk. A Kaufland listing describes it as a raw-milk Schnittkäse, extra würzig, with 58% fat in dry matter. Emmi also sells it in slices.",
+      "vibe": "Made by Käserei Studer AG in Hefenhofen, Thurgau, a family dairy now in its third generation (Wikipedia, Wirtschaftsforum). It is a cow's milk cheese made from thermised milk, similar to Appenzeller but creamier. Vice gives about 5 months for the standard one, 9 months for 'Maxx Extra' and a year for 'Maxx 365'. A Kaufland listing describes it as a raw-milk Schnittkäse, extra würzig, with 58% fat in dry matter, and Emmi also sells it in slices.",
       "do": [
         "Wikipedia's mirror classes it as an alpine-type cheese. 'Scharf' means sharp, which refers to the strong aroma."
       ],
       "tips": [
         "Compare with Kaltbach Kräftig-würzig and Gewitterkäse, the other strong Swiss ones here."
       ]
-    }
+    },
+    "price": 4
   },
   {
-    "name": "Alberts Zitronen Pfeffer",
-    "score": 7.5,
-    "comment": "The inside is good, the outside is marginal. A flavoured cheese (the name means lemon pepper), and Ay gave it an 8, so slightly better than me.",
+    "name": "Halbhartkäse - Zitronen Pfeffer - Alberts",
+    "type": "Halbhartkäse",
+    "variant": "Zitronen Pfeffer",
+    "brand": "Alberts",
+    "score": 7.8,
+    "comment": "The inside is good, the outside is marginal. It is flavoured, the name just means lemon pepper, and the flavour sits on the rind, which probably explains why the outside is where it gets weird (my guess).",
     "ratings": {
       "hard": 6.5,
       "smooth": 6.5,
@@ -762,6 +875,7 @@
     },
     "tags": [
       "Semi-hard cheese",
+      "Alberts",
       "Lemon pepper",
       "Coated rind",
       "Nice tier"
@@ -774,13 +888,18 @@
       "tips": [
         "Because the flavour sits on the outside, the rind is where it is strongest, which fits your 'inside good, outside marginal'."
       ]
-    }
+    },
+    "subtitle": "Switzerland",
+    "price": 4
   },
   {
-    "name": "Alta Badia",
+    "name": "Hartkäse - Alta Badia - Mila",
+    "type": "Hartkäse",
+    "variant": "Alta Badia",
+    "brand": "Mila",
     "subtitle": "South Tyrol, Italy",
-    "score": 7.5,
-    "comment": "Characteristic and tasty, a bit like Old Amsterdam in character. Ay gave it only a 5, so this is one where we disagree a lot.",
+    "score": 7.6,
+    "comment": "Characteristic and tasty, a bit like Old Amsterdam. It ripens at least 6 months and is one of the longest-aged cheeses from Mila (Bergmilch Südtirol), a co-op of about 2,300 mountain farmers.",
     "ratings": {
       "hard": 7,
       "smooth": 6,
@@ -799,6 +918,8 @@
       "Italy",
       "Nice tier"
     ],
+    "aged": 6,
+    "aged_min": true,
     "guide": {
       "vibe": "A South Tyrolean hard cheese from the cooperative Bergmilch Südtirol (brand Mila), which has 2,300 mountain farmers. Italian descriptions call it a semi-fat cheese with medium to long ripening and a cooked hard paste, made in the municipalities of the Val Badia.",
       "do": [
@@ -807,14 +928,18 @@
       "tips": [
         "Described as a spicy hard cheese with milky, toasted and potato notes."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Schärdinger Bergfex",
+    "name": "Bergkäse - Bergfex - Schärdinger",
+    "type": "Bergkäse",
+    "variant": "Bergfex",
+    "brand": "Schärdinger",
     "subtitle": "Austria",
-    "score": 7.5,
+    "score": 7.7,
     "price": 1,
-    "comment": "Light, aromatic, cheap and tasty, an ideal breakfast cheese. Schärdinger is a well-known Austrian dairy brand. Ay gave it a 7.5 as well.",
+    "comment": "Light, aromatic, cheap and tasty, an ideal breakfast cheese. Schärdinger belongs to Berglandmilch, the biggest dairy in Austria.",
     "ratings": {
       "hard": 6.5,
       "smooth": 7,
@@ -844,10 +969,13 @@
     }
   },
   {
-    "name": "Söbbeke Alter Bernd",
+    "name": "Halbhartkäse - Alter Bernd - Söbbeke",
+    "type": "Halbhartkäse",
+    "variant": "Alter Bernd",
+    "brand": "Söbbeke",
     "subtitle": "Germany",
-    "score": 7,
-    "comment": "Soft and a little heavy, and Ay loved it (8.5), more than I did. Söbbeke is an organic dairy.",
+    "score": 6.8,
+    "comment": "Soft and a little heavy. Söbbeke is an organic dairy from Gronau-Epe in the Münsterland. I found no page for 'Alter Bernd', only for their Wilder Bernd, which has a rind washed with spelt and oak bark.",
     "ratings": {
       "hard": 5.5,
       "smooth": 8,
@@ -869,13 +997,16 @@
       "do": [
         "I could not confirm how long this one is aged."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Provolone Piccante Gigante",
+    "name": "Provolone - Piccante Gigante",
+    "type": "Provolone",
+    "variant": "Piccante Gigante",
     "subtitle": "Italy",
     "score": 7.5,
-    "comment": "Very similar to the salty Turkish cheeses. The 'piccante' version of provolone is traditionally made with kid or lamb rennet, which gives it its sharper, spicier edge. Ay gave it a 7.5 as well.",
+    "comment": "Very similar to the salty Turkish cheeses. Piccante provolone is traditionally made with kid or lamb rennet paste, which gives the sharper edge. 'Gigante' is a shape, not a type: the big tied-up cones, and the bigger the cheese, the longer it ages (anything from 3 months to a year).",
     "ratings": {
       "hard": 6.5,
       "smooth": 5.5,
@@ -903,13 +1034,16 @@
       "tips": [
         "Compare with Carrefour's Provolone Piccante in the semi-soft list."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Allgäuer Bergkäse Würzig",
+    "name": "Bergkäse - Allgäuer Würzig",
+    "type": "Bergkäse",
+    "variant": "Allgäuer Würzig",
     "subtitle": "Allgäu, Germany",
     "score": 7,
-    "comment": "Light and nice for daily eating. Nothing special, but reliable.",
+    "comment": "Light and nice for daily eating. Nothing special, but reliable. Allgäuer Bergkäse g.U. is raw milk only and has to age at least 4 months, though I do not know if this one is the protected version.",
     "ratings": {
       "hard": 7,
       "smooth": 6.5,
@@ -931,13 +1065,15 @@
       "do": [
         "Retailers sell Allgäuer Bergkäse at 4, 5, 6 and 12 months. 'Würzig' (spicy) is the stronger end of the range."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Comté AOP 6 Monate",
+    "name": "Comté AOP - Jura - Arnaud Poligny",
+    "type": "Comté AOP",
     "subtitle": "Jura, France",
-    "score": 7,
-    "comment": "The taste stayed too light and was a bit unsalted. 12 months feels like the ideal age for Comté, but it was still good. Compare it with the 30 month one, which is a completely different cheese.",
+    "score": 7.3,
+    "comment": "The taste stayed too light and was a bit unsalted. 6 months is young for a Comté, 12 months feels like the ideal age to me, but it was still good. Compare it with the 30 month one, which is a completely different cheese.",
     "ratings": {
       "hard": 6.5,
       "smooth": 7,
@@ -958,6 +1094,7 @@
       "France",
       "Nice tier"
     ],
+    "aged": 6,
     "guide": {
       "vibe": "A young Comté. Comté is made from the raw milk of Montbéliarde or French Simmental cows, heated only once, in village dairies in the Jura, and it ripens from a few months up to years (Wikipedia: 4 to 36 months).",
       "do": [
@@ -966,13 +1103,18 @@
       "tips": [
         "The 30 month Comté on this list is the other end of the scale."
       ]
-    }
+    },
+    "variant": "Jura",
+    "brand": "Arnaud Poligny",
+    "price": 3
   },
   {
-    "name": "Bregenzerwälder Rahmkäse",
+    "name": "Bergkäse - Rahmkäse - Bregenzerwälder",
+    "type": "Bergkäse",
+    "variant": "Rahmkäse",
     "subtitle": "Bregenzerwald, Austria",
-    "score": 7,
-    "comment": "Creamier, with similar flavours to the Bergkäse. Ay liked it more than me (8).",
+    "score": 7.3,
+    "comment": "Creamier, with flavours similar to the Bergkäse. 'Rahm' means cream.",
     "ratings": {
       "hard": 5,
       "smooth": 8,
@@ -995,12 +1137,17 @@
       "tips": [
         "'Rahm' means cream. In Austria's Carinthia, for example, Kärntnermilch's Rahmkäse is a Tilsiter-style cheese with 55% fat in dry matter."
       ]
-    }
+    },
+    "price": 2,
+    "brand": "Bregenzerwälder"
   },
   {
-    "name": "Gewitterkäse",
-    "score": 7,
-    "comment": "Salty and aromatic, with a light tingling in the mouth, and a little like cheeses back in Turkey. Overall a nice experience. The name means 'thunderstorm cheese'. Ay gave it a 6.",
+    "name": "Schweizer Hartkäse - Gewitterkäse - Güntensperger",
+    "type": "Schweizer Hartkäse",
+    "variant": "Gewitterkäse",
+    "brand": "Güntensperger",
+    "score": 7.1,
+    "comment": "Salty and aromatic, with a light tingling in the mouth, and a bit like the cheeses back in Turkey. Overall a nice experience. The name means thunderstorm cheese, and the maker says it came from a mistake in 2014: lightning hit the dairy, someone set the fat far too high, and the over-creamy cheese was forgotten in the cellar for about 7 months.",
     "ratings": {
       "hard": 6.5,
       "smooth": 6,
@@ -1010,24 +1157,32 @@
       "ay": 6
     },
     "tags": [
-      "Semi-hard cheese",
+      "Hard cheese",
+      "Güntensperger",
       "Salty",
       "Tingling",
       "Aromatic",
-      "Nice tier"
+      "Nice tier",
+      "Aged 7-8 months",
+      "Switzerland"
     ],
+    "aged": 7.5,
     "guide": {
-      "vibe": "'Gewitterkäse' means thunderstorm cheese (English name: lightning cheese). A Güntensperger Käse AG cheese from Bütschwil in St. Gallen sold as 'Gwitterchäs' is described as an aromatic mountain cheese with an exceptionally creamy texture. I could not tell if yours is that one.",
+      "vibe": "Made by Güntensperger Käse AG in Bütschwil, eastern Switzerland (the page on Schweizer Käse's cheese finder). The maker lists it as a hard cheese from thermised cow's milk, Rahmkäse with at least 55% fat in dry matter, animal rennet, lactose-free, a wheel of 6 to 7 kg and 7 to 8 months of ageing, with a creamy, aromatic, strong taste.",
       "do": [
-        "I found no source for why it is called thunderstorm."
+        "The name comes from a mistake, according to the maker: in 2014 lightning struck the dairy, the staff were stressed, and someone set the fat content far too high, giving a soft, much too creamy cheese. It was forgotten in the cellar for about 7 months, tasted very good, and got the name Gewitterkäse ('thunderstorm cheese'; Swiss-German 'Gwitterchäs'). They now make it whenever there is a storm."
       ]
-    }
+    },
+    "subtitle": "Switzerland",
+    "price": 4
   },
   {
-    "name": "Morbier (Arnaud)",
+    "name": "Morbier - Arnaud",
+    "type": "Morbier",
+    "brand": "Arnaud",
     "subtitle": "Jura, France",
-    "score": 7,
-    "comment": "The taste is neutral and the texture slightly sticky, a marginal but okay cheese. Morbier is a semi-soft washed-rind cheese with a thin horizontal line of vegetable ash through the middle, and the AOP version is made from raw cow's milk.",
+    "score": 6.8,
+    "comment": "Neutral taste and a slightly sticky texture, marginal but okay. The thin line in the middle is vegetable ash, and the rind gets washed during ripening, which probably explains the sticky feeling (my guess). The AOP version is raw milk.",
     "ratings": {
       "hard": 4.5,
       "smooth": 7,
@@ -1037,6 +1192,7 @@
     },
     "tags": [
       "Semi-soft cheese",
+      "Arnaud",
       "Morbier",
       "Cow's milk",
       "Ash line",
@@ -1055,13 +1211,16 @@
       "tips": [
         "The sticky texture you noticed matches the washed rind."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Vacherin Fribourgeois Extra",
+    "name": "Vacherin Fribourgeois - Extra",
+    "type": "Vacherin Fribourgeois",
+    "variant": "Extra",
     "subtitle": "Fribourg, Switzerland",
-    "score": 7,
-    "comment": "Quite light and only a little aromatic, and not worth the price. It is a semi-hard washed-rind AOP cheese and one of the two cheeses in the classic half-and-half fondue (with Gruyère). The 'Extra' ripens for at least 12 weeks. Ay gave it a 7 as well.",
+    "score": 6.9,
+    "comment": "Quite light and only a little aromatic, and not worth the price. It is one half of the classic moitié-moitié fondue, together with Gruyère. The Extra ripens at least 12 weeks. Slow Food says only about 2% of Vacherin Fribourgeois AOP is made from raw milk.",
     "ratings": {
       "hard": 5,
       "smooth": 7.5,
@@ -1083,6 +1242,8 @@
       "Switzerland",
       "Nice tier"
     ],
+    "aged": 2.8,
+    "aged_min": true,
     "guide": {
       "vibe": "A Swiss AOP semi-hard cow's milk cheese with a washed rind, made only in the pastures and villages of the canton of Fribourg. One source says only about 2% is made from raw milk and the rest from thermised milk.",
       "do": [
@@ -1091,13 +1252,16 @@
       "tips": [
         "It is the other half of the 'moitié-moitié' fondue, with Gruyère."
       ]
-    }
+    },
+    "price": 4
   },
   {
-    "name": "Bregenzerwälder Radlerkäse",
+    "name": "Bergkäse - Radlerkäse - Bregenzerwälder",
+    "type": "Bergkäse",
+    "variant": "Radlerkäse",
     "subtitle": "Bregenzerwald, Austria",
     "score": 7,
-    "comment": "Lighter than the Bergkäse variant but still quite good. Ay gave it a 7 too.",
+    "comment": "Lighter than the Bergkäse version but still quite good. Radler is the German name for beer with lemonade, but I found nothing on why the cheese is called that.",
     "ratings": {
       "hard": 6,
       "smooth": 7,
@@ -1120,13 +1284,17 @@
       "tips": [
         "Compare with the other two Bregenzerwälder cheeses on this list."
       ]
-    }
+    },
+    "brand": "Bregenzerwälder",
+    "price": 2
   },
   {
-    "name": "Bregenzerwälder Waldkäse",
+    "name": "Bergkäse - Waldkäse - Bregenzerwälder",
+    "type": "Bergkäse",
+    "variant": "Waldkäse",
     "subtitle": "Bregenzerwald, Austria",
-    "score": 7,
-    "comment": "One notch lighter than the Bergkäse, with a nice aroma and texture, but the rind was a little bad. Ay gave it a 7.5.",
+    "score": 7.1,
+    "comment": "One notch lighter than the Bergkäse, with a nice aroma and texture, but the rind was a bit bad. I could not find anything about a cheese with this exact name.",
     "ratings": {
       "hard": 6.5,
       "smooth": 7,
@@ -1150,13 +1318,17 @@
       "tips": [
         "The region's cheese route groups its cheeses into Alpkäse, Bergkäse, Schnittkäse and Weichkäse."
       ]
-    }
+    },
+    "brand": "Bregenzerwälder",
+    "price": 2
   },
   {
-    "name": "Wilde Österreicher",
+    "name": "Halbhartkäse - Wilde Österreicher",
+    "type": "Halbhartkäse",
+    "variant": "Wilde Österreicher",
     "subtitle": "Austria",
-    "score": 6.5,
-    "comment": "It looks light in texture and price, and the aroma is interesting, but the taste and the smell are too heavy for me. Marginal.",
+    "score": 6.4,
+    "comment": "Looks light in texture and price and the aroma is interesting, but taste and smell are too heavy for me. Marginal.",
     "ratings": {
       "hard": 6,
       "smooth": 7,
@@ -1170,13 +1342,16 @@
       "Strong taste",
       "Austria",
       "Bad tier"
-    ]
+    ],
+    "price": 2
   },
   {
-    "name": "Pusteria Pustaler",
+    "name": "Pustertaler - Mila",
+    "type": "Pustertaler",
+    "brand": "Mila",
     "subtitle": "South Tyrol, Italy",
-    "score": 6.5,
-    "comment": "An interesting aroma, but just meh, not bad though. Ay gave it a 6.",
+    "score": 6.2,
+    "comment": "Interesting aroma, but just meh, not bad though. Mila's Pustertaler is a Schnittkäse with pea-sized holes, and the valley's tourism site says the full aroma develops after about 60 days.",
     "ratings": {
       "hard": 6,
       "smooth": 6.5,
@@ -1194,18 +1369,21 @@
       "Italy",
       "Bad tier"
     ],
+    "aged": 2,
     "guide": {
       "vibe": "Pustertaler is a South Tyrolean cheese from the Pustertal (Val Pusteria). The ONAF tasting sheet calls the Mila Pustertaler a Schnittkäse with a semi-firm paste and even, pea-sized holes, made from the milk of mountain farms in the valley (50% fat in dry matter).",
       "do": [
         "Mila belongs to the cooperative Bergmilch Südtirol. Pustertaler Bergkäse reaches its full aroma after about 60 days of ripening (pustertal.org)."
       ]
-    }
+    },
+    "price": 2
   },
   {
     "name": "L'Étivaz AOP",
+    "type": "L'Étivaz AOP",
     "subtitle": "Vaud, Switzerland",
-    "score": 6.5,
-    "comment": "Very heavy and slightly animal-like, but it still feels like a high-quality cheese, just not for me. It is made only from 10 May to 10 October, by farmers on the alpine pastures, from raw cow's milk heated in copper cauldrons over a wood fire, which gives it a slightly smoky note. Ay gave it a 4.",
+    "score": 6.4,
+    "comment": "Very heavy and slightly animal-like, but it still feels like a high quality cheese, just not for me. It is only made between 10 May and 10 October, on alpine pastures, with raw milk heated in copper cauldrons over an open wood fire, and it has to ripen at least 135 days on spruce boards. In 2000 it was the first Swiss product besides wine to get an AOC.",
     "ratings": {
       "hard": 7.5,
       "smooth": 6.5,
@@ -1230,22 +1408,29 @@
       "Switzerland",
       "Bad tier"
     ],
+    "aged": 4.5,
+    "aged_min": true,
     "guide": {
       "vibe": "A Swiss AOP cheese from the Pays-d'Enhaut in Vaud. It is made only from 10 May to 10 October, from raw cow's milk, by about 60 to 70 farming families on around 130 alpine pastures between 1,000 and 2,000 m.",
       "do": [
-        "The milk is heated to about 32 °C and then to around 57 °C in copper cauldrons over an open wood fire under constant stirring. Each farm can only use its own herd's milk."
+        "The milk is heated to about 32 °C and then to around 57 °C in copper cauldrons over an open wood fire under constant stirring. Each farm can only use its own herd's milk.",
+        "The AOP fact sheet gives a minimum of 135 days (about 4.5 months) of ripening on spruce boards in the L'Étivaz cellars."
       ],
       "tips": [
         "The wood fire gives the curd a slightly smoky flavour, and the flavour varies from alp to alp with the plants the cows eat.",
         "It was the first Swiss product other than wine to get an AOC (in 2000), now AOP."
       ]
-    }
+    },
+    "price": 4
   },
   {
-    "name": "Alma Würz Bodenseer",
+    "name": "Halbhartkäse - Würz Bodenseer - Alma",
+    "type": "Halbhartkäse",
+    "variant": "Würz Bodenseer",
+    "brand": "Alma",
     "subtitle": "Vorarlberg, Austria",
     "score": 5,
-    "comment": "The worst smell of any cheese in the world, while the taste is okay. Ay liked it more (6.5).",
+    "comment": "The worst smell of any cheese in the world, while the taste is okay. Bodensee is Lake Constance, and the other Alma cheeses are made by Rupp in Hörbranz.",
     "ratings": {
       "hard": 7,
       "smooth": 6.5,
@@ -1268,13 +1453,16 @@
       "tips": [
         "I could not confirm whether the rind is washed or smeared, which is the usual cause of a heavy smell."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Appenzeller mild",
+    "name": "Appenzeller - Mild",
+    "type": "Appenzeller",
+    "variant": "Mild",
     "subtitle": "Switzerland",
-    "score": 4,
-    "comment": "Again a bad smell. The aroma itself is not bad, but the smell was like nuclear waste to me. Appenzeller is washed during ageing with a secret herbal brine (herbs with wine or cider), which is probably part of the smell (my guess, not a fact from the producer). Ay gave it a 5.5.",
+    "score": 4.6,
+    "comment": "Again a bad smell. The aroma itself is not bad, but to me it smelled like nuclear waste. Appenzeller gets washed with a herbal brine whose recipe is a producer secret, which is probably part of it (my guess). Both the Classic and the Mild-Würzig ripen at least 3 months.",
     "ratings": {
       "hard": 6.5,
       "smooth": 6.5,
@@ -1294,6 +1482,8 @@
       "Switzerland",
       "Bad tier"
     ],
+    "aged": 3,
+    "aged_min": true,
     "guide": {
       "vibe": "A Swiss cheese from Appenzell. It is washed during ageing with a herbal brine (herbs with wine or cider) whose recipe is a producer secret.",
       "do": [
@@ -1302,13 +1492,16 @@
       "tips": [
         "The brine and the washed rind are the likely source of the smell (my inference)."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Die Rote Hexe",
+    "name": "Schweizer Schnittkäse - Die Rote Hexe - Bodenseekäse",
+    "type": "Schweizer Schnittkäse",
+    "variant": "Die Rote Hexe",
     "subtitle": "Switzerland",
-    "score": 3.5,
-    "comment": "Heavy, smelly and bad in the stomach. A Swiss Schnittkäse with a paprika-spiced rind and a witch on the label, at least 55% fat in dry matter, and a retailer lists it as raw milk and aged four months.",
+    "score": 3.8,
+    "comment": "Heavy, smelly and bad in the stomach. A Swiss Schnittkäse with a paprika rind and a witch on the label, at least 55% fat in dry matter and aged 4 months.",
     "ratings": {
       "hard": 6,
       "smooth": 6,
@@ -1327,18 +1520,24 @@
       "Switzerland",
       "Bad tier"
     ],
+    "aged": 4,
     "guide": {
       "vibe": "A Swiss Schnittkäse with at least 55% fat in dry matter. The rind is coated with paprika spice and the label has a witch on it. REWE lists it as made from raw milk and ripened 4 months. The brand 'Die Rote Hexe' belongs to Bodensee Käse AG.",
       "tips": [
         "The paprika coat is part of the strong smell and taste near the rind (my inference)."
       ]
-    }
+    },
+    "brand": "Bodenseekäse",
+    "price": 3
   },
   {
-    "name": "Enschede Farmers Market Jong Belegen Gouda",
+    "name": "Gouda - Jong Belegen - Enschede Farmers Market",
+    "type": "Gouda",
+    "variant": "Jong Belegen",
+    "brand": "Enschede Farmers Market",
     "subtitle": "Netherlands",
-    "score": 8,
-    "comment": "Bought at the farmers market in Enschede. 'Jong belegen' is the Dutch grade for a young cheese, roughly two to three months old, so it is soft and sliceable but already has taste.",
+    "score": 8.1,
+    "comment": "Bought at the farmers market in Enschede. 'Jong belegen' is the second youngest Dutch grade, around 2 to 3 months, so it is soft and sliceable but already has some taste.",
     "ratings": {
       "hard": 5,
       "smooth": 7.5,
@@ -1348,6 +1547,7 @@
     },
     "tags": [
       "Semi-hard cheese",
+      "Enschede Farmers Market",
       "Gouda",
       "Cow's milk",
       "Farmers market",
@@ -1355,6 +1555,7 @@
       "Aged 8-10 weeks",
       "Netherlands"
     ],
+    "aged": 2,
     "guide": {
       "vibe": "Gouda is a style rather than one fixed cheese, and its flavour changes with age. 'Jong belegen' is the second youngest Dutch grade.",
       "do": [
@@ -1364,13 +1565,17 @@
       "tips": [
         "Compare with the aged Goudas on this list (Old Amsterdam, Prima Donna, the black Gouda) to taste what months of ageing do."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Frico Gouda mittelalt",
+    "name": "Gouda - Mittelalt - Frico",
+    "type": "Gouda",
+    "variant": "Mittelalt",
+    "brand": "Frico",
     "subtitle": "Netherlands",
     "score": 7.5,
-    "comment": "A very ideal soft, kaşar-like cheese. 'Mittelalt' means medium-aged. Ay gave it an 8.",
+    "comment": "A very ideal soft, kaşar-like cheese. 'Mittelalt' is German for medium-aged, and as a Gouda Holland g.g.A. it has 51% fat in dry matter. The ripening time depends on who you ask: Frico's English site says 8 to 12 weeks for its mature cheese, German guides say 2 to 6 months.",
     "ratings": {
       "hard": 5.5,
       "smooth": 7,
@@ -1391,7 +1596,7 @@
       "Netherlands"
     ],
     "guide": {
-      "vibe": "Frico is a Dutch brand of FrieslandCampina. The first Frico cheese dates to 1898, and the name is formed from the first syllables of 'Friesian' and 'Cooperation'. The brand is sold in more than 90 countries.",
+      "vibe": "Frico is a Dutch brand of FrieslandCampina. The company behind it, the Friesche Coöperatieve Zuivel-Export Vereeniging, dates to 1898 (I could not find a source for where the name 'Frico' comes from). The brand is sold in more than 90 countries.",
       "do": [
         "'Mittelalt' is German for medium-aged. The label reads Gouda Holland g.g.A. (an EU protected name) with 51% fat in dry matter.",
         "Dutch Gouda age grades (one guide): jong about 4 weeks, jong belegen 8 to 10 weeks, belegen 16 to 18 weeks, extra belegen 7 to 8 months, oud 10 to 12 months, overjarig 18 months and more."
@@ -1399,12 +1604,16 @@
       "tips": [
         "REWE calls it an all-rounder; I could not find the exact ripening time of this product."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Bauer Burgkäse",
-    "score": 7.5,
-    "comment": "Good for sandwiches: aromatic, soft and with a slight sourness. Ay gave it a 7.5 as well.",
+    "name": "Schnittkäse - Burgkäse - Bauer",
+    "type": "Schnittkäse",
+    "variant": "Burgkäse",
+    "brand": "Bauer",
+    "score": 7.4,
+    "comment": "Good for sandwiches: aromatic, soft, with a slight sourness. Bauer is a private dairy from Wasserburg am Inn in Bavaria.",
     "ratings": {
       "hard": 4.5,
       "smooth": 7,
@@ -1415,16 +1624,22 @@
     },
     "tags": [
       "Semi-soft cheese",
+      "Bauer",
       "Sandwich cheese",
       "Slightly sour",
-      "Aromatic"
-    ]
+      "Aromatic",
+      "Germany"
+    ],
+    "subtitle": "Germany",
+    "price": 1
   },
   {
-    "name": "Milram Gouda",
+    "name": "Gouda - Milram",
+    "type": "Gouda",
+    "brand": "Milram",
     "subtitle": "Germany",
-    "score": 7.5,
-    "comment": "Again an ideal soft and tasty Gouda. Milram is a brand of the German dairy group DMK. Ay gave it an 8.",
+    "score": 7.7,
+    "comment": "Again an ideal soft and tasty Gouda. Milram is the brand of the German dairy group DMK.",
     "ratings": {
       "hard": 5,
       "smooth": 7.5,
@@ -1450,12 +1665,15 @@
       "tips": [
         "Compare with Milram Benjamin, Burlander and Müritzer, also on this list."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Bonbel Butterkäse",
-    "score": 7.5,
-    "comment": "An ideal kaşar-style cheese: lightly aromatic, buttery, almost without smell and tasty. Ay loved it as well (8).",
+    "name": "Butterkäse - Bonbel",
+    "type": "Butterkäse",
+    "brand": "Bonbel",
+    "score": 7.6,
+    "comment": "An ideal kaşar-style cheese: lightly aromatic, buttery, almost no smell, and tasty. Bel was founded in 1865 by Jules Bel in Orgelet, and Bonbel came out in 1938 or 1947 (sources disagree). Butterkäse only ripens about 3 to 4 weeks, which is why it is so mild.",
     "ratings": {
       "hard": 3.5,
       "smooth": 8.5,
@@ -1466,13 +1684,15 @@
     },
     "tags": [
       "Semi-soft cheese",
+      "Bonbel",
       "Butterkäse",
       "Cow's milk",
       "Bel",
       "Buttery",
       "No smell",
       "Kaşar-like",
-      "Everyday"
+      "Everyday",
+      "France"
     ],
     "guide": {
       "vibe": "Bonbel is a brand of the Bel Group (founded 1865 by Jules Bel in Orgelet). Bel introduced it as a pressed cheese in 1938 or 1947 (sources differ), and the name plays on the French word for good ('bon'). Butterkäse is a German semi-soft cow's milk cheese, mild and buttery. Your pack calls it Butterkäse; I did not find a Bel page confirming the style.",
@@ -1482,13 +1702,18 @@
       "tips": [
         "Compare with Ammerländer and Kaufland Butterkäse on this list."
       ]
-    }
+    },
+    "subtitle": "France",
+    "price": 2
   },
   {
-    "name": "Milram Benjamin",
+    "name": "Schnittkäse - Benjamin - Milram",
+    "type": "Schnittkäse",
+    "variant": "Benjamin",
+    "brand": "Milram",
     "subtitle": "Germany",
-    "score": 6.5,
-    "comment": "Good price, good taste, good texture, and it never lets you down. Ay liked it more (7.5).",
+    "score": 6.6,
+    "comment": "Good price, good taste, good texture, never lets you down. It is a Gouda from Milram, which also sells it in slices.",
     "ratings": {
       "hard": 5,
       "smooth": 7,
@@ -1512,12 +1737,14 @@
       "tips": [
         "DMK is the German dairy group behind Milram, with a large cheese business."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Der Hirte von Spanien",
+    "name": "Schnittkäse - Der Hirte von Spanien",
+    "type": "Schnittkäse",
     "subtitle": "Spain",
-    "score": 7.5,
+    "score": 7.3,
     "comment": "Marginal, but light, easy to eat daily and pleasant.",
     "ratings": {
       "hard": 4.5,
@@ -1531,13 +1758,17 @@
       "Everyday",
       "Light",
       "Spain"
-    ]
+    ],
+    "price": 2,
+    "brand": "Der Hirte von Spanien"
   },
   {
-    "name": "Ammerländer Butterkäse",
+    "name": "Butterkäse - Ammerländer",
+    "type": "Butterkäse",
+    "brand": "Ammerländer",
     "subtitle": "Lower Saxony, Germany",
-    "score": 6.5,
-    "comment": "Light and not bad, fine for daily eating. Ammerländer cheeses come from the Ammerland region in Lower Saxony. Ay gave it a 7.",
+    "score": 6.4,
+    "comment": "Light and not bad, fine for daily eating. Made by Molkerei Ammerland in Lower Saxony, founded in 1885; the Ammerländer name only exists since 2001. 45% fat in dry matter.",
     "ratings": {
       "hard": 4,
       "smooth": 8,
@@ -1548,6 +1779,7 @@
     },
     "tags": [
       "Semi-soft cheese",
+      "Ammerländer",
       "Butterkäse",
       "Cow's milk",
       "Molkerei Ammerland",
@@ -1563,13 +1795,16 @@
       "tips": [
         "Compare with Bonbel Butterkäse on this list."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Raschera DOP (Carrefour Italia)",
+    "name": "Raschera DOP - Carrefour Italia",
+    "type": "Raschera DOP",
+    "brand": "Carrefour Italia",
     "subtitle": "Piedmont, Italy",
-    "score": 7.5,
-    "comment": "Tastes a bit more aromatic than the provolone and works as a breakfast cheese. Raschera is a DOP cheese from the Cuneo area of Piedmont, made from cow's milk (sheep and goat milk may be added), and the DOP rules ask for at least 60 days of ageing for raw milk. Ay gave it a 6.5.",
+    "score": 7.1,
+    "comment": "Tastes a bit more aromatic than the provolone and works as a breakfast cheese. Raschera is a DOP cheese from the Cuneo area in Piedmont, often square, made from cow's milk (a little sheep's or goat's milk is allowed).",
     "ratings": {
       "hard": 5,
       "smooth": 6.5,
@@ -1580,6 +1815,7 @@
     },
     "tags": [
       "Semi-hard cheese",
+      "Carrefour Italia",
       "Raschera",
       "Cow's milk",
       "DOP",
@@ -1596,13 +1832,17 @@
       "tips": [
         "Compare with the provolone: same supermarket, similar mild and aromatic profile."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Provolone Piccante (Carrefour Italia)",
+    "name": "Provolone - Piccante - Carrefour Italia",
+    "type": "Provolone",
+    "variant": "Piccante",
+    "brand": "Carrefour Italia",
     "subtitle": "Italy",
-    "score": 7,
-    "comment": "Despite the 'piccante' on the label it is very light, basically just a new kaşar. Ay gave it a 6.5.",
+    "score": 6.7,
+    "comment": "Despite 'piccante' on the label it is very light, basically just a new kaşar. The sweet 'dolce' provolone uses calf rennet and ages only 1 to 3 months, the piccante is meant to be longer and sharper.",
     "ratings": {
       "hard": 5.5,
       "smooth": 6,
@@ -1613,6 +1853,7 @@
     },
     "tags": [
       "Semi-hard cheese",
+      "Carrefour Italia",
       "Provolone",
       "Cow's milk",
       "Piccante",
@@ -1629,13 +1870,17 @@
       "tips": [
         "You found it very light despite the name. That matches a product at the young end of the range (my inference)."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Leerdammer Délicrème",
+    "name": "Maasdammer - Délicrème - Leerdammer",
+    "type": "Maasdammer",
+    "variant": "Délicrème",
+    "brand": "Leerdammer",
     "subtitle": "Netherlands",
-    "score": 6.5,
-    "comment": "An aromatic Dutch cheese that is nice to eat. Ay gave it a 6.5 as well.",
+    "score": 6.3,
+    "comment": "An aromatic Dutch cheese that is nice to eat. Leerdammer is a trademark of Bel, named after the town of Leerdam, and the style was introduced in 1984.",
     "ratings": {
       "hard": 4.5,
       "smooth": 8,
@@ -1654,7 +1899,7 @@
       "Netherlands"
     ],
     "guide": {
-      "vibe": "Leerdammer is made exclusively by the Bel Group, and the name is a registered trade mark. It was designed as an Emmental-style cheese with a mild, slightly sweet, nutty flavour, and is named after the town of Leerdam. Wikipedia dates the launch to 1977; another source says 1984.",
+      "vibe": "Leerdammer is a trade mark of Bel (cheeses of the same style by other makers are sold as Maasdam). It was designed as an Emmental-style cheese with a mild, slightly sweet, nutty flavour, and is named after the town of Leerdam. The sources I found date the style to 1984 (introduced by the Baars company); I found nothing for 1977.",
       "do": [
         "The holes come from bacteria that make carbon dioxide as the cheese ripens. Generic versions are sold as Maasdam.",
         "I found nothing specific about the Délicrème variant."
@@ -1662,13 +1907,17 @@
       "tips": [
         "Compare with the Maasdam in the propionic list."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Milram Burlander",
+    "name": "Schnittkäse - Burlander - Milram",
+    "type": "Schnittkäse",
+    "variant": "Burlander",
+    "brand": "Milram",
     "subtitle": "Germany",
     "score": 6,
-    "comment": "Light and aromatic and it melts in the mouth, but there is nothing special about it. DMK makes it from pasteurised cow's milk, and its flavour is described as mildly spicy and slightly nutty. Ay gave it a 6.5.",
+    "comment": "Light and aromatic and it melts in the mouth, nothing special though. DMK makes it from pasteurised cow's milk and says the Burlander has been on the market for over 20 years.",
     "ratings": {
       "hard": 4.5,
       "smooth": 8,
@@ -1693,13 +1942,17 @@
       "do": [
         "A 'herzhaft-würzig' (hearty-spicy) Burlander won a Gold award in a trade report."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Alibey Kars Yeni Kaşar",
+    "name": "Kaşar - Yeni (Kars) - Alibey",
+    "type": "Kaşar",
+    "variant": "Yeni (Kars)",
+    "brand": "Alibey",
     "subtitle": "Kars, Turkey",
-    "score": 6,
-    "comment": "Just a plain breakfast kaşar. Kars is known in Turkey for its kaşar and gravyer cheeses.",
+    "score": 6.6,
+    "comment": "Just a plain breakfast kaşar. Kars kaşarı has had geographical protection in Turkey since 2015. The traditional version spends about a month pre-ripening in high-altitude rooms, and only counts as 'eski' (old) after 3 months.",
     "ratings": {
       "hard": 5,
       "smooth": 6,
@@ -1724,13 +1977,16 @@
       "tips": [
         "Compare with the Kars gravyer in the propionic list."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Kärntner Rahmkäse",
+    "name": "Rahmkäse - Kärntner",
+    "type": "Rahmkäse",
+    "variant": "Kärntner",
     "subtitle": "Carinthia, Austria",
-    "score": 6,
-    "comment": "Too sticky in texture and the rind smells strongly. The taste is aromatic and good, but overall just meh.",
+    "score": 5.9,
+    "comment": "Too sticky in texture and the rind smells strongly. The taste is aromatic and good, but overall just meh. I can not tell which Carinthian Rahmkäse it was; the Kärntnermilch one is a Tilsiter-style cheese.",
     "ratings": {
       "hard": 3.5,
       "smooth": 5.5,
@@ -1751,13 +2007,16 @@
       "tips": [
         "I cannot tell which cheese you had."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Kaufland Butterkäse",
+    "name": "Butterkäse - Kaufland",
+    "type": "Butterkäse",
+    "brand": "Kaufland",
     "subtitle": "Germany",
-    "score": 6,
-    "comment": "Like the Milram, but less aromatic. Okay. Ay gave it a 6 too.",
+    "score": 5.8,
+    "comment": "Like the Milram but less aromatic. Okay. Butterkäse usually ripens only 3 to 4 weeks and gets a thin golden rind.",
     "ratings": {
       "hard": 3.5,
       "smooth": 8,
@@ -1780,13 +2039,16 @@
       "tips": [
         "Compare with Bonbel and Ammerländer."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Ja! Gouda",
+    "name": "Gouda - Ja!",
+    "type": "Gouda",
+    "brand": "Ja!",
     "subtitle": "Germany",
-    "score": 5.5,
-    "comment": "Perfectly okay as a supermarket kaşar substitute. Ja! is Rewe's budget brand. Ay gave it a 5.5 too.",
+    "score": 5.4,
+    "comment": "Perfectly okay as a supermarket kaşar substitute. Ja! is Rewe's budget brand.",
     "ratings": {
       "hard": 5,
       "smooth": 6.5,
@@ -1797,6 +2059,7 @@
     },
     "tags": [
       "Semi-hard cheese",
+      "Ja!",
       "Gouda",
       "Cow's milk",
       "Supermarket brand",
@@ -1808,13 +2071,17 @@
       "do": [
         "Dutch Gouda age grades (one guide): jong about 4 weeks, jong belegen 8 to 10 weeks, belegen 16 to 18 weeks, extra belegen 7 to 8 months, oud 10 to 12 months, overjarig 18 months and more."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Kerrygold Irish Cheddar",
+    "name": "Cheddar - Irish - Kerrygold",
+    "type": "Cheddar",
+    "variant": "Irish",
+    "brand": "Kerrygold",
     "subtitle": "Ireland",
     "score": 4.5,
-    "comment": "Meh. Ay gave it a 4.5 as well.",
+    "comment": "Meh. Kerrygold's cheddars vary a lot: the standard one is aged 3 to 6 months, the Mature over 12 months and the Reserve about 2 years (US shops), so check which one you had.",
     "ratings": {
       "hard": 6,
       "smooth": 5,
@@ -1839,13 +2106,17 @@
       "tips": [
         "The crunchy specks in aged cheddar are usually calcium lactate crystals."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Milram Müritzer",
+    "name": "Halbhartkäse - Müritzer - Milram",
+    "type": "Halbhartkäse",
+    "variant": "Müritzer",
+    "brand": "Milram",
     "subtitle": "Mecklenburg, Germany",
-    "score": 6,
-    "comment": "An average cheese that Ay did not like at all (4). Milram's Müritzer is ripened in Waren an der Müritz.",
+    "score": 5.6,
+    "comment": "An average cheese. Milram's Müritzer is ripened in Waren an der Müritz in Mecklenburg.",
     "ratings": {
       "hard": 5,
       "smooth": 6.5,
@@ -1865,11 +2136,15 @@
     ],
     "guide": {
       "vibe": "A DMK (Milram) cheese: Müritzer is ripened in Waren an der Müritz in Mecklenburg. The 'herzhaft' variant is aged longer than the traditional one and won a Bronze award in a trade report."
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Lidl Red Gouda",
-    "score": 5,
+    "name": "Gouda - Red - Lidl",
+    "type": "Gouda",
+    "variant": "Red",
+    "brand": "Lidl",
+    "score": 4.5,
     "comment": "The red Lidl Gouda, a plain supermarket Gouda.",
     "ratings": {
       "hard": 5,
@@ -1890,12 +2165,17 @@
       "do": [
         "Dutch Gouda age grades (one guide): jong about 4 weeks, jong belegen 8 to 10 weeks, belegen 16 to 18 weeks, extra belegen 7 to 8 months, oud 10 to 12 months, overjarig 18 months and more."
       ]
-    }
+    },
+    "price": 1,
+    "subtitle": "Germany"
   },
   {
-    "name": "Slanke Anke",
+    "name": "Gouda - Slanke Anke - Vandersterre",
+    "type": "Gouda",
+    "variant": "Slanke Anke",
+    "brand": "Vandersterre",
     "score": 4.5,
-    "comment": "A random, forgettable cheese. Ay gave it a 3.5.",
+    "comment": "A random, forgettable cheese, incredibly dry.",
     "ratings": {
       "hard": 5,
       "smooth": 5.5,
@@ -1906,11 +2186,16 @@
     },
     "tags": [
       "Semi-soft cheese",
-      "Forgettable"
-    ]
+      "Forgettable",
+      "Netherlands"
+    ],
+    "subtitle": "Netherlands",
+    "price": 2
   },
   {
-    "name": "Lidl Gouda (other)",
+    "name": "Gouda - Lidl",
+    "type": "Gouda",
+    "brand": "Lidl",
     "score": 4.5,
     "comment": "The other Lidl Gouda, a bit weaker than the red one.",
     "ratings": {
@@ -1932,13 +2217,17 @@
       "do": [
         "Dutch Gouda age grades (one guide): jong about 4 weeks, jong belegen 8 to 10 weeks, belegen 16 to 18 weeks, extra belegen 7 to 8 months, oud 10 to 12 months, overjarig 18 months and more."
       ]
-    }
+    },
+    "subtitle": "Germany",
+    "price": 1
   },
   {
-    "name": "Saint-André",
+    "name": "Triple crème - Saint-André",
+    "type": "Triple crème",
+    "brand": "Saint-André",
     "subtitle": "France",
-    "score": 7.5,
-    "comment": "Buttery, and one of the rare 'white cheeses' (Weißkäse) that I find good. A French triple-cream cheese with a soft, bloomy white rind, usually quoted at around 75% fat in dry matter.",
+    "score": 7.3,
+    "comment": "Buttery, and one of the rare 'white cheeses' (Weißkäse) that I find good. Triple cream means about 75% fat in dry matter, with a soft white bloomy rind, and it only ripens for around 30 days.",
     "ratings": {
       "hard": 1.5,
       "smooth": 9.5,
@@ -1948,6 +2237,7 @@
     },
     "tags": [
       "Soft cheese",
+      "Saint-André",
       "Triple cream",
       "Cow's milk",
       "Bloomy rind",
@@ -1956,20 +2246,22 @@
       "France"
     ],
     "guide": {
-      "vibe": "A triple-cream cow's milk cheese with a bloomy white rind, in a 200 g cylinder. The fat is about 75% (in dry matter, most likely). It was developed and first made by the industrial Soulié dairy in Aveyron, and a US retailer names Savencia as manufacturer.",
+      "vibe": "A triple-cream cow's milk cheese with a bloomy white rind, in a 200 g cylinder. The fat is about 75% (in dry matter, most likely). Wikipedia says it was developed by the industrial Soulié dairy in Aveyron, but that claim is unsourced there and I could not confirm it. A US distributor names Savencia as the owner of the brand.",
       "do": [
         "Made from pasteurised cow's milk and cream. The ripening is short; sources give about 30 days or 4 to 6 weeks (Wikipedia is tagged 'citation needed' here)."
       ],
       "tips": [
         "The white rind (Penicillium candidum or camemberti) is edible; whether to eat it is a matter of taste. Ammonia or bitter smells, or green, black or pink mould, mean it is too old."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Maasdam Schnittkäse",
+    "name": "Maasdam - Leerdammer",
+    "type": "Maasdam",
     "subtitle": "Netherlands",
-    "score": 7,
-    "comment": "A light aftertaste, but high quality with an elite gourmet feel. Maasdam is the Dutch answer to Swiss cheese, with the typical big holes made by propionic bacteria. Ay gave it a 6.5.",
+    "score": 6.6,
+    "comment": "A light aftertaste, but high quality with an elite gourmet feel. Maasdam is the Dutch answer to Swiss cheese, with the big holes made by propionic bacteria. It dates from 1984 (some sources say the early 1990s) and was meant as a cheaper alternative to Swiss cheese.",
     "ratings": {
       "hard": 5,
       "smooth": 8,
@@ -1995,13 +2287,17 @@
       "tips": [
         "Leerdammer is the branded version of the same style."
       ]
-    }
+    },
+    "price": 1,
+    "brand": "Leerdammer"
   },
   {
-    "name": "Fol Epi",
+    "name": "Emmental français - Fol Epi",
+    "type": "Emmental français",
+    "brand": "Fol Epi",
     "subtitle": "France",
-    "score": 5.5,
-    "comment": "Slightly jelly-like, a texture I do not like much, but the taste is okay. Ay liked it (7.5). Fol Epi is made by Fromageries Perreault in the Pays de la Loire (Savencia), is often called a French Emmental and is softer and sweeter than the Swiss original.",
+    "score": 5.8,
+    "comment": "Slightly jelly-like, a texture I do not like much, but the taste is okay. Fol Epi is made by Fromageries Perreault in the Pays de la Loire (Savencia) and is softer and sweeter than Swiss Emmental.",
     "ratings": {
       "hard": 4,
       "smooth": 6,
@@ -2012,6 +2308,7 @@
     },
     "tags": [
       "Propionic cheese",
+      "Fol Epi",
       "Emmental-style",
       "Cow's milk",
       "Perreault",
@@ -2021,6 +2318,7 @@
       "Jelly-like texture",
       "France"
     ],
+    "aged": 1.6,
     "guide": {
       "vibe": "A French cheese often called French Emmental, but softer and more flexible than Emmental and sweeter and less bitter than Swiss-style cheeses. It is made by Fromageries Perreault in the Pays de la Loire and belongs to Savencia.",
       "do": [
@@ -2029,13 +2327,16 @@
       "tips": [
         "The jelly-like texture you dislike matches the 'soft and flexible' description. The spicier 'Caractère' is a separate variety."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Milram Emmentaler",
+    "name": "Emmentaler - Milram",
+    "type": "Emmentaler",
+    "brand": "Milram",
     "subtitle": "Germany",
-    "score": 5,
-    "comment": "The style and texture are okay, but it tastes like an empty Swiss cheese. Ay was nicer to it (6.5).",
+    "score": 4.9,
+    "comment": "The style and texture are okay, but it tastes like an empty Swiss cheese. The holes come from bacteria that make CO2, and Swiss research found that tiny hay particles in the milk decide where the holes form.",
     "ratings": {
       "hard": 5.5,
       "smooth": 6,
@@ -2063,13 +2364,17 @@
       "tips": [
         "The 'empty' taste you note is common for the mass-market version of this style."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Edeka Unser Löwentaler",
+    "name": "Emmentaler-Art - Löwentaler - Edeka",
+    "type": "Emmentaler-Art",
+    "variant": "Löwentaler",
+    "brand": "Edeka",
     "subtitle": "Germany",
-    "score": 5,
-    "comment": "Like Emmentaler, with slightly better texture, but it still feels empty. Ay gave it a 7.",
+    "score": 4.8,
+    "comment": "Like Emmentaler, with slightly better texture, but it still feels empty. An Edeka Südwest press release names Käserei Bauhofer in Bodnegg as one of the dairies making Löwentaler.",
     "ratings": {
       "hard": 5.5,
       "smooth": 6.5,
@@ -2090,13 +2395,16 @@
     ],
     "guide": {
       "vibe": "A regional Edeka product. A 2025 Edeka Südwest press release names Käserei Bauhofer in Bodnegg as one of the dairies that make Löwentaler. I could not confirm whether it is classed as an Emmentaler."
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Chaumes",
+    "name": "Fromage à croûte lavée - Chaumes",
+    "type": "Fromage à croûte lavée",
+    "brand": "Chaumes",
     "subtitle": "France",
     "score": 4.5,
-    "comment": "Cheap plastic feeling to me. Ay gave it a 6. Chaumes is a washed-rind cheese from south-west France with a tangerine-orange rind.",
+    "comment": "Cheap plastic feeling to me. Chaumes has a tangerine-orange rind from the washing during ripening, and is made in Saint-Antoine-de-Breuilh in the Périgord, apparently only since 1971.",
     "ratings": {
       "hard": 3,
       "smooth": 6,
@@ -2120,15 +2428,19 @@
         "The orange colour and the stronger smell come from washing the rind during ripening."
       ],
       "tips": [
-        "Sources disagree on the exact region (Dordogne or Périgord). Savencia's Saint Albray page lists the 'Fromageries des Chaumes' as brand owner."
+        "Wikipedia and a distributor sheet place the dairy in Saint-Antoine-de-Breuilh in the Périgord (Dordogne); one source says it has been made only since 1971. Savencia's Saint Albray page lists the 'Fromageries des Chaumes' as brand owner."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Edeka Allgäuer Emmentaler",
+    "name": "Emmentaler - Allgäuer - Edeka",
+    "type": "Emmentaler",
+    "variant": "Allgäuer",
+    "brand": "Edeka",
     "subtitle": "Allgäu, Germany",
-    "score": 4.5,
-    "comment": "Like a Gruyère, but a weaker one. Ay gave it a 4.",
+    "score": 4.3,
+    "comment": "Like a Gruyère, but a weaker one. German cheese law gives Allgäuer Emmentaler at least 3 months of ripening, with at least 4 weeks of that in a warm cellar at 20 °C or more.",
     "ratings": {
       "hard": 6,
       "smooth": 5.5,
@@ -2147,6 +2459,8 @@
       "Allgäu",
       "Germany"
     ],
+    "aged": 3,
+    "aged_min": true,
     "guide": {
       "vibe": "A Swiss-type cheese from the Allgäu. Swiss-type cheeses get their holes from propionic acid bacteria that release carbon dioxide while the wheels sit in a warm room.",
       "do": [
@@ -2155,13 +2469,17 @@
       "tips": [
         "You compared it to a weaker Gruyère; the two are both alpine cooked-curd cheeses."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Alibey Kars Gravyer",
+    "name": "Gravyer - Kars - Alibey",
+    "type": "Gravyer",
+    "variant": "Kars",
+    "brand": "Alibey",
     "subtitle": "Kars, Turkey",
-    "score": 4.5,
-    "comment": "A very dry cheese and not for me. It tastes strongly of plain milk and also smells. Kars is known in Turkey for its gravyer.",
+    "score": 4.6,
+    "comment": "A very dry cheese and not for me. Tastes strongly of plain milk and smells too. Kars gravyer only got its geographical protection in September 2024, and the rules describe a porous cheese ripened 6 to 12 months.",
     "ratings": {
       "hard": 7,
       "smooth": 3,
@@ -2179,6 +2497,8 @@
       "Alibey",
       "Turkey"
     ],
+    "aged": 6,
+    "aged_min": true,
     "guide": {
       "vibe": "Kars gravyeri got its geographical indication in September 2024. The registration describes a porous cheese ripened 6 to 12 months with a strong aroma.",
       "do": [
@@ -2187,13 +2507,16 @@
       "tips": [
         "A very dry result fits the long ripening (my inference)."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Jumbo Emmentaler",
+    "name": "Emmental - Jumbo",
+    "type": "Emmental",
+    "brand": "Jumbo",
     "subtitle": "Netherlands",
-    "score": 4,
-    "comment": "A basic supermarket Emmentaler with little to say for itself.",
+    "score": 3.6,
+    "comment": "A basic supermarket Emmentaler with little to say for itself. The holes come from bacteria that make CO2 in a warm room at 20 to 24 °C.",
     "ratings": {
       "hard": 5.5,
       "smooth": 5.5,
@@ -2212,13 +2535,17 @@
     ],
     "guide": {
       "vibe": "Emmentaler is a Swiss-type cheese whose holes come from propionic acid bacteria releasing carbon dioxide in a warm ripening room (about 20 to 24 °C)."
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Jumbo Saint-Paulin Brie",
+    "name": "Brie - Saint-Paulin - Jumbo",
+    "type": "Brie",
+    "variant": "Saint-Paulin",
+    "brand": "Jumbo",
     "subtitle": "Netherlands",
-    "score": 3.5,
-    "comment": "A meh Brie. I generally do not like the rind of Brie, and the inside was fine but nothing more.",
+    "score": 3.1,
+    "comment": "A meh Brie. I generally do not like the rind of Brie and the inside was fine, nothing more. Saint-Paulin is actually a different cheese, a washed-rind Port-du-Salut style and not a white-rind Brie, so I can not say what exactly Jumbo sold.",
     "ratings": {
       "hard": 2.5,
       "smooth": 7,
@@ -2243,13 +2570,16 @@
       "tips": [
         "The Brie rind is edible. Some people scrape it off, and that is fine."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Saint Albray",
+    "name": "Fromage à croûte lavée - Saint Albray",
+    "type": "Fromage à croûte lavée",
+    "brand": "Saint Albray",
     "subtitle": "France",
-    "score": 3.5,
-    "comment": "Again a meh Brie-like cheese for me. Strictly speaking it is a washed-rind cheese in the shape of a flower, not a Brie.",
+    "score": 3.4,
+    "comment": "Again a meh Brie-like cheese for me. It is not a Brie but a flower-shaped washed-rind cheese from the Pyrenean foothills (Béarn), made by Savencia for over 40 years.",
     "ratings": {
       "hard": 2.5,
       "smooth": 7.5,
@@ -2259,6 +2589,7 @@
     },
     "tags": [
       "Semi-soft cheese",
+      "Saint Albray",
       "Washed rind",
       "Cow's milk",
       "Flower shape",
@@ -2274,13 +2605,16 @@
       "tips": [
         "It is not a Brie, which explains why it does not taste like one."
       ]
-    }
+    },
+    "price": 1
   },
   {
-    "name": "Swiss Brie (name forgotten)",
+    "name": "Brie - Swiss",
+    "type": "Brie",
+    "variant": "Swiss",
     "subtitle": "Switzerland",
-    "score": 3.5,
-    "comment": "I forgot the name, but again a meh Brie. The inside is okay, but the rind is really bad. I can never like the rind of a Brie, and it is the same with Camembert.",
+    "score": 3.4,
+    "comment": "I forgot the name, but again a meh Brie. The inside is okay, the rind is really bad. I can never like the rind of Brie, same with Camembert. The white rind is Penicillium candidum, and it is edible.",
     "ratings": {
       "hard": 2.5,
       "smooth": 7,
@@ -2301,10 +2635,13 @@
       "tips": [
         "Bitter or ammonia smells, or other colours of mould (green, black, pink, orange), mean the cheese is too old."
       ]
-    }
+    },
+    "price": 3
   },
   {
-    "name": "Enschede Farmers Market Goat Cheese",
+    "name": "Goat Cheese - Enschede Farmers Market",
+    "type": "Goat Cheese",
+    "brand": "Enschede Farmers Market",
     "subtitle": "Netherlands",
     "score": 8.5,
     "comment": "Bought at the farmers market in Enschede, and a really good goat cheese.",
@@ -2317,16 +2654,19 @@
     },
     "tags": [
       "Semi-soft cheese",
+      "Enschede Farmers Market",
       "Goat's milk",
       "Farmers market",
       "Netherlands"
-    ]
+    ],
+    "price": 3
   },
   {
     "name": "Grana Padano",
+    "type": "Grana Padano",
     "subtitle": "Northern Italy",
-    "score": 8,
-    "comment": "Heavy and nutty like Parmesan, and really good in cooking. A DOP cheese made from partly skimmed raw cow's milk and aged at least 9 months. Ay gave it a 7.",
+    "score": 7.9,
+    "comment": "Heavy and nutty like Parmesan, and really good in cooking. Raw, partly skimmed cow's milk, DOP, at least 9 months, made across five regions of northern Italy.",
     "ratings": {
       "hard": 9.5,
       "smooth": 3,
@@ -2347,6 +2687,8 @@
       "Grating",
       "Italy"
     ],
+    "aged": 9,
+    "aged_min": true,
     "guide": {
       "vibe": "A DOP hard cheese from northern Italy, made from raw cow's milk that is partly skimmed by natural creaming. It matures at least 9 months and is made across five regions of northern Italy.",
       "do": [
@@ -2355,13 +2697,15 @@
       "tips": [
         "Compare with Parmigiano Reggiano: same family, 12 months minimum and a narrower production area."
       ]
-    }
+    },
+    "price": 3
   },
   {
     "name": "Parmigiano Reggiano",
+    "type": "Parmigiano Reggiano",
     "subtitle": "Emilia-Romagna, Italy",
-    "score": 8,
-    "comment": "A very nice nutty, high-quality aroma. A DOP cheese made from partly skimmed raw cow's milk and aged at least 12 months, and often much longer. Ay gave it a 7.",
+    "score": 8.1,
+    "comment": "A very nice nutty, high-quality aroma. One wheel takes roughly 550 to 600 litres of milk and sits in brine for 20 to 25 days, and salt is the only additive allowed. At least 12 months, often much longer.",
     "ratings": {
       "hard": 10,
       "smooth": 3,
@@ -2383,6 +2727,8 @@
       "Emilia-Romagna",
       "Italy"
     ],
+    "aged": 12,
+    "aged_min": true,
     "guide": {
       "vibe": "A DOP hard cheese from Emilia-Romagna, made from raw cow's milk that is partly skimmed by natural creaming, aged at least 12 months. Wikipedia lists Vecchio at 18 to 24 and Stravecchio at 24 to 36 months, and the Consorzio says ageing can run to 48 months.",
       "do": [
@@ -2391,13 +2737,15 @@
       "tips": [
         "Compare with Grana Padano and the 30 month Comté."
       ]
-    }
+    },
+    "price": 3
   },
   {
     "name": "Manchego",
+    "type": "Manchego",
     "subtitle": "La Mancha, Spain",
-    "score": 7,
-    "comment": "Marginal, but the texture is nice. It reminds me of tulum while having the texture of kaşar. Manchego is a sheep's milk cheese from La Mancha.",
+    "score": 7.2,
+    "comment": "Marginal, but the texture is nice. It reminds me of tulum with the texture of kaşar. The zig-zag pattern on the rind comes from the traditional esparto grass moulds, and Manchego PDO is sheep's milk, cured 30 to 60 days at minimum and 2 years at most.",
     "ratings": {
       "hard": 6.5,
       "smooth": 5.5,
@@ -2423,13 +2771,17 @@
       "tips": [
         "Which age this one was is not stated here."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Edeka Bio Unser Mild",
+    "name": "Halbhartkäse - Bio Unser Mild - Edeka",
+    "type": "Halbhartkäse",
+    "variant": "Bio Unser Mild",
+    "brand": "Edeka",
     "subtitle": "Germany",
-    "score": 5.5,
-    "comment": "A kaşar texture with a tulum-like taste. Ay liked it more (6.5).",
+    "score": 5.7,
+    "comment": "A kaşar texture with a tulum-like taste.",
     "ratings": {
       "hard": 5,
       "smooth": 6,
@@ -2446,13 +2798,16 @@
       "Kaşar-like texture",
       "Tulum-like taste",
       "Germany"
-    ]
+    ],
+    "price": 1
   },
   {
-    "name": "İzmir Tulum",
+    "name": "Tulum - İzmir",
+    "type": "Tulum",
+    "variant": "İzmir",
     "subtitle": "İzmir, Turkey",
-    "score": 5,
-    "comment": "The aroma is too heavy for me and the texture is meh. It feels like a quality cheese, but not for me. Tulum is named after the animal-skin bag it is traditionally ripened in.",
+    "score": 4.5,
+    "comment": "The aroma is too heavy for me and the texture is meh. It feels like a quality cheese, just not for me. Tulum is named after the animal-skin bag it was traditionally ripened in, and İzmir tulum got its protection in January 2022, with at least 4 months of ripening.",
     "ratings": {
       "hard": 4.5,
       "smooth": 4.5,
@@ -2470,6 +2825,8 @@
       "İzmir",
       "Turkey"
     ],
+    "aged": 4,
+    "aged_min": true,
     "guide": {
       "vibe": "İzmir tulum peyniri received its geographical indication in January 2022. The registration covers a cheese made with sheep milk, up to 25% goat milk and 25% cow milk, ripened at least 4 months, in İzmir, Aydın, Manisa and Balıkesir.",
       "do": [
@@ -2478,13 +2835,15 @@
       "tips": [
         "Bergama tulum is a separate protected cheese."
       ]
-    }
+    },
+    "price": 1
   },
   {
     "name": "Limburger",
+    "type": "Limburger",
     "subtitle": "Germany",
-    "score": 5,
-    "comment": "The texture is okay to meh and the taste is meh. A soft, smear-ripened cheese known for its strong smell. Ay gave it a 5 too.",
+    "score": 4.6,
+    "comment": "The texture is okay to meh and the taste is meh. It is known for its smell, which comes from Brevibacterium linens on the rind, the same kind of bacterium found on human skin.",
     "ratings": {
       "hard": 2.5,
       "smooth": 6.5,
@@ -2503,19 +2862,23 @@
       "Germany"
     ],
     "guide": {
-      "vibe": "A soft, smear-ripened cheese. The Herve cheese of Belgium has been made since the 15th century and is the protected name; 'Limburger' is the same style made elsewhere. After about three months it becomes spreadable.",
+      "vibe": "A soft, smear-ripened cheese. It started in the Herve area of the old Duchy of Limburg (now Belgium). Herve is the protected name (since 1996) and the cheese is traced back to the 15th century; 'Limburger' is the same style made elsewhere, and German makers, especially in the Allgäu, have made it since about 1830. After about three months it becomes spreadable.",
       "do": [
         "The smell comes mostly from the rind: Brevibacterium linens, the same bacterium found on human skin, makes sulfur compounds (S-methyl thioesters), and it is closely related to the one found on feet."
       ],
       "tips": [
         "Wikipedia mentions the Limburger sandwich as one way to eat it."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Bauer Diplomat Jalapeño",
-    "score": 4.5,
-    "comment": "Unrelated spice that does not fit the cheese. Ay gave it a 3.5.",
+    "name": "Schnittkäse - Diplomat Jalapeño - Bauer",
+    "type": "Schnittkäse",
+    "variant": "Diplomat Jalapeño",
+    "brand": "Bauer",
+    "score": 4.1,
+    "comment": "Unrelated spice that does not fit the cheese. Bauer's Diplomat range comes in lots of flavours (garlic, caraway, paprika, jalapeño-chili).",
     "ratings": {
       "hard": 5,
       "smooth": 6,
@@ -2534,15 +2897,22 @@
     ],
     "guide": {
       "vibe": "A flavoured Schnittkäse from the Privatmolkerei Bauer in Wasserburg am Inn (Bavaria). The Diplomat range comes in many flavours (garlic, caraway, paprika, jalapeño-chili) and is listed at 55% fat in dry matter."
-    }
+    },
+    "price": 1,
+    "subtitle": "Germany"
   },
   {
-    "name": "Jumbo Blue Viking",
+    "name": "Blue cheese - Blue Viking - Jumbo",
+    "type": "Blue cheese",
+    "variant": "Blue Viking",
+    "brand": "Jumbo",
     "subtitle": "Netherlands",
     "score": 1.5,
-    "comment": "The lowest score on the whole list.",
+    "comment": "The lowest score on the whole list. Probably Jumbo's version of Viking Blue, a Danish blue (my guess).",
     "tags": [
+      "Other",
       "Blue cheese",
+      "Jumbo",
       "Netherlands"
     ],
     "guide": {
@@ -2550,20 +2920,31 @@
       "do": [
         "Danish blue (Danablu) is a Danish cow's milk blue cheese with PGI protection."
       ]
+    },
+    "price": 2,
+    "ratings": {
+      "hard": 2.5,
+      "smooth": 7.5,
+      "aroma": 9,
+      "smell": 7,
+      "salt": 7.5
     }
   },
   {
-    "name": "Beemster Royaal Grand Cru",
+    "name": "Gouda - Royaal Grand Cru - Beemster",
+    "type": "Gouda",
+    "variant": "Royaal Grand Cru",
+    "brand": "Beemster",
     "subtitle": "North Holland, Netherlands",
-    "score": 9.5,
-    "comment": "Very close to Prima Donna for me: hard but buttery, and very aromatic without ever getting heavy. Ay gave it a 9.5 as well. The pack says 'Royaal' (the official spelling). It is made by the farmer-owned cooperative Cono Kaasmakers from North Holland pasture milk, and Beemster's own site says it is aged 12 months.",
+    "score": 9.7,
+    "comment": "Very close to Prima Donna for me: hard but buttery, and very aromatic without ever getting heavy. It is aged 12 months on spruce planks by Cono Kaasmakers, and in March 2026 it won World Champion at the World Championship Cheese Contest in Wisconsin, with 98.68 points out of 3,375 entries.",
     "ratings": {
       "hard": 8.5,
       "smooth": 7.5,
       "aroma": 7,
       "smell": 3,
       "salt": 5,
-      "ay": 9.5
+      "ay": 10
     },
     "tags": [
       "Hard cheese",
@@ -2581,6 +2962,7 @@
       "Netherlands",
       "Gold tier"
     ],
+    "aged": 12,
     "guide": {
       "vibe": "A Gouda from the Beemster brand, made by the farmer-owned cooperative Cono Kaasmakers. A Dutch retailer lists it as made with 100% fresh North Holland pasture milk, and TasteAtlas says the cows graze in the Beemster Polder.",
       "do": [
@@ -2591,13 +2973,16 @@
         "It has won a lot: World Cheese Awards Gold in 2022 and Super Gold in 2024, International Cheese Awards Gold in 2024 (TasteAtlas), and in March 2026 it was named World Champion Cheese at the World Championship Cheese Contest in Wisconsin.",
         "Compare with Prima Donna and Old Amsterdam on this list."
       ]
-    }
+    },
+    "price": 2
   },
   {
-    "name": "Saint Agur",
+    "name": "Bleu - Saint Agur",
+    "type": "Bleu",
+    "brand": "Saint Agur",
     "subtitle": "Auvergne, France",
-    "score": 2.0,
-    "comment": "Another blue cheese that I hate, the green-veined one. It is a soft, creamy double-cream blue (60% fat) made from pasteurised cow's milk enriched with cream, and a very popular supermarket blue, but it is simply not for me.",
+    "score": 2,
+    "comment": "Another blue cheese that I hate, the green-veined one. Bongrain (now Savencia) created it in 1988 in Beauzac as a milder, creamier blue, and it is 60% fat. A very popular supermarket blue, just not for me.",
     "ratings": {
       "hard": 2.5,
       "smooth": 7.5,
@@ -2606,6 +2991,7 @@
       "salt": 7
     },
     "tags": [
+      "Other",
       "Blue cheese",
       "Cow's milk",
       "Saint Agur",
@@ -2619,6 +3005,7 @@
       "Auvergne",
       "France"
     ],
+    "aged": 2.8,
     "guide": {
       "vibe": "A French blue cheese created in 1988 by the cheese company Bongrain (now Savencia) and made in Beauzac in the Monts du Velay, Auvergne. It is a double-cream blue: pasteurised cow's milk enriched with cream, 60% fat, soft, creamy and spreadable. One source says the milk comes mainly from Montbéliarde cows.",
       "do": [
@@ -2628,6 +3015,7 @@
         "It is described as slightly milder than other blue cheeses, but a touch saltier. Suggested pairings: walnuts, port, fresh fruit, dates, figs and pears, and it melts well in cooking.",
         "Savencia says it was first created for the cheese counter, before it reached self-service shelves."
       ]
-    }
+    },
+    "price": 2
   }
 ]

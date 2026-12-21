@@ -6,15 +6,14 @@
     "ratings": {
       "charm": 1,
       "food": 6.5,
-      "nature": 8,
+      "nature": 9,
       "walk": 2,
-      "things": 2,
       "afford": 9.5,
       "sights": 3
     },
     "lat": 40.981977,
     "lng": 37.88129,
-    "comment": "Nice nature nothing else",
+    "comment": "Nice nature, nothing else. It is a long narrow city squeezed between green hills and the Black Sea, pretty calm and a bit sleepy, and not really made for visitors. You come for the views, the foggy plateaus and the Black Sea food (it is known for its hazelnuts too). Very cheap, but it rains a lot and the plateaus are only fun when the weather is okay. Having a car helps a lot, public transport up there is not great.",
     "tags": [
       "Coastal city",
       "Nature",
@@ -63,7 +62,6 @@
       }
     ],
     "guide": {
-      "vibe": "A long, narrow Black Sea city squeezed between green mountains and the water, and the hazelnut capital of Turkey. It is calm, a bit sleepy and not really built for visitors, but the nature around it is the real reason to come: steep green hills, tea and hazelnut fields, and plateaus that are covered in fog half of the year. Do not expect a charming old town or things to tick off, think of it as a base for views and Black Sea food.",
       "do": [
         "Boztepe: the hill above the city, take the cable car up (or drive) for the best view over the bay and the city. Has tea gardens and a small park at the top",
         "Walk the seafront promenade (Sahil) in the evening, it is the only real city walk here",
@@ -83,20 +81,19 @@
   },
   {
     "name": "Batumi",
-    "score": 8.8,
+    "score": 8.5,
     "subtitle": "Georgia",
     "ratings": {
       "charm": 8.5,
       "food": 10,
       "nature": 8.5,
       "walk": 8.5,
-      "things": 7,
       "afford": 9,
       "sights": 6.5
     },
     "lat": 41.649286,
     "lng": 41.638846,
-    "comment": "One of my fav cities, incredible food at a very good price. Good nature, walkable, dogs everywehere",
+    "comment": "One of my fav cities, incredible food at a very good price. Good nature, walkable, dogs everywhere (friendly ones, some will follow you around). It is a Black Sea resort so it is a mix of Soviet leftovers, ridiculous casino towers and a nice old town, kinda kitsch but it never takes itself too seriously. Sea on one side, green mountains on the other, and prices are low compared to most of Europe. Summers are hot and humid and it rains a lot outside of summer, so bring a jacket.",
     "tags": [
       "Coastal city",
       "Food",
@@ -145,7 +142,6 @@
       }
     ],
     "guide": {
-      "vibe": "Easily one of the most fun cities on this list. It is a Black Sea resort that mixes Soviet leftovers, ridiculous modern skyscrapers, a European style old town and a long boulevard park with beaches. Slightly chaotic and kitsch (casino towers, a spinning alphabet tower), but it never takes itself seriously. Food is the biggest highlight, it is cheap, heavy and very good, and there are friendly stray dogs literally everywhere.",
       "do": [
         "Batumi Boulevard: a huge seaside park, walk it end to end, rent a bike or a scooter if you do not want to walk all of it",
         "Alphabet Tower and Ali & Nino (the moving metal statue of two lovers) on the waterfront, best at night when everything is lit",
@@ -174,13 +170,12 @@
       "food": 9.5,
       "nature": 1.5,
       "walk": 1,
-      "things": 6.5,
       "afford": 9,
       "sights": 8
     },
     "lat": 39.925261,
     "lng": 32.836749,
-    "comment": "To eat good food at a decent price, visit some musems and most importantly anıtkabir",
+    "comment": "To eat good food at a decent price, visit some museums and most importantly Anıtkabir. Ankara is a government city and it feels like one: concrete, hills, wide roads, traffic and basically no walkable centre. But it is a lot cheaper than Istanbul or Izmir, the food is really good and the museums are some of the best in Turkey. Go with a checklist and not for the atmosphere, use the metro, and spring or autumn is better since summers are dry and hot.",
     "tags": [
       "Capital",
       "Museums",
@@ -228,7 +223,6 @@
       }
     ],
     "guide": {
-      "vibe": "A government city, not a pretty one. Concrete, hills, wide boulevards and traffic, with almost no walkable centre. But it has some of the best museums in the country, Anıtkabir which every Turkish person should visit once, and a very good food scene at much cheaper prices than Istanbul or Izmir. Go in with a checklist, not for the atmosphere.",
       "do": [
         "Anıtkabir: Atatürk's mausoleum and museum, free entry. The architecture, the lion road and the guards ceremony are impressive. Dedicate at least 2 to 3 hours including the museum",
         "Museum of Anatolian Civilizations: one of the best archaeology museums in the world for Hittites, Phrygians and Neolithic finds like Çatalhöyük. A must see",
@@ -253,13 +247,12 @@
     "name": "Denizli",
     "score": 6.1,
     "subtitle": "Turkey",
-    "comment": "Only for eating good food and travertenler & ancient cities",
+    "comment": "Only for eating good food and the travertines & ancient cities. Denizli itself is just a normal industrial city, so see it as a base for Pamukkale and the ruins around it. Go to the travertines early in the morning or around sunset, midday is hot, crowded and the white stone is blinding. Two days are enough, it is cheap, and the evening is for dinner in town.",
     "ratings": {
       "charm": 3,
       "food": 7.5,
       "nature": 5,
       "walk": 3,
-      "things": 9.5,
       "sights": 9.5,
       "afford": 8
     },
@@ -313,7 +306,6 @@
       }
     ],
     "guide": {
-      "vibe": "Denizli itself is an ordinary Aegean industrial city, it is not why anyone comes. The reason is Pamukkale, the white travertine terraces with the ancient city of Hierapolis on top, plus several more ancient cities within an hour. Treat it as a base for a 2 day trip and eat well in the evening.",
       "do": [
         "Pamukkale travertines: the white terraces with warm water. You walk them barefoot, it is touristy but still looks unreal",
         "Hierapolis: the ancient city on top, with the theatre, the necropolis (one of the biggest in Anatolia) and the Plutonium. UNESCO site together with Pamukkale",
@@ -336,7 +328,7 @@
     "name": "Izmir",
     "score": 7,
     "subtitle": "Turkey",
-    "comment": "One of the best sea's and beaches, good food and weather",
+    "comment": "One of the best seas and beaches, good food and weather. Probably the most relaxed big city in Turkey, long waterfront, ferries across the bay, big breakfast culture and a pretty chill mood in general. The city itself is more lived in than pretty, but the places around it (ancient cities, Çeşme, Alaçatı) are really good and all around 1 to 1.5 hours away. Summers are very hot, spring and autumn are better, and the sea stays warm until October.",
     "ratings": {
       "charm": 5,
       "food": 9,
@@ -357,7 +349,7 @@
     ],
     "photos": [
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Izmir_square_clock_tower.jpg/960px-Izmir_square_clock_tower.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Izmir_Agora.JPG/960px-Izmir_Agora.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Agora%2C_%C4%B0zmir%2C_2019_05.jpg/960px-Agora%2C_%C4%B0zmir%2C_2019_05.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/K%C4%B1zlara%C4%9Fas%C4%B1_han%C4%B1-Hisar_camii-Kemeralt%C4%B1-%C4%B0zmir_-_panoramio.jpg/960px-K%C4%B1zlara%C4%9Fas%C4%B1_han%C4%B1-Hisar_camii-Kemeralt%C4%B1-%C4%B0zmir_-_panoramio.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/960px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg/960px-Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg"
@@ -370,10 +362,10 @@
         "url": "https://commons.wikimedia.org/wiki/File:Izmir_square_clock_tower.jpg"
       },
       {
-        "title": "Izmir Agora",
-        "author": "",
-        "license": "CC BY-SA 3.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Izmir_Agora.JPG"
+        "title": "Agora, İzmir, 2019 05",
+        "author": "Gargarapalvin",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Agora,_%C4%B0zmir,_2019_05.jpg"
       },
       {
         "title": "Kızlarağası hanı-Hisar camii-Kemeraltı-İzmir - panoramio",
@@ -395,7 +387,6 @@
       }
     ],
     "guide": {
-      "vibe": "The most relaxed big city in Turkey. Warm, sunny, with a long waterfront (Kordon), ferries crossing the bay and a strong breakfast and snack culture. The city itself is more lived in than pretty and the sights are modest, but the surroundings are excellent: Ephesus, Pergamon, Çeşme, Alaçatı and a lot of beaches within 1 to 1.5 hours.",
       "do": [
         "Kordon and the waterfront: walk, sit, watch the sunset, this is the heart of the city",
         "Kemeraltı Bazaar: the old market with mosques, hans and lots of food, plan to get lost",
@@ -419,10 +410,10 @@
     "name": "Manisa",
     "score": 4.5,
     "subtitle": "Turkey",
-    "comment": "Only good optipn is to visit ancient cities and niobe, and to eat some good cheap food",
+    "comment": "Only good option is to visit the ancient cities and Niobe, and to eat some good cheap food. A small, quiet and slightly dusty city at the foot of a mountain, not charming but honest and very cheap. Works best as a half day stop from Izmir (around 45 minutes), and you need a car or a taxi for the sights outside the town. Summer afternoons are really hot so do the sights in the morning.",
     "ratings": {
       "charm": 2,
-      "food": 7,
+      "food": 8,
       "nature": 4,
       "walk": 6,
       "sights": 5.5,
@@ -478,7 +469,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small, quiet and slightly dusty Aegean city at the foot of Mount Spil. Not charming, not busy. It makes sense as a half day stop from Izmir or as a base for Sardis and the mountain, and the food is cheap and honest. If you only have a couple of days in the region, there are better places, but the Niobe rock and the ancient cities around are good.",
       "do": [
         "Niobe (the Weeping Rock) on Mount Spil: a rock face that looks like a crying face, and the legend of Niobe. Quick stop with a nice view",
         "Mount Spil National Park: forest roads, viewpoints and the Akpınar Cybele relief carved in rock",
@@ -499,7 +489,7 @@
     "name": "Çanakkale",
     "score": 7.1,
     "subtitle": "Turkey",
-    "comment": "Some important historical (mostly ww1 related) sights to see, some ancient cities, some nice beaches and nature etc.",
+    "comment": "Some important historical (mostly WW1 related) sights to see, some ancient cities, some nice beaches and nature etc. A relaxed port and student town on the Dardanelles, nice waterfront, a lot of ferries and the Trojan horse from the movie sitting on the promenade. History heavy but also easy going and cheap, and the islands are nice if you have a few extra days. You need a car or a tour for the battlefields and Troy, there is no easy public transport there.",
     "ratings": {
       "charm": 6.5,
       "food": 9,
@@ -558,7 +548,6 @@
       }
     ],
     "guide": {
-      "vibe": "A relaxed student and port town on the Dardanelles with a nice waterfront, the Trojan horse from the movie sitting on the promenade and a lot of ferries. It is the base for one of the most important WW1 battlefields (Gallipoli), for Troy and for the islands of Bozcaada and Gökçeada. History heavy but at the same time very easy going and cheap.",
       "do": [
         "Gallipoli (Gelibolu) Peninsula: take the ferry to Eceabat and visit the battlefields, ANZAC Cove, Lone Pine, Chunuk Bair, trenches and the Çanakkale Martyrs' Memorial. Do it with a guide or good audio, otherwise it is just hills",
         "Çanakkale Epic Promotion Center: a museum with a very immersive recreation of the 1915 battle",
@@ -581,14 +570,14 @@
     "name": "Bursa",
     "score": 7,
     "subtitle": "Turkey",
-    "comment": "One of the best culinary cities, quite some historical sightseeings and also natural spots",
+    "comment": "One of the best culinary cities, quite some historical sightseeing and also natural spots. It was the first Ottoman capital and it is a big green city right under a mountain, so you have old mosques, tombs and bazaars in the centre and forest or snow just behind it. It is large and car heavy so it does not feel like a charming old town overall, but the historical parts are really good, it is cheap and the food (İskender kebap, candied chestnuts) is the main thing. Works well as a weekend trip from Istanbul.",
     "ratings": {
       "charm": 3.5,
-      "food": 9.5,
+      "food": 10,
       "nature": 7,
       "walk": 3,
       "sights": 6.5,
-      "afford": 9
+      "afford": 9.5
     },
     "lat": 40.203361,
     "lng": 29.045979,
@@ -640,7 +629,6 @@
       }
     ],
     "guide": {
-      "vibe": "The first capital of the Ottoman Empire, a big green city lying under Uludağ mountain. Old mosques, tombs, hans and bazaars in the old centre, mountain and ski in the back and a food scene that people travel for. The city is large and car heavy, so it does not feel like a charming old town overall, but the historical pockets are really good.",
       "do": [
         "Grand Mosque (Ulu Camii): the big one with 20 domes and the fountain inside",
         "Green Mosque and Green Tomb (Yeşil Camii and Türbe): beautiful tilework, one of the highlights of early Ottoman architecture",
@@ -664,7 +652,7 @@
     "name": "Kocaeli",
     "score": 2.1,
     "subtitle": "Turkey",
-    "comment": "Only positive thing is its close to istanbul and have a few good food spots and is not very expensive",
+    "comment": "Only positive thing is that it is close to Istanbul, has a few good food spots and is not very expensive. Mostly an industrial area with a harbour, factories and highways, not pretty and not really made for visitors. At most a cheap stop on the way, or a base for the lake and the mountain nearby, and one day is more than enough.",
     "ratings": {
       "charm": 1,
       "food": 8.5,
@@ -714,7 +702,6 @@
       }
     ],
     "guide": {
-      "vibe": "A big industrial province right next to Istanbul with a harbour, factories and highways. The city centre (İzmit) is not pretty and has not much of a visitor scene. It makes sense only as a cheap stop, a food stop or a base for the nature nearby, such as Sapanca Lake and the hills of Kartepe.",
       "do": [
         "Walk the Izmit Gulf (İzmit Körfezi) promenade and the Seka Park, a former paper factory area turned into a park with a paper museum",
         "Clock Tower (Saat Kulesi) and the small historic centre",
@@ -732,9 +719,9 @@
   },
   {
     "name": "Rome",
-    "score": 9.5,
+    "score": 9.6,
     "subtitle": "Italy",
-    "comment": "One city cannot have that many sightseeing spots, just so good",
+    "comment": "One city cannot have that many sightseeing spots, just so good. It is basically a museum with traffic, you turn a random corner and there is a 2000 year old temple next to a baroque church. Loud, chaotic, hot, crowded and expensive, and the food is fine but honestly not the highlight (skip the restaurants with photo menus next to the big sights). Watch your bag on the metro and in the crowds, book the big sights in advance, and go in spring or autumn since summer is rough. Plan 4 days minimum and you will still leave stuff out.",
     "ratings": {
       "charm": 9.5,
       "food": 6.5,
@@ -795,7 +782,6 @@
       }
     ],
     "guide": {
-      "vibe": "A city that is basically a museum with traffic. You turn a random corner and there is a 2000 year old temple next to a baroque church next to a coffee bar where a man in a suit drinks an espresso in 10 seconds. It is loud, chaotic, hot, a bit dirty in places and crowded everywhere, but the density of things to see is unmatched in Europe. Plan 4 days minimum and still leave stuff out.",
       "do": [
         "Colosseum, Roman Forum and Palatine Hill: one combined ticket, book in advance. Give it a half day at least",
         "Pantheon: the best preserved ancient building in the city, the dome with the open oculus is something else",
@@ -822,9 +808,9 @@
     "name": "Vatican City",
     "score": 8.9,
     "subtitle": "Vatican City",
-    "comment": "The vatican museum is so good, defnitely a must see, same for the basilica but incredibly crowded",
+    "comment": "The Vatican museum is so good, definitely a must see, same for the basilica but incredibly crowded. It is huge, golden and full of people. Book the museum in advance, take the first slot of the day and still expect a queue. Cover your shoulders and knees or they will not let you in. It is a short walk from the centre of Rome so it is easy to combine.",
     "ratings": {
-      "charm": 6.5,
+      "charm": 8,
       "food": 5,
       "nature": 2,
       "walk": 10,
@@ -874,7 +860,6 @@
       }
     ],
     "guide": {
-      "vibe": "A tiny state inside Rome that holds one of the best art collections on earth and the biggest church in Christianity. Everything here is huge, golden and crowded, and you will queue for most of it. Still, if you like art or architecture it is a must, and the museum is one of the best single museums you can visit.",
       "do": [
         "Vatican Museums: Gallery of Maps, the Raphael Rooms, the Pio-Clementino sculptures and the famous double spiral staircase. Take your time, it is a long walk and the museum is huge",
         "Sistine Chapel: the end of the museum route, Michelangelo's ceiling and the Last Judgement. No photos, and silence is requested (which is not respected much)",
@@ -897,7 +882,7 @@
     "name": "Milan",
     "score": 6.9,
     "subtitle": "Italy",
-    "comment": "actually almost nothing to do for such a large city, score is just for the duomo",
+    "comment": "Actually almost nothing to do for such a large city, the score is just for the Duomo. It is a rich, polished, business-like city, kinda grey and modern, not pretty like most Italian cities, and expensive on top of that. Fine for shopping and an aperitivo in the evening, but one day is enough, or use it as a base for Lake Como. Keep an eye on your stuff around the station and the Duomo.",
     "ratings": {
       "charm": 6,
       "food": 7.5,
@@ -955,7 +940,6 @@
       }
     ],
     "guide": {
-      "vibe": "A big, rich and polished business city. It is not pretty in the way most Italian cities are, it is more grey and modern, and there is not that much to see for a city of this size. The Duomo is worth the trip by itself, the rest is fashion, shopping, aperitivo and some good museums and churches if you look for them. Good to combine with a lake or Bergamo.",
       "do": [
         "Duomo di Milano: the gothic cathedral is one of the most impressive in Europe. Go up to the rooftop terraces and walk between the spires, it is the best part",
         "Galleria Vittorio Emanuele II: the glass covered shopping arcade next to the Duomo. Spin on the bull mosaic for luck",
@@ -979,7 +963,7 @@
     "name": "Como",
     "score": 7.9,
     "subtitle": "Italy",
-    "comment": "incredible nature, lake and mountains, but overpriced and incredibly overcrowded",
+    "comment": "Incredible nature, lake and mountains, but overpriced and incredibly overcrowded. A small and pretty city at the bottom of the lake with the mountains going straight into the water. Since it is the gateway to Lake Como it is full of day trippers, a day or two is enough. Go as early as you can because from midday the lakefront gets packed, and August is the busiest and most expensive time.",
     "ratings": {
       "charm": 7.5,
       "food": 6.5,
@@ -1030,7 +1014,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small and pretty city at the bottom of the lake with mountains falling straight into the water. It is the gateway to Lake Como, so it is full of day trippers and the prices show it. The lakefront and the funicular up to Brunate are great, but you do not need more than a day or two here.",
       "do": [
         "Walk the lungolago (the lakefront), Piazza Cavour and the old town around the Duomo",
         "Como Cathedral (Duomo): a Gothic and Renaissance cathedral with a big dome in the middle of the old town",
@@ -1052,7 +1035,7 @@
     "name": "Bellagio & Varenna",
     "score": 7.8,
     "subtitle": "Italy",
-    "comment": "Incredible atmosphere, nature, gardens and ambiance. But also incredibly crowded and expensive",
+    "comment": "Incredible atmosphere, nature, gardens and ambiance. But also incredibly crowded and expensive. Colourful houses, stepped streets, villas with gardens, mountains behind it all and boats going back and forth all day. Food is not the point here and things are priced for tourists, but the setting is so good that you still want to go. Come early or stay in the evening when the day trippers leave, and do not take a car, the roads are tiny and parking is a pain.",
     "ratings": {
       "charm": 8,
       "food": 3,
@@ -1111,7 +1094,6 @@
       }
     ],
     "guide": {
-      "vibe": "The postcard Lake Como. Colourful houses, stepped lanes, villas with gardens and the mountains in the background and boats everywhere. Bellagio is on the tip of the peninsula that splits the lake, Varenna is a smaller and calmer village on the east shore. Yes it is crowded and expensive, but the setting is so good that you still want to go.",
       "do": [
         "Bellagio old town: walk the narrow stepped lanes (salita Serbelloni) with shops and cafes, and go to the very end of the peninsula (Punta Spartivento) for the view of both arms of the lake",
         "Villa Melzi gardens in Bellagio: a lakeside garden with Japanese touches, great for a slow walk",
@@ -1134,7 +1116,7 @@
     "name": "Lugano",
     "score": 8.4,
     "subtitle": "Switzerland",
-    "comment": "good nature, good. vibes, not crowded , lake como but without the crowd",
+    "comment": "Good nature, good vibes, not crowded, Lake Como but without the crowd. It feels like Switzerland with an Italian mood, palm trees, a calm lake, mountains on both sides and very clean. It is a bank city so it is polished and expensive (food especially), but it is relaxed and you can just sit by the lake. Ask your hotel for the Ticino Ticket for free public transport, and Italy is only 10 minutes away if you want a cheaper dinner.",
     "ratings": {
       "charm": 8.5,
       "food": 4,
@@ -1186,7 +1168,6 @@
       }
     ],
     "guide": {
-      "vibe": "Swiss precision with an Italian mood. Palm trees, a calm lake, mountains on both sides and a nice mix of Swiss cleanliness and Italian food. It is a bank city, so it is polished and expensive, but it is also calm and much less crowded than Como. Good to just relax and enjoy the lake.",
       "do": [
         "Walk the lakefront and Parco Ciani, the big lakeside park, and the old town with Piazza della Riforma",
         "Monte San Salvatore: funicular up for a panorama of the lake and the Alps. A very good view for the effort",
@@ -1209,7 +1190,7 @@
     "name": "Zurich",
     "score": 8.2,
     "subtitle": "Switzerland",
-    "comment": "overhated, the lake has public transportation which is surreal on the foot of alps",
+    "comment": "Overhated, the lake has public transportation which is surreal at the foot of the Alps. It does not try too hard to impress and still ends up being really good: lake, river you can swim in, nice old town and the Alps on a clear day. Super clean, super efficient and also super expensive, and the food is the weak part for the price (supermarkets and lunch deals help). The boring bank city image is not really fair, and the public transport is great.",
     "ratings": {
       "charm": 5.5,
       "food": 2,
@@ -1268,7 +1249,6 @@
       }
     ],
     "guide": {
-      "vibe": "A city that does not try hard to impress and still ends up being really good. A lake with public transport on it, a river you can swim in, old town streets, big hills and the Alps visible on a clear day. Very clean and efficient, very expensive. The 'boring bank city' reputation is not really fair.",
       "do": [
         "Altstadt: walk the old town on both sides of the Limmat, cobblestone streets with guild houses and fountains",
         "Grossmünster (climb the tower) and Fraumünster (stained glass windows by Chagall)",
@@ -1293,7 +1273,7 @@
     "name": "Basel",
     "score": 6.7,
     "subtitle": "Switzerland",
-    "comment": "very chill town, good vibes but not much to do and expensive",
+    "comment": "Very chill town, good vibes but not much to do and expensive. Calm and tidy city on the Rhine where the river is kind of the main public space, people literally float down it in summer. Nice old town and good museums for its size, but beyond that there is not much, and the prices hurt. It is at the border of three countries so Germany and France are a tram ride away if you want cheaper food, and hotels give you a free transport ticket.",
     "ratings": {
       "charm": 8,
       "food": 3.5,
@@ -1345,7 +1325,6 @@
       }
     ],
     "guide": {
-      "vibe": "A calm, tidy city on the Rhine at the Swiss, German and French border. The old town with its red sandstone cathedral is lovely, the river is the main public space (people literally float down it in summer), and the museum list is strong for a city this size. It is very expensive though, and there is not that much beyond the museums and the river.",
       "do": [
         "Basel Münster: the red sandstone cathedral, with a terrace behind it overlooking the Rhine",
         "Rathaus (the red town hall) on the Marktplatz, and the old town around it",
@@ -1369,7 +1348,7 @@
     "name": "Schaffhausen",
     "score": 7.1,
     "subtitle": "Switzerland",
-    "comment": "Rhinefalls is a must see, pther than that not much",
+    "comment": "Rhine Falls is a must see, other than that not much. It is one of the biggest waterfalls in Europe and it is loud and wet in a good way. The small old town and the fortress above it are nice for an hour or two, then move on to somewhere else. Very expensive for what it is, and it is only 40 to 50 minutes from Zurich so it works as a half day trip.",
     "ratings": {
       "charm": 4,
       "food": 2,
@@ -1420,7 +1399,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small, quiet and well kept Swiss town with painted oriel windows on the old town houses, and one major reason to come: the Rhine Falls, the biggest plain waterfall in Europe. See the falls, walk the old town and the Munot fortress for an hour or two, and go on to somewhere else.",
       "do": [
         "Rhine Falls (Rheinfall): walk the viewing platforms on the Neuhausen side, then take one of the small boats to the rock in the middle of the falls. Loud, wet, and impressive",
         "Schloss Laufen (the viewing terrace on the other bank) for a close up of the falls from above",
@@ -1440,12 +1418,12 @@
     "name": "Konstanz",
     "score": 8.7,
     "subtitle": "Germany",
-    "comment": "Such a great vibe, great lake with alp views, nice old town, good swimming options",
+    "comment": "Such a great vibe, great lake with Alp views, nice old town, good swimming options. Maybe the best place on Lake Constance, a relaxed university town with a medieval centre that came through WW2 almost untouched, with the Swiss border basically a street away. The students keep it lively, it is a lot cheaper than the Swiss side, and a bike is the easiest way to get around. Summer evenings by the water are the best part so do not rush it.",
     "ratings": {
-      "charm": 8,
+      "charm": 9,
       "sights": 6,
       "food": 4,
-      "nature": 9,
+      "nature": 9.5,
       "walk": 7.5,
       "afford": 6
     },
@@ -1481,7 +1459,7 @@
       },
       {
         "title": "MPano 07",
-        "author": "",
+        "author": "Fb78",
         "license": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:MPano_07.jpg"
       },
@@ -1499,7 +1477,6 @@
       }
     ],
     "guide": {
-      "vibe": "Maybe the best place on Lake Constance. A relaxed university town with a medieval old town that came through WW2 almost untouched (it sits right on the Swiss border), a harbour, a lakefront with Alps views and plenty of places to jump into the water. Quite lively thanks to the students, and the Swiss border (Kreuzlingen) is basically a street away.",
       "do": [
         "Harbour and the Imperia statue, a 9 metre rotating statue at the entrance of the harbour",
         "Münster (the cathedral) and the quiet old town streets around it, the Niederburg quarter is the oldest",
@@ -1522,7 +1499,7 @@
     "name": "Überlingen & Friedrichshafen",
     "score": 6.2,
     "subtitle": "Germany",
-    "comment": "Great for swimming, nice public and private beaches",
+    "comment": "Great for swimming, nice public and private beaches. Two lake towns for a swim and a walk, Überlingen is the prettier one and Friedrichshafen is more modern since it was bombed heavily. There is not much sightseeing so come in summer (June to early September), swim, eat something by the water and stay until sunset. Both have train and boat connections so you can combine them with Konstanz.",
     "ratings": {
       "charm": 6,
       "sights": 3,
@@ -1580,7 +1557,6 @@
       }
     ],
     "guide": {
-      "vibe": "Two lake towns for a swim and a stroll. Überlingen is the prettier one, with a Gothic cathedral, a long promenade and a garden by the lake. Friedrichshafen is more modern (it was bombed heavily in WW2) but has the Zeppelin story and a nice waterfront. Good for the beach and the water, less so for sightseeing.",
       "do": [
         "Überlingen: walk the lakeside promenade and the Stadtgarten, then the old town with the Münster St. Nikolaus",
         "Birnau Basilica: a rococo church on a hill above the lake between Überlingen and Meersburg, with a lake view",
@@ -1601,10 +1577,10 @@
     "name": "Füssen & Schwangau",
     "score": 9.7,
     "subtitle": "Germany",
-    "comment": "One of the best views - neuschwanstein, so special for me",
+    "comment": "One of the best views - Neuschwanstein, so special for me. The castle sits on a rocky hill above a forested valley with a lake below and the Alps behind it, it really looks like a fairytale. It is touristy in the middle of the day but the setting is still worth it. Stay one night if you can so you get the evening and morning without the tour groups, book the tickets online and walk up instead of waiting for the bus. Winter with snow looks great too.",
     "ratings": {
-      "charm": 6,
-      "sights": 10,
+      "charm": 10,
+      "sights": 7.5,
       "food": 5.5,
       "nature": 10,
       "walk": 9.5,
@@ -1661,7 +1637,6 @@
       }
     ],
     "guide": {
-      "vibe": "The fairytale area of Bavaria. Neuschwanstein sits on a rocky hill over a forested valley, with the Alpsee and the Alps behind it, and Hohenschwangau castle across from it. Füssen itself is a small old town at the foot of the mountains. Touristy in the middle of the day, but the setting still beats the crowds.",
       "do": [
         "Neuschwanstein Castle: the castle of King Ludwig II that inspired Disney's castle. Tours are guided, with timed tickets, book ahead online. The inside is unfinished but the setting is the point",
         "Marienbrücke: the bridge over the gorge behind the castle, the place for the classic photo. Check if it is open, it has been under work at times",
@@ -1684,7 +1659,7 @@
     "name": "Grainau & Garmisch-Partenkirchen",
     "score": 8.5,
     "subtitle": "Germany",
-    "comment": "Incredible atmosphere, nature, eibsee is just magical",
+    "comment": "Incredible atmosphere, nature, Eibsee is just magical. Mountain Bavaria at its best, Garmisch-Partenkirchen is a proper Alpine town with painted houses right under Germany's highest mountain, and the turquoise lake is in the village next to it. Hiking, gorges and cable cars all within a few kilometres. Go early to Eibsee since the lifts can get packed by midday in summer, and bring a jacket even then because it gets cold and windy up there. There is a direct train from Munich but staying a night is much better.",
     "ratings": {
       "charm": 9.5,
       "sights": 7,
@@ -1742,7 +1717,6 @@
       }
     ],
     "guide": {
-      "vibe": "Mountain Bavaria at its best. Garmisch-Partenkirchen is a proper Alpine town with painted houses and the Zugspitze (Germany's highest mountain) towering over it, and Grainau is the tiny village next door which has the Eibsee, a gorgeous lake with turquoise water. Hiking, gorges, cable cars and swimming, all within a few kilometres.",
       "do": [
         "Eibsee: a lake at the foot of the Zugspitze, walk the full loop (about 7 km, flat and easy) and swim if you are brave. It really is as good as the photos",
         "Zugspitze: Germany's highest peak (2,962 m). Go up with the cog railway from Garmisch or the cable car from the Eibsee, and take the other way down. The summit area is touristy but the view is huge",
@@ -1764,7 +1738,7 @@
     "name": "Salzburg",
     "score": 7.8,
     "subtitle": "Austria",
-    "comment": "Charming little city with great alpine views",
+    "comment": "Charming little city with great alpine views. Very pretty baroque city between a river, a fortress hill and the Alps, compact, clean and quite touristy (Mozart and The Sound of Music are on a lot of stuff, even the chocolate). You can see most of it in a day on foot, it is a bit pricey, and if you stay longer there are lakes, caves and mountains right outside. The Christmas market is nice too.",
     "ratings": {
       "charm": 9,
       "sights": 7,
@@ -1822,7 +1796,6 @@
       }
     ],
     "guide": {
-      "vibe": "A very pretty baroque city between the river, a fortress hill and the Alps. Beautiful, compact, clean and touristy. Mozart is everywhere (on chocolates too) and so is The Sound of Music. It is easy to see most of it in one day, but with a few extra days you can add lakes, caves and mountain trips from here.",
       "do": [
         "Hohensalzburg Fortress: one of the largest medieval castles in Europe. Take the funicular up (or walk) for a view of the old town and the Alps",
         "Old town (UNESCO): Getreidegasse (with Mozart's birthplace at number 9), Domplatz and the Residenz",
@@ -1844,7 +1817,7 @@
     "name": "Memmingen",
     "score": 2.9,
     "subtitle": "Germany",
-    "comment": "Just a small little city that has a cheap ryanair port",
+    "comment": "Just a small little city that has a cheap Ryanair port. The old town is actually nice for a quick walk (small canals, painted houses), but it is a one or two hour thing, not a destination. Use the waiting time before your flight, Munich is a bit over an hour away by train.",
     "ratings": {
       "charm": 5,
       "sights": 2,
@@ -1887,7 +1860,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small Swabian old town in the Allgäu that most people only know because the Ryanair airport ('Munich West') is 10 minutes away. The old town is actually nice for a quick walk, with small canals, painted houses and old gates, but it is a one or two hour thing, not a destination.",
       "do": [
         "Marktplatz and the Rathaus, with the pretty old houses around it",
         "Siebendächerhaus (the Seven Roofs House): an old tanner's house on the canal with seven stacked roofs, the best photo spot in town",
@@ -1907,7 +1879,7 @@
     "name": "Munich",
     "score": 9.1,
     "subtitle": "Germany",
-    "comment": "My favourite city to live in, purely from touristic perspective the score is 9.0 otherwise 10.0 for me",
+    "comment": "My favourite city to live in, purely from a touristic perspective the score is 9.0, otherwise 10.0 for me. It is clean, green, safe, has a river you can swim in, beer gardens under chestnut trees and the Alps pretty close. Great food, great museums and big parks, but at a price. It can feel a bit posh and slow, though the mix of city life and nature is hard to beat. Beer gardens in summer, Christmas markets in winter, and Oktoberfest is a one time experience that is packed and expensive.",
     "ratings": {
       "charm": 8,
       "sights": 8,
@@ -1966,7 +1938,6 @@
       }
     ],
     "guide": {
-      "vibe": "The most liveable big city in Germany: clean, green, rich, safe, with a river you can swim in and the Alps one hour away. It has a bit of a village-meets-big-city feeling, with beer gardens under chestnut trees, traditional food and a very high standard of everything. It is expensive, and it can feel a bit posh and slow, but it is hard to find a better combination of city life and nature.",
       "do": [
         "Marienplatz with the Neues Rathaus and its Glockenspiel, and the Frauenkirche, then up St. Peter's tower (Alter Peter) for a view",
         "Viktualienmarkt: the food market, with a beer garden in the middle. Great for lunch",
@@ -1992,7 +1963,7 @@
     "name": "Dachau",
     "score": 2.8,
     "subtitle": "Germany",
-    "comment": "One of the ugliest german cities i have seen, only thing is to visit the concentration camp and go back",
+    "comment": "One of the ugliest German cities I have seen, only thing is to visit the concentration camp and go back. The memorial site is free, heavy and important, and you need 3 to 4 hours. The town itself is a normal suburban place with nothing to say about it. It is easy from Munich with the S-Bahn (around 25 minutes), go in the morning, be respectful and do not plan anything heavy for right after.",
     "ratings": {
       "charm": 2,
       "sights": 5,
@@ -2036,7 +2007,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small town close to Munich with an old town on a hill and a castle, but 99% of the visitors come for the memorial site of the Dachau concentration camp. It is heavy, serious and important. The town itself is a normal suburban place with nothing to say about it, and the right plan is the memorial plus maybe a quick walk up to the castle.",
       "do": [
         "Dachau Concentration Camp Memorial Site (KZ-Gedenkstätte): free entry, with a museum, the reconstructed barracks and the crematorium. Plan 3 to 4 hours, an audio guide or a guided tour is worth it",
         "Dachau Palace (Schloss Dachau): a small Renaissance palace on the hill above the old town, with a garden terrace and a view towards Munich",
@@ -2055,7 +2025,7 @@
     "name": "Nürnberg",
     "score": 6.8,
     "subtitle": "Germany",
-    "comment": "Good vibes, nice town",
+    "comment": "Good vibes, nice town. A big Franconian city with a proper medieval old town, a huge castle and a dark history that they deal with very openly. The old town was rebuilt after the war and it still does not feel fake. Good beer, good sausages and a Christmas market that is one of the best out there. Easy on foot, not too expensive and a good weekend city.",
     "ratings": {
       "charm": 8,
       "sights": 6.5,
@@ -2107,7 +2077,6 @@
       }
     ],
     "guide": {
-      "vibe": "A big Franconian city with a proper medieval old town, a huge castle and a dark history that is dealt with very openly (Nazi Party rally grounds, the Nuremberg trials). The old town was rebuilt after WW2 and does not feel fake. A good city for a weekend with good beer, sausages and one of the best Christmas markets in the world.",
       "do": [
         "Kaiserburg (Imperial Castle): the castle on the hill above the old town, with a view over the red rooftops",
         "Old town: Hauptmarkt with the Schöner Brunnen and Frauenkirche, St. Sebaldus and St. Lorenz churches",
@@ -2131,7 +2100,7 @@
     "name": "Freiburg",
     "score": 7,
     "subtitle": "Germany",
-    "comment": "Not much to see but the most lively city i have seen in europe probably, overall it is avery positive, green and politically left city. For its size and population there is everything there",
+    "comment": "Not much to see but the most lively city I have seen in Europe probably. Overall it is a very positive, green and politically left city, and for its size and population there is everything there. It is one of the sunnier places in Germany, with the Black Forest right behind it and France close by. Not a place with a long list of sights, more a place with a great atmosphere and people outside everywhere. Easy to get around on foot or by bike, and nice for wine and just walking around.",
     "ratings": {
       "charm": 5.5,
       "sights": 5.5,
@@ -2183,7 +2152,6 @@
       }
     ],
     "guide": {
-      "vibe": "The sunny, left and green capital of the Black Forest. A lively university town with an old town full of little water channels (Bächle), a huge cathedral in the middle, a mountain right behind it and the vineyards and France close by. It is not a place with a long list of sights, it is a place with a great atmosphere, many people outside and everything for its size.",
       "do": [
         "Freiburg Münster (cathedral): the 116 metre spire is a masterpiece of Gothic, and you can climb the tower. Go on a market day (Münstermarkt) and eat a Lange Rote (long red sausage) right in front",
         "Old town: the Bächle (the small water channels in the street), the Martinstor and Schwabentor gates, and the red Historisches Kaufhaus",
@@ -2206,7 +2174,7 @@
     "name": "Colmar",
     "score": 6.9,
     "subtitle": "France",
-    "comment": "A charming little town, one of the greatest christmas markets out there",
+    "comment": "A charming little town, one of the greatest Christmas markets out there. Half timbered Alsatian houses, canals and flower boxes everywhere, it looks like a set. Very photogenic and also full of tourists on weekends and in December, so go on a weekday and arrive early. One day is enough, and the wine villages around it are a good extra. Good Alsatian food (tarte flambée) and wine.",
     "ratings": {
       "charm": 9.5,
       "sights": 6,
@@ -2265,7 +2233,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small half timbered Alsatian town that looks like a stage set: colourful houses, flower boxes, canals and a Christmas market that is known across Europe. Very photogenic, and equally full of tourists on weekends and in December. It is perfect for a day, with the wine route villages around it for the rest.",
       "do": [
         "Petite Venise: the canal quarter, walk it in the morning when it is quiet and take a short boat ride",
         "Maison Pfister, Maison des Têtes and the Koïfhus (the old customs house): the best houses in the old town",
@@ -2287,7 +2254,7 @@
     "name": "Strasbourg",
     "score": 8.6,
     "subtitle": "France",
-    "comment": "A large charming city, has a great vibe. Possibly the best christmas market. Cathedral is göz alıcı",
+    "comment": "A large charming city, has a great vibe. Possibly the best Christmas market. Cathedral is göz alıcı. French and German culture are mixed in the architecture and the food, and unlike Colmar it is a normal living city with trams and students, not just a tourist town, so it feels alive. Easy to walk, great winstub food, December is busy so book early, and it is an easy side trip from Colmar and Karlsruhe.",
     "ratings": {
       "charm": 9,
       "sights": 7,
@@ -2346,7 +2313,6 @@
       }
     ],
     "guide": {
-      "vibe": "A French-German city on the Rhine where the architecture, the food and even the street names mix both cultures. The pink Gothic cathedral is amazing, Petite France looks like a fairytale and the Christmas market is likely the best one in Europe. It is a proper city, with trams, students and the European Parliament, and not a museum town, which is why it feels alive.",
       "do": [
         "Cathédrale Notre-Dame: a huge pink sandstone Gothic cathedral, with the astronomical clock (the show runs daily around 12:30) and a platform you can climb for a view",
         "Petite France: half timbered houses on the canals, the most beautiful part of the city",
@@ -2371,7 +2337,7 @@
     "name": "Karlsruhe",
     "score": 5.8,
     "subtitle": "Germany",
-    "comment": "It feels like one of the best cities to live in germany, probably the best city for regional train connections and ryanair port right nearby, vibes are good has a good university and job opportunities. But not exactly a touristic place, not much to do",
+    "comment": "It feels like one of the best cities to live in Germany, probably the best city for regional train connections and a Ryanair port right nearby, vibes are good, has a good university and job opportunities. But not exactly a touristic place, not much to do. It is a planned city built like a fan around the palace, calm, green and practical. Nice for a day or two and a good base for Baden-Baden, Heidelberg and Strasbourg.",
     "ratings": {
       "charm": 7.5,
       "sights": 4.5,
@@ -2429,7 +2395,6 @@
       }
     ],
     "guide": {
-      "vibe": "A planned city built in the shape of a fan around the palace, with a tech university, a good job market and probably the best regional rail system in Germany. It is a very easy and pleasant place to live and not a tourist city. The vibe is calm, green and practical, and there is no big must see, but a nice city for a day or two.",
       "do": [
         "Karlsruhe Palace and the Schlossgarten: the radial streets all start at the palace tower. Walk the park behind it",
         "Badisches Landesmuseum, inside the palace, with a good collection and a nice view from the tower",
@@ -2452,7 +2417,7 @@
     "name": "Stuttgart",
     "score": 5.5,
     "subtitle": "Germany",
-    "comment": "Has some good museums, but other than that not really touristic.",
+    "comment": "Has some good museums, but other than that not really touristic. A hilly city in a valley with vineyards and the home of Mercedes and Porsche, efficient, wealthy and a bit boring. If you like cars it is a great place, and if not the museums and the wine hills are still worth a day or two. The Christmas market is one of the bigger ones in Germany and the public transport is good.",
     "ratings": {
       "charm": 4,
       "sights": 5,
@@ -2510,7 +2475,6 @@
       }
     ],
     "guide": {
-      "vibe": "A hilly city in a valley full of vineyards, the home of Mercedes and Porsche. Efficient, wealthy and a bit boring, but with some very good museums and a surprising amount of green on the hills around. If you like cars, it is one of the top places in the world, and if you do not, the Staatsgalerie and the wine hills still make it worth a day or two.",
       "do": [
         "Mercedes-Benz Museum: the car museum with a great building and a strong history of the brand. Even people who are not into cars like it",
         "Porsche Museum in Zuffenhausen: smaller but sharper, and the building is great",
@@ -2535,7 +2499,7 @@
     "name": "Esslingen",
     "score": 5.4,
     "subtitle": "Germany",
-    "comment": "Only worth to see the christmas market, but definitely worth seeing it it is medieval themed",
+    "comment": "Only worth seeing for the Christmas market, but it is definitely worth seeing, it is medieval themed. A small old town on the Neckar with half timbered houses, also pleasant outside of the market. The market gets very crowded in the evenings and on weekends so go on a weekday afternoon. It is only 15 minutes from Stuttgart with the S-Bahn.",
     "ratings": {
       "charm": 8.5,
       "sights": 3,
@@ -2572,7 +2536,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small old town on the Neckar, close to Stuttgart, with half timbered houses and a hill with a castle wall. It is mostly visited for its medieval-themed Christmas market, which is one of the best in southern Germany, and it is a very nice place to walk around even outside the season.",
       "do": [
         "Medieval and Christmas market (late November to just before Christmas): costumed stalls and craftsmen, with a mix of medieval food and typical Christmas market snacks",
         "Old town (Altstadt): half timbered houses, the Altes Rathaus with its carved front and the Hafenmarkt",
@@ -2592,7 +2555,7 @@
     "name": "Metzingen",
     "score": 3.5,
     "subtitle": "Germany",
-    "comment": "Basically an outlet village, nothing touristic but good outlet.",
+    "comment": "Basically an outlet village, nothing touristic but good outlet. It is the home of Hugo Boss and the town is more or less built around the outlet centre. Go on a weekday, weekends are packed and the queues are long, and the winter and summer sales have the best discounts. Bring a list, it is easy to waste hours between 100 shops.",
     "ratings": {
       "charm": 3,
       "sights": 5.5,
@@ -2620,7 +2583,6 @@
       }
     ],
     "guide": {
-      "vibe": "The outlet town. It is the home of Hugo Boss and of one of the biggest outlet centres in Germany, and the town centre is more or less built around it. If you like shopping, it is worth a weekday visit, and if not, there is really nothing here for a tourist besides a couple of old wine presses.",
       "do": [
         "Outletcity Metzingen: dozens of brands (Hugo Boss, sportswear, fashion and homewares). Check for current brand discounts and sales dates before you come",
         "Kelteranlage: the old wine presses (Keltern) at the edge of the town centre, a small bit of local history",
@@ -2638,7 +2600,7 @@
     "name": "Reutlingen",
     "score": 2.5,
     "subtitle": "Germany",
-    "comment": "Basically nothing for a tourist, just an immigrant heavy city that doesnt feel like a city in germany",
+    "comment": "Basically nothing for a tourist, just an immigrant heavy city that doesn't feel like a city in Germany. A normal working Swabian city with a nice old church and a very narrow street that is apparently the narrowest in the world, which is a two minute attraction. At most a short stop on the way to Tübingen.",
     "ratings": {
       "charm": 2,
       "sights": 2,
@@ -2687,7 +2649,6 @@
       }
     ],
     "guide": {
-      "vibe": "A mid sized Swabian city at the foot of the Swabian Alb. It has a nice Gothic church and the narrowest street in the world, and otherwise it is a normal working city with not much tourism. Fine as a base, or a stop on the way to Lichtenstein Castle.",
       "do": [
         "Marienkirche: the Gothic church in the city centre, a nice quiet place with a tower to climb",
         "Spreuerhofstraße: listed as the narrowest street in the world, at its tightest only about 31 cm wide. A 2 minute attraction",
@@ -2705,9 +2666,9 @@
   },
   {
     "name": "Tübingen",
-    "score": 8.7,
+    "score": 8.4,
     "subtitle": "Germany",
-    "comment": "Very charming small town like a fairytale, nice sightseeings, nature, town center etc.",
+    "comment": "Very charming small town like a fairytale, nice sightseeing, nature, town centre etc. Steep streets, colourful houses along the river, a castle on the hill and students everywhere, with punting boats going by. Smaller, calmer and a lot less touristy than Heidelberg, the kind of place where you just walk around and enjoy it. A day is enough but an evening by the river is the best part, and the student pubs are cheap.",
     "ratings": {
       "charm": 9.5,
       "sights": 6.5,
@@ -2766,7 +2727,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small university town on the Neckar that feels like a fairytale: steep alleys, colourful houses along the river, a castle on the hill, students everywhere and punting boats gliding past. It is smaller and calmer than Heidelberg and a lot less touristy. The kind of town where you simply walk around and enjoy it.",
       "do": [
         "Neckarfront: the row of colourful houses along the river, best seen from the Neckar bridge or from the Platanenallee, the tree lined island",
         "Hölderlinturm: the yellow tower on the river where the poet Hölderlin lived, now a small museum",
@@ -2789,7 +2749,7 @@
     "name": "Würzburg",
     "score": 7.7,
     "subtitle": "Germany",
-    "comment": "Very peaceful,main river feels calmer than other rivers for some reason",
+    "comment": "Very peaceful, the Main river feels calmer than other rivers for some reason. A baroque wine city with a UNESCO palace, a fortress on a vineyard hill and people drinking Franconian wine on the old bridge in the evening. Relaxed, less known than it deserves to be and with a good student life. The Romantic Road starts here and Frankfurt and Nuremberg are both about an hour away.",
     "ratings": {
       "charm": 8,
       "sights": 6,
@@ -2848,7 +2808,6 @@
       }
     ],
     "guide": {
-      "vibe": "A baroque wine city on the Main, with a UNESCO palace, a fortress on a vineyard hill and people drinking wine on the old bridge in the evening. It is relaxed and very pleasant, less famous than it deserves, and has a good student life. It also marks the start of the Romantic Road, the route that goes all the way down to Füssen.",
       "do": [
         "Würzburg Residenz (UNESCO): a baroque palace with Tiepolo's gigantic ceiling fresco above the staircase, plus the court garden behind it",
         "Festung Marienberg: the fortress above the vineyards, with a view over the city and the river. Walk up through the vineyards",
@@ -2870,7 +2829,7 @@
     "name": "Luxembourg",
     "score": 5.1,
     "subtitle": "Luxembourg",
-    "comment": "Interesting topology, almost nothing to do, just a checklist of visitng a new country",
+    "comment": "Interesting topology, almost nothing to do, just a checklist of visiting a new country. A compact and rich city built on cliffs and canyons, and the old fortress with the deep valleys going through the centre looks really unusual. A day is enough, it is expensive but not as crazy as Switzerland, and all public transport in the country is free, which is nice.",
     "ratings": {
       "charm": 6,
       "sights": 3,
@@ -2921,7 +2880,6 @@
       }
     ],
     "guide": {
-      "vibe": "A strange, compact, rich city built on cliffs and canyons. The old fortress and the deep valleys cutting through the centre make for a very unusual look, but the actual list of things to do is short. A day is enough for the old town, the valleys and the views, and then it is a checklist country to tick off. It is also the only place where all public transport is free.",
       "do": [
         "Chemin de la Corniche: a promenade on the old city wall, called the most beautiful balcony in Europe, looking down on the Grund valley",
         "Bock Casemates: the old underground fortress tunnels, a UNESCO site",
@@ -2944,7 +2902,7 @@
     "name": "Bonn",
     "score": 4.5,
     "subtitle": "Germany",
-    "comment": "There is pretty much nothing for tourists here, one of the more liveable cities of nrw but nothing more",
+    "comment": "There is pretty much nothing for tourists here, one of the more liveable cities of NRW but nothing more. Calm, green and flat university town on the Rhine that used to be the capital of West Germany, so it feels like a small city with a few big city leftovers. Best in spring when the cherry trees are blooming, and it is an easy half day trip from Cologne (25 minutes by train).",
     "ratings": {
       "charm": 4,
       "sights": 3,
@@ -2996,7 +2954,6 @@
       }
     ],
     "guide": {
-      "vibe": "A calm, green university town on the Rhine that was the capital of West Germany until 1990. Pleasant, tidy and easy to live in, with Beethoven as its main brand and a few really good museums, but it does not have the weight of a big tourist city. A nice day trip from Cologne, best in spring when the cherry trees bloom.",
       "do": [
         "Beethoven-Haus: the house where Beethoven was born, now a museum with instruments, letters and his ear trumpets",
         "Haus der Geschichte: a great, modern museum of post 1945 German history. Free entry to the main exhibition and one of the best museums in the area",
@@ -3019,7 +2976,7 @@
     "name": "Cologne",
     "score": 5.4,
     "subtitle": "Germany",
-    "comment": "A very lively city, but thats pretty much the only positive thing that I can tell about it, and the cologne cathedral of course while listening to Rammstein and getting out of the ubahn",
+    "comment": "A very lively city, but that's pretty much the only positive thing I can tell about it, and the Cologne Cathedral of course while listening to Rammstein and getting out of the U-Bahn. Most of the city was rebuilt after the war so it is not a pretty old town, but it is loud, friendly and a bit messy in a good way, and people are proud of their own beer and dialect. More about having a Kölsch in a brewhouse than ticking off sights. Carnival week is a different story, either come for it or avoid it completely.",
     "ratings": {
       "charm": 3,
       "sights": 7.5,
@@ -3079,7 +3036,6 @@
       }
     ],
     "guide": {
-      "vibe": "A loud, friendly and slightly messy big city on the Rhine that is proud of its own dialect and its own beer. Most of the city was rebuilt after the war, so it is not a pretty old town, but the cathedral is unbelievable and the city is very lively day and night. It is more about drinking a Kölsch and having a good time than about ticking off sights.",
       "do": [
         "Cologne Cathedral (Kölner Dom): the huge Gothic cathedral next to the main station. Climb the south tower (about 530 steps) for the view and visit the treasury inside",
         "Rhine promenade and the Hohenzollern Bridge, with the locks on the fence, and the view of the cathedral from the other side of the river (Deutz)",
@@ -3104,7 +3060,7 @@
     "name": "Aachen",
     "score": 5.9,
     "subtitle": "Germany",
-    "comment": "Nice little town, has a good atmosphere there is something charming about it, cute little town but not much to do",
+    "comment": "Nice little town, has a good atmosphere, there is something charming about it, cute little town but not much to do. Very old history (Charlemagne was here), a compact old town and a good student life, calm and a bit sleepy. The Christmas market is a good one. Easy on foot, close to the Dutch and Belgian borders so Maastricht is a short trip away, and try the Printen cookies.",
     "ratings": {
       "charm": 8,
       "sights": 5,
@@ -3156,7 +3112,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small and pretty city on the Dutch and Belgian border with a very old history. Charlemagne built his palace chapel here, which is now the cathedral, and he is buried here. It has hot springs, a good student life and a compact old town. It is calm, a bit sleepy and charming, and the city has very good Christmas market and Printen cookies.",
       "do": [
         "Aachen Cathedral (Aachener Dom): UNESCO, Charlemagne's palatine chapel with the octagonal dome, his marble throne and the golden shrine of Charlemagne. Plan to join a guided tour to see the throne",
         "Cathedral Treasury (Domschatzkammer) next to it, one of the most important church treasuries in Europe",
@@ -3179,7 +3134,7 @@
     "name": "Düsseldorf",
     "score": 6.7,
     "subtitle": "Germany",
-    "comment": "My favourite city in NRW, doesnt feel like one of them. Has a very strong asian scene, nice rhein river, good parks to walk at etc.but not much to do tbh",
+    "comment": "My favourite city in NRW, doesn't feel like one of them. Has a very strong Asian scene, nice Rhine river, good parks to walk at etc. but not much to do tbh. It is the wealthy, fashionable and relaxed sister of Cologne, a good city to just walk around and eat in (especially ramen), with a long Rhine promenade and an old town full of Altbier pubs. Cologne is 30 minutes away so they work as a pair.",
     "ratings": {
       "charm": 7.5,
       "sights": 5.5,
@@ -3231,7 +3186,6 @@
       }
     ],
     "guide": {
-      "vibe": "The wealthy, fashionable and relaxed sister of Cologne. It has a nice walk along the Rhine, an old town packed with Altbier pubs, the city's Japanese community with ramen restaurants, and parks. It does not feel like the rest of the Ruhr and NRW, and is a good city to just stroll and eat in, with a few good museums.",
       "do": [
         "Rhine promenade (Rheinuferpromenade) from the Old Town to the Rhine tower, the best stroll in the city",
         "Altstadt (the old town): the 'longest bar in the world', with brewhouses like Uerige, Schumacher and Füchschen serving Altbier by the glass",
@@ -3255,7 +3209,7 @@
     "name": "Krefeld",
     "score": 2.2,
     "subtitle": "Germany",
-    "comment": "best thing to do here is getting on a db train and leave",
+    "comment": "Best thing to do here is getting on a DB train and leave. A quiet and ordinary Lower Rhine city with no real reason to visit, and if you end up here anyway there are a couple of small stops (a moated castle, a Mies van der Rohe villa). Düsseldorf is only 25 minutes away so just go there.",
     "ratings": {
       "charm": 1.5,
       "sights": 1.5,
@@ -3298,7 +3252,6 @@
       }
     ],
     "guide": {
-      "vibe": "A quiet and ordinary Lower Rhine city once known as the 'velvet and silk city'. There is not much for a visitor, but Burg Linn, the old town of Linn and the Mies van der Rohe villas are decent small stops if you are nearby.",
       "do": [
         "Burg Linn: a moated medieval castle with a museum, in the old district of Linn. This is the best thing in the area",
         "Haus Lange and Haus Esters: two modernist villas by Mies van der Rohe, now art museums",
@@ -3317,7 +3270,7 @@
     "name": "Duisburg",
     "score": 1,
     "subtitle": "Germany",
-    "comment": "\"The room\" of cities. Its so bad that you should come and visit some day. The only place apk won a local election, only place in germany that you shouldn't drink tap water. Its so bad that its so good, would give here either 1 or 10",
+    "comment": "'The Room' of cities. It is so bad that you should come and visit some day. The only place apk won a local election, only place in Germany that you shouldn't drink tap water. It is so bad that it is so good, would give here either 1 or 10. Honestly the one good thing is the old steelworks turned into a park that is lit in colours at night, and the port is one of the biggest inland ports in the world. Come once with the right expectations (and don't plan to stay overnight) and it is a great story.",
     "ratings": {
       "charm": 1,
       "sights": 1,
@@ -3361,7 +3314,6 @@
       }
     ],
     "guide": {
-      "vibe": "A city that loves to be hated, and honestly that is part of the fun. The world's biggest inland port, steelworks, brown buildings and a very rough image, but it also has one of the coolest industrial parks in Germany and a nice renovated inner harbour. Come once with the right expectations and it is a good story.",
       "do": [
         "Landschaftspark Duisburg-Nord: a former steelworks turned into a park, where you can climb the blast furnace and walk through the pipes, and it is lit in colours at night. The best thing in the city",
         "Innenhafen: the renovated inner harbour with modern architecture, restaurants and the Küppersmühle art museum in an old mill",
@@ -3382,7 +3334,7 @@
     "name": "Essen",
     "score": 2.7,
     "subtitle": "Germany",
-    "comment": "The ugliest \"large\" city, again the best thing to do here is taking on a train and leave, but oh i forget every single db train in NRW has at least 40 minute delays sooo",
+    "comment": "The ugliest 'large' city, again the best thing to do here is taking a train and leave, but oh I forgot every single DB train in NRW has at least 40 minute delays sooo. To be fair the UNESCO coal mine (Zollverein) is really good, a big museum is free, and the south of the city by the lake is surprisingly green and wealthy. Come for that, not for the city, and keep your schedule loose.",
     "ratings": {
       "charm": 2,
       "sights": 2,
@@ -3440,7 +3392,6 @@
       }
     ],
     "guide": {
-      "vibe": "The industrial heart of the Ruhr: coal, steel and the Krupp family. The city is not pretty and large parts are anonymous postwar blocks, but the industrial heritage is world class, and the south of the city by the lake is surprisingly green and wealthy. Come for Zollverein, not for the old town.",
       "do": [
         "Zollverein Coal Mine Industrial Complex (UNESCO): a former coal mine and coking plant in a Bauhaus style, with the Ruhr Museum inside the old coal washing plant (the long escalator is great), the Red Dot Design Museum and a ice rink in winter. Plan half a day",
         "Museum Folkwang: one of the best art museums in Germany, and entry to the permanent collection is free",
@@ -3462,7 +3413,7 @@
     "name": "Bochum",
     "score": 2.6,
     "subtitle": "Germany",
-    "comment": "I have never seen an uni campus that bad, it is as if brutalism was born there, took a piss in the libraries toilet and left the city",
+    "comment": "I have never seen an uni campus that bad, it is as if brutalism was born there, took a piss in the library's toilet and left the city. A normal Ruhr city that was rebuilt after the war and never really became pretty, a student town and a football town. The mining museum is the one real reason to stop, and Essen and Dortmund are both 15 to 25 minutes away by train.",
     "ratings": {
       "charm": 1.5,
       "sights": 1.5,
@@ -3512,7 +3463,6 @@
       }
     ],
     "guide": {
-      "vibe": "A normal Ruhr city that was rebuilt after the war and did not become pretty. It is a student town, a football town and a music town (Herbert Grönemeyer's 'Bochum' song), and the Ruhr University campus is one of the strongest examples of 1960s concrete architecture. The one sight to come for is the Mining Museum.",
       "do": [
         "Deutsches Bergbau-Museum: the German Mining Museum, with a real show mine below the museum and a view platform on the old headframe tower. The best museum in the city",
         "Zeche Hannibal and the Jahrhunderthalle: the industrial heritage sites turned into culture venues",
@@ -3532,7 +3482,7 @@
     "name": "Gelsenkirchen",
     "score": 2.9,
     "subtitle": "Germany",
-    "comment": "Just see the schalke arena and leave",
+    "comment": "Just see the Schalke arena and leave. It is a football city above all else, so a match day is the best time to feel the atmosphere. A half day is plenty.",
     "ratings": {
       "charm": 2,
       "sights": 3,
@@ -3581,7 +3531,6 @@
       }
     ],
     "guide": {
-      "vibe": "A hard Ruhr city and a football city above all else: Schalke 04 is the heart of the place. There is not much else for tourists, but the stadium is huge and the zoo (Zoom) is genuinely good. A half day is plenty.",
       "do": [
         "Veltins-Arena: the home of Schalke 04. Take a stadium tour or go for a match. The Schalke museum is next to it",
         "ZOOM Erlebniswelt: a zoo split into three worlds (Africa, Asia and Alaska), considered one of the best in Germany",
@@ -3599,7 +3548,7 @@
     "name": "Dortmund",
     "score": 4.9,
     "subtitle": "Germany",
-    "comment": "Actually one of the better cities in NRW, you have a very cool car/burger place and signal iduna park to see, but still an average city",
+    "comment": "Actually one of the better cities in NRW, you have a very cool car/burger place and Signal Iduna Park to see, but still an average city. Big, honest Ruhr city that is better than its reputation, friendly, energetic and football crazy (the city turns yellow and black on a match day) with a decent food and nightlife scene. Not pretty, but you will not be bored for a day or two, and there is a big Christmas tree in December.",
     "ratings": {
       "charm": 3,
       "sights": 4,
@@ -3657,7 +3606,6 @@
       }
     ],
     "guide": {
-      "vibe": "A big, honest Ruhr city that is better than its reputation. It is not pretty, but it is friendly, energetic, football crazy and has a decent restaurant and nightlife scene. Borussia Dortmund is the centre of its identity and you feel it everywhere.",
       "do": [
         "Signal Iduna Park: the BVB stadium, with the famous Yellow Wall, great for a tour or a match day",
         "German Football Museum (Deutsches Fußballmuseum) opposite the main station",
@@ -3680,7 +3628,7 @@
     "name": "Weeze",
     "score": 2.4,
     "subtitle": "Germany",
-    "comment": "Ryanairport, one of the final bosses of deutsches bahn, it once took us more than 8 hours to commute for a place that is around 3 hours of distance.",
+    "comment": "Ryanairport, one of the final bosses of Deutsche Bahn, it once took us more than 8 hours to commute to a place that is around 3 hours of distance. Otherwise just a tiny village in flat and quiet Niederrhein countryside, so the only thing to figure out is how to get away from it. Check the train connection before you land, especially late in the evening, and give yourself a lot of extra time.",
     "ratings": {
       "charm": 2.5,
       "sights": 1,
@@ -3717,7 +3665,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small village at the Dutch border that exists, for most travellers, as the Ryanair airport officially marketed as 'Düsseldorf'. The area around it is flat, green and quiet Niederrhein countryside with moated castles. There is not much to do, and it is mostly useful to know how to get away from it.",
       "do": [
         "Schloss Wissen: a moated neo-Gothic castle just south of the village, with a park, the nicest thing in the area",
         "St. Cyriakus church in the village centre",
@@ -3734,14 +3681,14 @@
   },
   {
     "name": "Münster",
-    "score": 8.6,
+    "score": 8.4,
     "subtitle": "Germany",
-    "comment": "I dont know why this place is at NRW, has nothing to do with NRW, they should divide these states more. The greenest, most bikeable city i have seen. If this was a rating of liveable cities it would be my number 2 or 3 in germany.",
+    "comment": "I don't know why this place is in NRW, it has nothing to do with NRW, they should divide these states more. The greenest, most bikeable city I have seen. If this was a rating of liveable cities it would be my number 2 or 3 in Germany. Calm, polite, full of students and bicycles, with an old town that was rebuilt exactly as it was. Perfect for a slow weekend, rent a bike (a 'Leeze') and just ride around, and respect the bike lanes.",
     "ratings": {
       "charm": 8.5,
       "sights": 7.5,
       "food": 6,
-      "nature": 6.5,
+      "nature": 7.5,
       "walk": 10,
       "afford": 8
     },
@@ -3795,7 +3742,6 @@
       }
     ],
     "guide": {
-      "vibe": "The bike capital of Germany: more bicycles than people, a green ring road on the old city walls, an old town that was rebuilt exactly as it was, and a big student life. Calm, polite and very liveable, and the city does not really feel like the rest of NRW. A nice place for a slow weekend, a Sunday brunch and long bike rides.",
       "do": [
         "Prinzipalmarkt: the main street with gabled houses and arcades, rebuilt after the war",
         "St. Paul's Cathedral (Dom) with its astronomical clock, and the Domplatz market on Wednesdays and Saturdays",
@@ -3819,7 +3765,7 @@
     "name": "Dülmen & Coesfeld & Epe",
     "score": 3.1,
     "subtitle": "Germany",
-    "comment": "Cute little towns, nothing significant but there is something peaceful visiting those places. Especially their cemeteries are very peaceful and well taken care of",
+    "comment": "Cute little towns, nothing significant but there is something peaceful about visiting those places. Especially their cemeteries are very peaceful and well taken care of. Very quiet, with church towers, bakery cafes and bike paths between the fields, and the herd of wild horses near Dülmen is the one famous thing. A nice slow day, best by bike, and a lot of shops are closed on Sundays.",
     "ratings": {
       "charm": 5.5,
       "sights": 1.5,
@@ -3858,7 +3804,7 @@
       },
       {
         "title": "Coesfeld Fußgängerzone",
-        "author": "",
+        "author": "Stahlkocher",
         "license": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Coesfeld_Fu%C3%9Fg%C3%A4ngerzone.jpg"
       },
@@ -3876,7 +3822,6 @@
       }
     ],
     "guide": {
-      "vibe": "Three small, quiet places in the Münsterland and the Westphalian countryside. Very rebuilt, very peaceful, with church towers, bakery cafes and bike paths between fields. Nothing to tick off, but a nice slow day. Dülmen is the best known, because of the herd of wild horses nearby.",
       "do": [
         "Dülmen: Wildpferdebahn Merfeld, a nature reserve with a herd of wild horses that roam free. The annual horse catch is in late May",
         "Dülmen: the market square and the cemeteries, which are quiet and well kept",
@@ -3895,7 +3840,7 @@
     "name": "Steinfurt & Borghorst & Altenberge",
     "score": 3,
     "subtitle": "Germany",
-    "comment": "Another list of cute little towns, slightly smaller than the D C E trio but with more food options, but basically just some peaceful towns",
+    "comment": "Another list of cute little towns, slightly smaller than the D C E trio but with more food options, but basically just some peaceful towns. All three are on the same railway line between Münster and Enschede so you can hop between them easily, and the nicest part is the castle area of Burgsteinfurt. Nothing is open late, so plan your food stop earlier.",
     "ratings": {
       "charm": 3.5,
       "sights": 1.5,
@@ -3953,7 +3898,6 @@
       }
     ],
     "guide": {
-      "vibe": "Another set of peaceful Münsterland towns, all on the same railway line between Münster and Enschede. Burgsteinfurt, the part of Steinfurt with the castle and the park, is the nicest one. Borghorst and Altenberge are small and low key, but have enough cafes and kebab or bakery options for a stop.",
       "do": [
         "Burgsteinfurt: Schloss Burgsteinfurt, a moated castle that is still in the hands of the princely family, and the town around it",
         "Bagno: a forested park on the edge of Burgsteinfurt with a historical concert hall, from the 18th century and one of the oldest free-standing ones in Europe",
@@ -3972,7 +3916,7 @@
     "name": "Gronau & Glanerburg",
     "score": 3.6,
     "subtitle": "Germany",
-    "comment": "Nothing to do, but for some reason really really good döner places in these random ass towns",
+    "comment": "Nothing to do, but for some reason really really good döner places in these random ass towns. Two border towns that are practically one, Gronau on the German side and Glanerbrug on the Dutch side, with only a small stream in between. The border thing is kinda fun, it is cheap, and Enschede is only 10 km away so it combines easily.",
     "ratings": {
       "charm": 4,
       "sights": 2,
@@ -4009,13 +3953,12 @@
       },
       {
         "title": "Gronau St. Antonius",
-        "author": "",
+        "author": "Stahlkocher",
         "license": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Gronau_St._Antonius.jpg"
       }
     ],
     "guide": {
-      "vibe": "Two border towns that are practically one: Gronau on the German side and Glanerbrug (part of Enschede) on the Dutch side, separated by a small stream. Not touristy at all, but the border atmosphere is fun and the döner places are the reason to come.",
       "do": [
         "Rock'n'Pop Museum in Gronau, a museum on rock history. The city is the birthplace of the singer Udo Lindenberg",
         "Drilandsee, an artificial lake from the 1970s, for a walk or a swim",
@@ -4034,7 +3977,7 @@
     "name": "Ochtrup",
     "score": 4.4,
     "subtitle": "Germany",
-    "comment": "The man the myth the legend, my favourite city, i wish I gave 10 points. Probably the weirdest place, like why do they have the best restaurant in europe, the first church that i saw with a fully automatic sensor door, first church with fully ruby colored stained glasses, the best outlet with best discounts, the best tedi to hoard hot wheels etc. and a pretty nice park too. Just so weird and good. But have to give it a 4 as it doesnt have a strong touristic catch, although i would recommend it to everybody",
+    "comment": "The man, the myth, the legend, my favourite city, I wish I gave 10 points. Probably the weirdest place, like why do they have the best restaurant in Europe, the first church that I saw with a fully automatic sensor door, the first church with fully ruby coloured stained glass, the best outlet with the best discounts, the best Tedi to hoard Hot Wheels etc. and a pretty nice park too. Just so weird and good. But I have to give it a 4 as it doesn't have a strong touristic catch, although I would recommend it to everybody. It is on the same Münster to Enschede line as Gronau and Steinfurt so it is easy to combine, and a lot of places close early so check the hours.",
     "ratings": {
       "charm": 7,
       "sights": 2.5,
@@ -4072,7 +4015,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small Westphalian town with a strangely high number of oddities for its size, probably the weirdest place on this list in a good way. It has a pottery tradition, a big neo-Gothic church, a pretty little park and a few spots that turn out better than anybody would expect. Not a classic tourist place, but easy to recommend if you are in the area.",
       "do": [
         "Töpfermuseum (the pottery museum) in an old potter family's house, with authentic furniture and old objects, including the quirky seven-handled pot",
         "St. Lamberti church: a neo-Gothic church from 1873, with colourful stained glass",
@@ -4089,15 +4031,15 @@
   },
   {
     "name": "Berlin",
-    "score": 9.3,
+    "score": 9.4,
     "subtitle": "Germany",
-    "comment": "Very overhated city. I think the best set of museums there is, so many high quality options. Nice parks, sights, much to do, lively, has something for every kind of person. There are better. cities to live in, but from a touristic perspective berlin is so good",
+    "comment": "Very overhated city. I think it has the best set of museums there is, so many high quality options. Nice parks, sights, much to do, lively, has something for every kind of person. There are better cities to live in, but from a touristic perspective Berlin is so good. It is big, rough, sprawling and never really finished, there is no single postcard centre so you see it in pieces, and that is fine. Not that expensive compared to other capitals, a lot of different food (and good döner) and a pretty good nightlife. Public transport is the way to go, and a lot of museums are closed on Mondays.",
     "ratings": {
       "charm": 6.5,
       "sights": 9.5,
       "food": 7,
-      "nature": 6.5,
-      "walk": 7,
+      "nature": 6,
+      "walk": 8,
       "afford": 7
     },
     "lat": 52.522529,
@@ -4151,7 +4093,6 @@
       }
     ],
     "guide": {
-      "vibe": "Big, rough, sprawling, never finished and always hated by people who have not spent enough time there. It has the best set of museums in Germany, the history of the 20th century layered on every street, big parks, a food scene from every corner of the world, and a nightlife that does not stop. There is no single postcard centre, so you see it in pieces, and that is fine.",
       "do": [
         "Museum Island (UNESCO): five museums on one island. Neues Museum (Nefertiti), Alte Nationalgalerie, Bode Museum and Altes Museum are great, and the Pergamon Museum is partly closed for renovation, so check what is open before booking",
         "Brandenburg Gate, the Reichstag and its glass dome (free, but register in advance), and the Memorial to the Murdered Jews of Europe",
@@ -4177,12 +4118,12 @@
     "name": "Potsdam",
     "score": 9.3,
     "subtitle": "Germany",
-    "comment": "A very magical place, probably the city that felt most like a royalty to me. This city should be the capital of whatever european royalty you are, so chique and high class",
+    "comment": "A very magical place, probably the city that felt most like royalty to me. This city should be the capital of whatever European royalty you are, so chic and high class. Calm, green, a bit posh and full of palaces, parks and lakes, and a nice contrast to Berlin which is only 30 minutes away. One day is enough for the main sights but a second day lets you slow down. Go early, the palace tickets are timed, and many palaces are closed on Mondays.",
     "ratings": {
-      "charm": 9.5,
-      "sights": 8,
-      "food": 5,
-      "nature": 6.5,
+      "charm": 10,
+      "sights": 7,
+      "food": 3,
+      "nature": 7,
       "walk": 9.5,
       "afford": 6
     },
@@ -4236,7 +4177,6 @@
       }
     ],
     "guide": {
-      "vibe": "The royal city. Frederick the Great's Prussia built a dream of palaces, parks and lakes here, and it looks like it. Elegant, calm, green and a little posh. A perfect contrast to Berlin, which is only 30 minutes away. One day is enough for the main sights, but a second day lets you slow down.",
       "do": [
         "Sanssouci Palace and Park (UNESCO): Frederick the Great's summer palace on top of a vineyard terrace, with the Picture Gallery, the Orangery and the Chinese House in the park",
         "Neues Palais: the huge baroque palace at the other end of the park, a show of royal power",
@@ -4258,13 +4198,13 @@
   },
   {
     "name": "Dresden",
-    "score": 9.3,
+    "score": 9.1,
     "subtitle": "Germany",
-    "comment": "The only thing I can say is that this place would probably be the most stunning (in terms of historical \"doku\") if it wasn't bombed so heavily during ww2. Even now, its just stunning, such a great vibe",
+    "comment": "The only thing I can say is that this place would probably be the most stunning (in terms of historical 'doku') if it wasn't bombed so heavily during WW2. Even now, it's just stunning, such a great vibe. A lot of the old town has been rebuilt and it looks great, and across the river there is an alternative neighbourhood, which gives the city a nice balance. The Christmas market is one of the oldest in Germany so winter is a good time to come.",
     "ratings": {
       "charm": 9.5,
       "sights": 7.5,
-      "food": 6,
+      "food": 5,
       "nature": 5.5,
       "walk": 9,
       "afford": 7
@@ -4319,7 +4259,6 @@
       }
     ],
     "guide": {
-      "vibe": "Called Florence on the Elbe, and it was one of the most beautiful baroque cities in Europe before the 1945 bombing. Much of the old town has since been rebuilt, with the Frauenkirche as the symbol, and it looks stunning. The Neustadt on the other side of the river is an alternative neighbourhood, which gives the city a very good balance.",
       "do": [
         "Frauenkirche: rebuilt from a pile of rubble and finished in 2005, a symbol of reconciliation. Climb the dome for the view",
         "Zwinger Palace and the Old Masters Picture Gallery (Raphael's Sistine Madonna, the angels in the corner)",
@@ -4343,7 +4282,7 @@
     "name": "Leipzig",
     "score": 7.5,
     "subtitle": "Germany",
-    "comment": "An unexpectedly cool city. For some reason vibes were there, very chill, spacious, fresh, positive vibes overall. I wish it was in west germany, would be one of the most livable cities in germany definitely.",
+    "comment": "An unexpectedly cool city. For some reason vibes were there, very chill, spacious, fresh, positive vibes overall. I wish it was in west Germany, would be one of the most livable cities in Germany definitely. A lot of music and revolution history, a young and creative scene around the old cotton mills, lakes right at the edge of the city, and it is a lot cheaper than the west. People call it the new Berlin without the chaos, and that kinda fits.",
     "ratings": {
       "charm": 7.5,
       "sights": 5.5,
@@ -4402,7 +4341,6 @@
       }
     ],
     "guide": {
-      "vibe": "A city that surprised nearly everyone: young, spacious, fresh and full of cultural history. Bach was the cantor here, the Peaceful Revolution of 1989 started on its streets, and it has a lively scene around the old cotton mills. People often call it the new Berlin without the chaos, and it is much cheaper.",
       "do": [
         "Nikolaikirche: the church where the Monday prayers grew into the 1989 demonstrations that helped end the GDR. The pillars inside look like palm trees",
         "Thomaskirche and the Bach Museum: Bach worked here for 27 years and he is buried here. The Thomanerchor sings on certain days",
@@ -4424,16 +4362,16 @@
   },
   {
     "name": "Prague",
-    "score": 9.4,
+    "score": 9.2,
     "subtitle": "Czechia",
-    "comment": "A fairytale of a town, but also a big one. A lot of things to do, so many different sights to see, and such a great historical touch. However, very crowded, and a little bit overrated, and everywhere smells weed",
+    "comment": "A fairytale of a town, but also a big one. A lot of things to do, so many different sights to see, and such a great historical touch. However, very crowded, and a little bit overrated, and everywhere smells like weed. Still really beautiful if you do it right: go to the bridge at sunrise, walk into the quieter neighbourhoods and give it at least three days. Beer is cheap, avoid the exchange offices, pay by card or in crowns and watch out for tourist traps (trdelník is not really Czech). Spring or autumn is better than summer or Christmas.",
     "ratings": {
       "charm": 9.5,
       "sights": 9,
       "food": 7.5,
-      "nature": 6,
+      "nature": 7.5,
       "walk": 9,
-      "afford": 5
+      "afford": 6
     },
     "lat": 50.083643,
     "lng": 14.424903,
@@ -4485,7 +4423,6 @@
       }
     ],
     "guide": {
-      "vibe": "A real fairytale city: a huge castle on a hill, a gothic bridge with statues, a medieval astronomical clock and old streets that survived two world wars intact. It is crowded and touristy in the centre, and there are stag parties and shops with trdelník and cannabis smells everywhere, but it also stays one of the most beautiful big cities in Europe. Give it at least three days, and walk into the quieter neighbourhoods.",
       "do": [
         "Prague Castle and St. Vitus Cathedral: the biggest castle complex in the world, with the Golden Lane and views over the red roofs",
         "Charles Bridge: go at sunrise, before it becomes a market of selfie sticks",
@@ -4509,9 +4446,9 @@
   },
   {
     "name": "Girona",
-    "score": 8.9,
+    "score": 8.7,
     "subtitle": "Spain",
-    "comment": "One of the most underrated cities in europe by far. Has historical cites, nice parks, nice cathedrals etc. Good food good weather overall good vibes, %100 recommend",
+    "comment": "One of the most underrated cities in Europe by far. Has historical sites, nice parks, nice cathedrals etc. Good food, good weather, overall good vibes, 100% recommend. A medieval town that is not overrun by tourists (yet), calmer and cheaper than Barcelona, with the Costa Brava beaches and the Pyrenees nearby. Easy as a day trip from Barcelona (40 minutes by fast train) but better to stay a night.",
     "ratings": {
       "charm": 9,
       "sights": 7,
@@ -4552,7 +4489,7 @@
       },
       {
         "title": "GironaPasseigDeLaMuralla",
-        "author": "",
+        "author": "Gyrofrog",
         "license": "CC BY-SA 2.5",
         "url": "https://commons.wikimedia.org/wiki/File:GironaPasseigDeLaMuralla.jpg"
       },
@@ -4570,7 +4507,6 @@
       }
     ],
     "guide": {
-      "vibe": "A really nice medieval town in Catalonia that is still not overrun by tourists. Colourful houses on the river, a Jewish quarter, a big cathedral up a flight of steps, walls you can walk along and plenty of cafes in the old streets. It is calmer than Barcelona, and cheaper, with the Costa Brava beaches and the Pyrenees nearby.",
       "do": [
         "Cases de l'Onyar: the colourful houses along the river, best seen from the Eiffel bridge or the Pont de Pedra",
         "Girona Cathedral: climb the 90 steps up from the square, and see the cloister and the Tapestry of Creation. Scenes in Game of Thrones were filmed on the steps",
@@ -4593,14 +4529,14 @@
     "name": "Barcelona",
     "score": 9.8,
     "subtitle": "Spain",
-    "comment": "The point is 9.8 purely because of la sagrada familia. By far the most stunning manmade thing I have seen. By far the best manmade sight I have visited. Even if it was located at Duisburg, the city would get 9.5+ just to witness it, I must admit i am very biased. But, even without it, it is a nice city. with a lot to do, good food and good weather. However, incredibly crowded and pretty expensive, with locals creating (to some extend justified) problems with tourists & expats",
+    "comment": "The point is 9.8 purely because of La Sagrada Família. By far the most stunning man made thing I have seen, and the best man made sight I have visited. Even if it was located in Duisburg the city would get 9.5+ just to witness it, I must admit I am very biased. But even without it, it is a nice city with a lot to do, good food and good weather. However, incredibly crowded and pretty expensive, with locals creating (to some extent justified) problems with tourists & expats, so be a respectful guest. Watch your bag and phone, pickpockets are a real thing here, book the big sights a few days ahead, and spring or autumn is better than the summer heat.",
     "ratings": {
       "charm": 7.5,
       "sights": 10,
       "food": 8.5,
       "nature": 7,
       "walk": 7,
-      "afford": 6
+      "afford": 5.5
     },
     "lat": 41.396968,
     "lng": 2.163218,
@@ -4653,7 +4589,6 @@
       }
     ],
     "guide": {
-      "vibe": "A huge, fun, beautiful city by the sea, with the Sagrada Família (easily the most stunning man made thing you can visit) and a lot of Gaudí and Modernisme in between. It has beaches, mountains, markets, tapas bars and parks. The downside is mass tourism: crowded, pricey, pickpockets everywhere, and locals who are increasingly fed up, so be a respectful guest.",
       "do": [
         "Sagrada Família: Gaudí's basilica, still under construction. Book the tickets in advance and add the towers if you can. The interior with the forest-like columns and the stained glass is out of this world",
         "Park Güell and Casa Batlló and Casa Milà (La Pedrera): the other major Gaudí buildings, all need booking in advance",
@@ -4677,16 +4612,16 @@
   },
   {
     "name": "Paris",
-    "score": 9.6,
+    "score": 9.5,
     "subtitle": "France",
-    "comment": "Another overhated city. I agree that its not the cleanest or \"chicque\"est, and overall an \"overrated\" city in terms of social media exposure, but louvre itself is enough to spend 2 days here. Incredible museums, a lot of sights to see, good food scene and this city can make every kind of person happy",
+    "comment": "Another overhated city. I agree that it's not the cleanest or the most 'chic'est, and overall an 'overrated' city in terms of social media exposure, but the Louvre itself is enough to spend 2 days here. Incredible museums, a lot of sights to see, good food scene, and this city can make every kind of person happy. You could spend a week and still have a list. It is expensive, the metro smells, and you should watch your pockets (and ignore the bracelet guys around Montmartre), but walking along the Seine is free and probably the best thing to do. Book the Louvre and the Eiffel Tower in advance, and August is best avoided.",
     "ratings": {
       "charm": 6,
       "sights": 10,
       "food": 8,
       "nature": 5,
       "walk": 7,
-      "afford": 7
+      "afford": 5.5
     },
     "lat": 48.848413,
     "lng": 2.337413,
@@ -4739,7 +4674,6 @@
       }
     ],
     "guide": {
-      "vibe": "The most overhated city in Europe. Yes it is expensive, a bit dirty, and the metro smells, but it has the most impressive collection of museums and architecture of any city, and it still delivers in every category: art, food, parks, walks along the river and neighbourhoods that all feel different. You could spend a week and still have a list.",
       "do": [
         "Louvre: plan a whole day or two half days. Skip the Mona Lisa queue at least once, and wander the Egyptian, Greek and French painting wings",
         "Musée d'Orsay (the best Impressionist collection) and the Orangerie with Monet's Water Lilies",
@@ -4765,7 +4699,7 @@
     "name": "Brussels",
     "score": 6.3,
     "subtitle": "Belgium",
-    "comment": "Something is off with this city. No one ever likes it, i dont like it, it has a wrong feeling. But, there is both the modern skyline and also some historical touch to it, and kinda like the old city parts",
+    "comment": "Something is off with this city. No one ever likes it, I don't like it, it has a wrong feeling. But there is both the modern skyline and also some historical touch to it, and I kinda like the old city parts. A mixed bag of a capital, a nice old square and art nouveau houses right next to brutalist EU buildings and concrete, a bit grimy and unfinished. More good food (frites, waffles, chocolate) and museums than its reputation suggests, and it works best as a base for Ghent, Bruges and Antwerp. Watch your belongings around the big train stations.",
     "ratings": {
       "charm": 4,
       "sights": 6.5,
@@ -4822,7 +4756,6 @@
       }
     ],
     "guide": {
-      "vibe": "A mixed bag of a capital: a gorgeous Grand-Place, art nouveau townhouses, chocolate everywhere and brutalist EU buildings and concrete right next to them. It feels unfinished and a bit grimy, and a lot of people do not warm up to it, but it has more good museums and food than its reputation suggests. Give it a day or two, then use it as a base for Ghent, Bruges and Antwerp.",
       "do": [
         "Grand-Place: one of the most beautiful squares in Europe, with the guild houses and the town hall tower. Go in the evening when it is lit up",
         "Manneken Pis (the little statue), the Galeries Royales Saint-Hubert (a glass covered shopping arcade) and the chocolate shops along the way",
@@ -4845,16 +4778,16 @@
   },
   {
     "name": "Antwerp",
-    "score": 9.1,
+    "score": 9,
     "subtitle": "Belgium",
-    "comment": "Another one of the most underrated cities out there. Very good artistic history, nice historical \"doku\", vibes are good and probably the best train station i have seen. The city feels correct. Very good food options, would definitely live there. For some reason we saw a lot of competitive Jewish persons throughout the city idk why",
+    "comment": "Another one of the most underrated cities out there. Very good artistic history, nice historical 'doku', vibes are good and probably the best train station I have seen. The city feels correct. Very good food options, would definitely live there. A relaxed port city with a well known fashion scene and the diamond trade, real and lived in, less polished than Bruges and less sleepy than Ghent. Easy day trip from Brussels and most things are walkable. For some reason we saw a lot of competitive Jewish persons throughout the city idk why.",
     "ratings": {
-      "charm": 9,
-      "sights": 7.5,
+      "charm": 9.5,
+      "sights": 7,
       "food": 9,
       "nature": 5,
       "walk": 9.5,
-      "afford": 8
+      "afford": 7
     },
     "lat": 51.217624,
     "lng": 4.410916,
@@ -4906,7 +4839,6 @@
       }
     ],
     "guide": {
-      "vibe": "A relaxed port city with big art history (Rubens lived here), a famous fashion scene, the diamond trade and probably the best train station in the world. It feels real and lived in, less polished than Bruges and less sleepy than Ghent. It is a good city for food, shopping, museums and long evenings.",
       "do": [
         "Antwerpen-Centraal: the train station is a destination in itself, a cathedral of iron and stone. Look at it from the platforms and from the upper levels",
         "Grote Markt with the Brabo Fountain and the guild houses, and the Cathedral of Our Lady with three Rubens paintings and a huge tower",
@@ -4929,16 +4861,16 @@
   },
   {
     "name": "Ghent",
-    "score": 9.1,
+    "score": 9,
     "subtitle": "Belgium",
-    "comment": "The most underrated city in Europe by far. So good, great vibes, great food, great streets, a lot of good historical sites to see, lively clean fresh, almost everything about here is positive. One of the most livable cities I have visited",
+    "comment": "The most underrated city in Europe by far. So good, great vibes, great food, great streets, a lot of good historical sites to see, lively, clean, fresh, almost everything about here is positive. One of the most livable cities I have visited. It has the charm of Bruges but people actually live here, with a big student population that keeps it young and a really good vegetarian food scene. Small and bike friendly, 35 minutes from Brussels, and the best time is the evening when the buildings are lit and the day trippers are gone.",
     "ratings": {
       "charm": 9.5,
       "sights": 7,
       "food": 8,
       "nature": 5,
       "walk": 9.5,
-      "afford": 8
+      "afford": 7
     },
     "lat": 51.051932,
     "lng": 3.730925,
@@ -4991,7 +4923,6 @@
       }
     ],
     "guide": {
-      "vibe": "The best of Flanders without the crowds. A medieval centre with canals, a proper castle in the middle and a huge student population who keep it lively, clean and fresh. It has the historic charm of Bruges, but people really live here, and there are bars, galleries, markets and green spots to go with it.",
       "do": [
         "Graslei and Korenlei: the medieval quays, best seen from St. Michael's Bridge at sunset",
         "Gravensteen: a real medieval castle of the Counts of Flanders in the middle of the city, climb the walls",
@@ -5015,7 +4946,7 @@
     "name": "Bruges",
     "score": 9,
     "subtitle": "Belgium",
-    "comment": "Its like a fucking fairytale or something",
+    "comment": "It's like a fucking fairytale or something. Canals, swans, medieval brick houses and church towers, it looks like a film set but it is real. Crowded and touristy at midday, but if you get up early or stay for the evening it is truly magical. Stay one night if you can and walk the side streets instead of the main tourist routes. Christmas and Easter are lovely but busy.",
     "ratings": {
       "charm": 9,
       "sights": 6,
@@ -5074,7 +5005,6 @@
       }
     ],
     "guide": {
-      "vibe": "Looks like a film set, except it is real. Canals, swans, medieval brick houses, church towers and cobbled squares make it one of the most perfectly kept medieval cities in Europe. Yes, it is crowded at midday and heavily touristy, but if you get up early or stay for the evening it is truly magical.",
       "do": [
         "Markt square and the Belfry: climb the 366 steps for the view of the city",
         "Burg square and the Basilica of the Holy Blood, and the City Hall with the gothic hall",
@@ -5100,7 +5030,7 @@
     "name": "Eindhoven",
     "score": 3,
     "subtitle": "Netherlands",
-    "comment": "Not only that it has the disadvantage of being in the Netherlands, but it doesnt even have the good parts of being Netherlands.",
+    "comment": "Not only that it has the disadvantage of being in the Netherlands, but it doesn't even have the good parts of being Netherlands. A modern tech and design city built around Philips (and ASML), and almost nothing old is left since it was bombed and rebuilt, so it feels grey and practical. Fine for a design weekend but there is nothing here to travel for. It is a transport hub so you mostly just end up passing through.",
     "ratings": {
       "charm": 3,
       "sights": 2,
@@ -5149,7 +5079,6 @@
       }
     ],
     "guide": {
-      "vibe": "A modern tech and design city, built around Philips and now ASML. There is almost nothing old left (it was bombed and rebuilt), so it is a grey and practical place that is good for a design weekend and for the university crowd, but does not have the canals and gables people come to the Netherlands for.",
       "do": [
         "Van Abbemuseum: one of the best modern art museums in the Netherlands",
         "Strijp-S: the former Philips factory area turned into a creative district, with restaurants, shops and design studios",
@@ -5170,7 +5099,7 @@
     "name": "Rotterdam",
     "score": 4.5,
     "subtitle": "Netherlands",
-    "comment": "Doesnt feel like netherlands, very large and spacious and modern. Vibes were okay, but like no reason to come here",
+    "comment": "Doesn't feel like the Netherlands, very large and spacious and modern. Vibes were okay, but like no reason to come here. It went all in on modern architecture after the bombing in 1940 so it looks more like a mini New York than a canal city. Interesting if you like architecture, a bit soulless for anything else, and half a day or a day is enough, with Delft and The Hague as easy additions.",
     "ratings": {
       "charm": 6,
       "sights": 4,
@@ -5227,7 +5156,6 @@
       }
     ],
     "guide": {
-      "vibe": "The Dutch city that went all in on modern architecture after the bombing of 1940. Skyscrapers, bridges, cube houses and a giant food hall make it look more like a New York in miniature than the typical canal city. It is spacious and rough around the edges. Interesting for architecture, a bit soulless for anything else.",
       "do": [
         "Markthal: a horseshoe shaped market hall with a huge painted ceiling and food from around the world",
         "Cube Houses (Kubuswoningen): tilted cube apartments, and one is open as a show house",
@@ -5251,7 +5179,7 @@
     "name": "The Hague",
     "score": 6,
     "subtitle": "Netherlands",
-    "comment": "One of the better cities in Netherlands to visit, has some very good museums and a nice pier",
+    "comment": "One of the better cities in the Netherlands to visit, has some very good museums and a nice pier. It is the seat of government (not the capital) with a long beach attached, stately, calm and a bit posh, with a lot of diplomats and good Indonesian food. A nicer day trip than most people think, and Delft is only 15 minutes away.",
     "ratings": {
       "charm": 6.5,
       "sights": 6.5,
@@ -5309,7 +5237,6 @@
       }
     ],
     "guide": {
-      "vibe": "The seat of government (not the capital), the city of peace and justice, and with a long beach tacked on. It is stately, calm and a bit posh, with good museums and a mix of Dutch, Indonesian and diplomat influences. It is a nicer day trip than most people think.",
       "do": [
         "Mauritshuis: a small museum with Vermeer's Girl with a Pearl Earring and Rembrandt's The Anatomy Lesson, the top of Dutch painting in an elegant building",
         "Binnenhof and the Ridderzaal (the Hall of Knights): the Dutch parliament buildings, around the Hofvijver pond",
@@ -5333,7 +5260,7 @@
     "name": "Utrecht",
     "score": 5.3,
     "subtitle": "Netherlands",
-    "comment": "Fake amsterdam. Lately they want to frame this city as \"oh this is just like amsterdam but without the crowd\" but it is crowded anyways, not much to do, some nice canals and sights but just that",
+    "comment": "Fake Amsterdam. Lately they want to frame this city as 'oh this is just like Amsterdam but without the crowd' but it is crowded anyways, not much to do, some nice canals and sights but just that. The nice difference is the canals with cafes right at water level. More student than tourist, easy to walk and quite pleasant, and fine as a half day from Amsterdam (25 minutes). Watch out for the cyclists.",
     "ratings": {
       "charm": 7,
       "sights": 4,
@@ -5384,7 +5311,6 @@
       }
     ],
     "guide": {
-      "vibe": "The little sister of Amsterdam, with the same canals, but with sunken wharf cellars (werven) where cafes sit right on the water. It is more student than tourist, easy to walk and quite pleasant, but also more crowded than its marketing suggests. A good half day trip from Amsterdam.",
       "do": [
         "Dom Tower: the tallest church tower in the country at 112 metres, climb it for the view",
         "Oudegracht: the old canal with the sunken wharf cellars, the best part of the city, walk it and have a drink on the water",
@@ -5407,7 +5333,7 @@
     "name": "Amsterdam",
     "score": 6,
     "subtitle": "Netherlands",
-    "comment": "My least favourite \"large and popular european city\" I have visited. Vibes are off, only positive thing is seeing a few canals and going through museums (but museums are good). Cramped, crowded, expensive, everywhere smells weed",
+    "comment": "My least favourite 'large and popular European city' I have visited. Vibes are off, only positive thing is seeing a few canals and going through museums (but museums are good). Cramped, crowded, expensive, everywhere smells like weed. It is very photogenic though, but in the high season it is overrun and hard to enjoy, so come on a weekday in early spring or late autumn, book the big museums and the Anne Frank House early, and look twice before crossing a bike lane. Staying in Haarlem or Utrecht is cheaper.",
     "ratings": {
       "charm": 5,
       "sights": 8,
@@ -5466,7 +5392,6 @@
       }
     ],
     "guide": {
-      "vibe": "A very photogenic city of canals, gabled houses and bikes, with an outstanding museum landscape, but also a city that is overrun, expensive and in the high season hard to enjoy. If you can handle the crowds and the smells, the museums and the canals are still worth it. Come on a weekday, in early spring or late autumn.",
       "do": [
         "Canal ring (UNESCO): walk along the Herengracht, Keizersgracht and Prinsengracht, and take a boat tour in the evening",
         "Rijksmuseum: Rembrandt's Night Watch, Vermeer and the Dutch Golden Age. Book a time slot",
@@ -5492,7 +5417,7 @@
     "name": "Zwolle",
     "score": 6.6,
     "subtitle": "Netherlands",
-    "comment": "The one place in Netherlands that actually felt like one of those social media posts that praise netherlands for being netherlands. Nice and cute vibes overall",
+    "comment": "The one place in the Netherlands that actually felt like one of those social media posts that praise the Netherlands for being the Netherlands. Nice and cute vibes overall: red brick, canals, bikes and cafes, with a moat around the old town. Not big, not famous and calm, which is exactly why it is nice. A day is enough, and it is a good base for the car free village of Giethoorn.",
     "ratings": {
       "charm": 8,
       "sights": 6.5,
@@ -5550,7 +5475,6 @@
       }
     ],
     "guide": {
-      "vibe": "A quiet, pretty Hanseatic city surrounded by a star shaped moat, a place that looks like the post that praises the Netherlands: red brick, canals, bikes, cafes and lights on in the windows. Not big, not famous, but pleasant, and a good base for the village of Giethoorn.",
       "do": [
         "Sassenpoort: the old city gate from 1409, the best preserved medieval gate in the city",
         "Stadsgracht: walk around the moat that surrounds the old town, all the way around",
@@ -5572,7 +5496,7 @@
     "name": "Enschede",
     "score": 3.6,
     "subtitle": "Netherlands",
-    "comment": "Nice and lively town but zero touristic value, good university campus but thats it. Best thing about here is it was close to germany so we got our groceries from a german lidl",
+    "comment": "Nice and lively town but zero touristic value, good university campus but that's it. Best thing about here is that it was close to Germany so we got our groceries from a German Lidl. A relaxed Dutch student city where the centre is modern (a lot was rebuilt after the 2000 fireworks disaster), a good place to stay for the prices but not to plan a trip around.",
     "ratings": {
       "charm": 6.5,
       "sights": 2,
@@ -5621,7 +5545,6 @@
       }
     ],
     "guide": {
-      "vibe": "A relaxed Dutch student city near the German border. Not a tourist place at all, the Roombeek district was rebuilt after the 2000 fireworks disaster and the old textile industry has faded, so it feels modern, but the students keep it lively and the university campus is nice. It also gives you easy access to Germany.",
       "do": [
         "Oude Markt and the Grote Kerk, the centre of the city with cafes and terraces",
         "Rijksmuseum Twenthe: a good art museum with a nice garden and a historical collection",
@@ -5641,7 +5564,7 @@
     "name": "London",
     "score": 8.8,
     "subtitle": "United Kingdom",
-    "comment": "The vibes werent there much for me compared to other cities, but definitely. must see for the museums etc. too",
+    "comment": "The vibes weren't there much for me compared to other cities, but definitely a must see for the museums etc. too. Huge, expensive and never boring, more a city to explore by neighbourhood than as one place, and it can feel a bit cold and impersonal. Most of the big museums are free which helps a lot against the prices, and the food scene is better than people say. Use contactless on the Tube and give it at least 4 days.",
     "ratings": {
       "charm": 6.5,
       "sights": 10,
@@ -5701,7 +5624,6 @@
       }
     ],
     "guide": {
-      "vibe": "Enormous, expensive and never boring. London is a city to be explored by neighbourhoods rather than as one place, and the museums, most of them free, are as good as it gets. The vibe is more cosmopolitan and fast than charming, and it can feel cold and impersonal, but there is always something amazing around the corner.",
       "do": [
         "British Museum (free): the Rosetta Stone, the Egyptian mummies and the Parthenon marbles. Plan half a day",
         "Tower of London and Tower Bridge: the Crown Jewels and the Beefeaters, plus the walk along the Thames",
@@ -5726,9 +5648,9 @@
   },
   {
     "name": "Cambridge",
-    "score": 9.3,
+    "score": 9.1,
     "subtitle": "United Kingdom",
-    "comment": "Incredible atmosphere, so good architecturewise, and for some reason incredible food. But very crowded",
+    "comment": "Incredible atmosphere, so good architecture wise, and for some reason incredible food. But very crowded. A small town that looks exactly like what you imagine an old English university to be, stone colleges, lawns, the river and the bridges. It is crowded in summer and some colleges close during exams so check before you go. Under an hour from London, and it deserves a night, not just a day trip.",
     "ratings": {
       "charm": 9.5,
       "sights": 7,
@@ -5788,7 +5710,6 @@
       }
     ],
     "guide": {
-      "vibe": "A small town that looks like what you imagined an old English university to be: stone colleges, lawns, the river and the bridges. It is crowded in summer and exam time makes some colleges closed, but the architecture is outstanding and the food scene is surprisingly good. An easy day trip from London that deserves a night.",
       "do": [
         "King's College Chapel: the fan vaulted ceiling is one of the most beautiful things in Britain, and the evensong choir service is open to visitors",
         "Punting on the Cam, past the Backs (the lawns behind the colleges), under the Bridge of Sighs and the Mathematical Bridge",
@@ -5812,7 +5733,7 @@
     "name": "Copenhagen",
     "score": 9.1,
     "subtitle": "Denmark",
-    "comment": "If you have enough money it feels like the most livable city in europe. Something is so correct about it clean fresh, its like berlin with less sight to see but cleaner and better",
+    "comment": "If you have enough money it feels like the most livable city in Europe. Something is so correct about it, clean, fresh, it's like Berlin with fewer sights to see but cleaner and better. Bike friendly, a harbour you can swim in, good design and a relaxed Danish mood, so it is more a lifestyle city than a sightseeing city. Very expensive, so use supermarkets and hot dog stands, rent a bike, and Malmö is only 35 minutes away.",
     "ratings": {
       "charm": 9.5,
       "sights": 7,
@@ -5872,7 +5793,6 @@
       }
     ],
     "guide": {
-      "vibe": "Maybe the most livable city in Europe if you have the money. It is clean, fresh, bike friendly, with a harbour you can swim in, great food, design and a relaxed Danish mood. It is more of a lifestyle city, with fewer must see sights than Berlin, but everything is so correct that you just want to stay.",
       "do": [
         "Nyhavn: the colourful harbour with old wooden ships. Touristy but still lovely",
         "Tivoli Gardens: the historic amusement park in the city centre, beautiful at night",
@@ -5898,7 +5818,7 @@
     "name": "Malmö",
     "score": 6.5,
     "subtitle": "Sweden",
-    "comment": "Only thing significant here is the bridge between copenhagen and malmö, but it is one of hte best sights i have seen. Just grab you 6 euro flixbus panorama ticket",
+    "comment": "The only thing significant here is the bridge between Copenhagen and Malmö, but it is one of the best sights I have seen. Just grab your 6 euro FlixBus panorama ticket. Otherwise a calm, multicultural Swedish port city with an easygoing mood, a beach and a modern waterfront, and cheaper than Copenhagen. Good falafel, and a day is enough.",
     "ratings": {
       "charm": 6.5,
       "sights": 5.5,
@@ -5957,7 +5877,6 @@
       }
     ],
     "guide": {
-      "vibe": "A calm, multicultural Swedish port city that is just a 35 minute train ride from Copenhagen. A small and easygoing place, with a nice old square, a castle, a beach and the modern waterfront. The bridge between the two is the main attraction, and the rest is a bonus.",
       "do": [
         "Øresund Bridge: take the train or the cheap FlixBus over the bridge to see it from above and from the water, one of the most impressive bridges in Europe",
         "Turning Torso: a twisting skyscraper by Calatrava, best seen from the Western Harbour (Västra Hamnen)",
@@ -5980,7 +5899,7 @@
     "name": "Istanbul",
     "score": 9.9,
     "subtitle": "Turkey",
-    "comment": "Definitely not livable unless you are extremely rich and dont need to commute, but best city for a tourist imo. Just go there and visit the sights, eat good food, ride the vapur to bosphorus etc. If it was half the population (and a different government) easily best city to live in addition to being the best city to visit as a tourist",
+    "comment": "Definitely not livable unless you are extremely rich and don't need to commute, but best city for a tourist imo. Just go there and visit the sights, eat good food, ride the vapur on the Bosphorus etc. If it was half the population (and a different government) easily best city to live in, in addition to being the best city to visit as a tourist. Two continents, ferries everywhere, mosques on every skyline, bazaars and a lot of stray cats. It is exhausting (traffic, crowds, distances) but you get the sights and the food in one trip. Get an Istanbulkart, take the ferries instead of taxis, group your days by area (old city, Galata, Asian side) and don't try to see everything in a weekend. Be careful with people who invite you for tea or a carpet shop.",
     "tags": [
       "Big city",
       "History",
@@ -5992,12 +5911,12 @@
       "Crowded"
     ],
     "ratings": {
-      "charm": 6,
+      "charm": 6.5,
       "sights": 10,
       "food": 10,
-      "nature": 7,
-      "walk": 6,
-      "afford": 5
+      "nature": 8,
+      "walk": 4,
+      "afford": 6.5
     },
     "lat": 41.02524,
     "lng": 29.003419,
@@ -6041,7 +5960,6 @@
       }
     ],
     "guide": {
-      "vibe": "Huge, loud, hilly and completely addictive. Two continents, a strait full of ferries, mosques on every skyline, a bazaar in every direction and more stray cats than you can count. It is exhausting (traffic, crowds, distances) and at the same time the city where you can see the most important sights and eat the best food in one trip. As a tourist it is hard to beat, just do not try to see everything in a weekend.",
       "do": [
         "Hagia Sophia: the 1500 year old church that became a mosque, then a museum, and is a mosque again. The dome is unreal. Check the current entry rules and ticket situation for visitors before you go",
         "Blue Mosque (Sultanahmet Mosque): free to enter outside prayer times, with a dress code (covered shoulders and knees, scarf for women). The Hippodrome square between the two is the centre of the old city",

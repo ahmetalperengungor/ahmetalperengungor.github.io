@@ -57,6 +57,7 @@
   .chip.on { background:var(--accent); border-color:var(--accent); color:#2F3932; font-weight:700; }
   .chip.on small { color:#2F3932; }
   .tagother { margin-top:6px; }
+  label.sub { font-size:.8rem; margin-top:8px; }
   .rtavg { float:right; color:var(--accent); font-size:.74rem; }
   .chk { display:flex; gap:7px; align-items:center; margin-top:8px; color:var(--text); font-size:.86rem; } .chk input { width:auto; }
   /* place box */
@@ -125,7 +126,16 @@
           <div id="nameWarn" class="hide" style="color:var(--accent);font-size:.82rem;margin-top:3px">Google has no name for this place (it is literally “-”): type its real name.</div></div>
         <div id="scoreWrap"><label for="score"><span id="scoreLbl">Score (0–10)</span> *</label><input id="score" type="number" min="0" max="10" step="0.1" required></div>
       </div>
-      <label for="subtitle">Subtitle (city, brand, author, cuisine …)</label>
+      <div class="row hide" id="brandRow" style="grid-template-columns: 1fr 1fr 1fr">
+        <div><label for="type">Cheese type * (Emmental, Gouda, Gruyère AOP …)</label><input id="type"></div>
+        <div><label for="variant">Variant (product or variety name, e.g. Cremig-würzig)</label><input id="variant"></div>
+        <div><label for="brand">Brand (Jumbo, Kaltbach, Edeka …; empty if none)</label><input id="brand"></div>
+      </div>
+      <div class="row hide" id="agedRow" style="grid-template-columns: 1fr 1fr">
+        <div><label for="aged">Aged for (months; optional, e.g. 12, or 2.8 for 12 weeks)</label><input id="aged" type="number" min="0" step="0.1"></div>
+        <div><label for="agedMin">&nbsp;</label><label style="font-weight:normal"><input id="agedMin" type="checkbox"> that is a minimum ("at least")</label></div>
+      </div>
+      <label for="subtitle">Subtitle (city, author, cuisine …)</label>
       <input id="subtitle">
       <div class="row" id="priceRow" style="grid-template-columns: 1fr 2fr">
         <div><label for="price"><span id="priceLbl">Price level</span></label>
@@ -149,6 +159,17 @@
       <div id="tagExtra" class="chips"></div>
       <input id="tagExtraOther" class="tagother" placeholder="Other tag: type it and press Enter">
       <div class="muted" id="tagSummary" style="margin-top:6px"></div>
+      <div id="guideBox" class="hide">
+        <div id="g_vibeWrap">
+          <label for="g_vibe" class="sub">Intro paragraph (the overall vibe)</label>
+          <textarea id="g_vibe" placeholder="A paragraph about the entry"></textarea>
+        </div>
+        <label style="margin-top:14px">Guide <span class="muted">(optional: shown at the bottom of the expanded entry)</span></label>
+        <label for="g_do" class="sub">Things to do <span class="muted">(one per line)</span></label>
+        <textarea id="g_do" style="min-height:170px" placeholder="Name: why it is worth it"></textarea>
+        <label for="g_tips" class="sub">Tips &amp; recommendations <span class="muted">(one per line)</span></label>
+        <textarea id="g_tips" style="min-height:120px"></textarea>
+      </div>
       <div id="linkRow"><label for="link">Link (optional)</label><input id="link" placeholder="https://…"></div>
 
       <label>Photos (optional, resized to 1400 px JPEG on upload)</label>
@@ -250,6 +271,8 @@ async function openCat(id) {
   $('placeBox').classList.toggle('hide', !group.map);
   $('linkRow').classList.toggle('hide', !!group.map);
   $('ratingsBox').classList.toggle('hide', !cat.ratings);
+  $('brandRow').classList.toggle('hide', cat.id !== 'cheese');
+  $('agedRow').classList.toggle('hide', cat.id !== 'cheese');   // cheese titles are built as "Type - Variant - Brand"
   // cities: weighted sub-scores (average shown) and your own final score sits at the end, after the average.
   // cheese: neutral traits (no `w`, so no average) and optional ones; the score stays up top, price stays
   const withAvg = !!cat.ratings?.some((r) => r.w);
@@ -269,6 +292,9 @@ async function openCat(id) {
   ['price', 'lat', 'lng'].forEach((k) => $(k).required = !!group.map && !(k === 'price' && costRated));
   $('priceLbl').textContent = group.map ? 'Price level *' : 'Price level';
   entries = await api('/api/data/' + id);
+  // the guide form is for cities (and any category that already has guides)
+  $('guideBox').classList.toggle('hide', !(id === 'cities' || entries.some((x) => x.guide)));
+  $('g_vibeWrap').classList.toggle('hide', id === 'cities');   // cities: the overall vibe is part of the Comment
   renderList(); clearForm();
   if (group.map) { initMap(); setTimeout(() => pmap.invalidateSize(), 0); }
 }
@@ -325,10 +351,25 @@ async function persist() {
 
 // ---------- form ----------
 const F = ['name','score','subtitle','price','comment','link','lat','lng','maps_url'];
+// guide: { vibe: "text", do: ["…"], tips: ["…"] }; the lists are edited as one item per line
+const lines = (id) => $(id).value.split('\n').map((t) => t.trim()).filter(Boolean);
+function fillGuide(g) {
+  $('g_vibe').value = g?.vibe || '';
+  $('g_do').value = [].concat(g?.do || []).join('\n');
+  $('g_tips').value = [].concat(g?.tips || []).join('\n');
+}
+function readGuide() {
+  const g = {}, vibe = $('g_vibe').value.trim(), todo = lines('g_do'), tips = lines('g_tips');
+  if (vibe) g.vibe = vibe;
+  if (todo.length) g.do = todo;
+  if (tips.length) g.tips = tips;
+  return Object.keys(g).length ? g : null;
+}
 function clearForm() {
   editIdx = null; photos = []; dirty = false; pinUnv = false; $('pin_ok').checked = false;
   F.forEach((k) => $(k).value = '');
   document.querySelectorAll('[data-rt]').forEach((i) => i.value = ''); updateAvg();
+  fillGuide(null);
   tagMain = ''; tagExtra = []; renderTags(); $('gurl').value = ''; $('results').innerHTML = ''; origSub = ''; updateNameWarn();
   $('formTitle').textContent = 'New entry'; $('saveBtn').textContent = 'Add entry';
   renderPhotos(); syncPin(); renderList(); updateTest(); updatePinUI();
@@ -336,6 +377,8 @@ function clearForm() {
 function loadForm(i) {
   const e = entries[i]; editIdx = i; dirty = false; pinUnv = !!e.pin_unverified; $('pin_ok').checked = false;
   F.forEach((k) => $(k).value = e[k] ?? '');
+  fillGuide(e.guide);
+  $('brand').value = e.brand || ''; $('type').value = e.type || ''; $('variant').value = e.variant || ''; $('aged').value = e.aged ?? ''; $('agedMin').checked = !!e.aged_min;
   tagMain = e.tags?.[0] || ''; tagExtra = (e.tags || []).slice(1); renderTags();
   $('price').value = e.price ?? '';
   document.querySelectorAll('[data-rt]').forEach((i) => i.value = e.ratings?.[i.dataset.rt] ?? ''); updateAvg();
@@ -345,6 +388,10 @@ function loadForm(i) {
   renderPhotos(); syncPin(true); renderList(); updateTest(); updatePinUI();
 }
 $('f').addEventListener('input', () => dirty = true);
+const cheeseTitle = (ty, va, br) => [ty, va, br].filter(Boolean).join(' - ');
+['type', 'variant', 'brand'].forEach((id) => $(id).addEventListener('input', () => {   // cheese: show the title as it will be saved
+  if (cat?.id === 'cheese') $('name').value = cheeseTitle(...['type', 'variant', 'brand'].map((k) => $(k).value.trim()));
+}));
 function updateAvg() {
   let sum = 0, wsum = 0, n = 0;                  // weighted by `w` from CITY_RATINGS
   for (const r of (cat?.ratings || []).filter((r) => r.w)) {
@@ -402,6 +449,11 @@ $('f').addEventListener('submit', async (ev) => {
   const set = (k, v) => (v === '' || v == null || (Array.isArray(v) && !v.length)) ? delete e[k] : (e[k] = v);
   const num = (id) => $(id).value.trim() === '' ? '' : Number($(id).value);
   e.name = $('name').value.trim();
+  if (cat.id === 'cheese') {                          // the title is always "Type - Variant - Brand" (missing parts left out)
+    const ty = $('type').value.trim(), va = $('variant').value.trim(), br = $('brand').value.trim();
+    if (!ty) return toast('Fill in the cheese type', true);
+    set('variant', va); set('brand', br); set('aged', $('aged').value === '' ? '' : Number($('aged').value)); set('aged_min', $('aged').value !== '' && $('agedMin').checked ? true : ''); e.type = ty; e.name = cheeseTitle(ty, va, br);
+  }
   if ($('score').value === '') delete e.score; else e.score = Number($('score').value);
   set('subtitle', $('subtitle').value.trim());
   set('price', $('price').value === '' ? '' : Number($('price').value));
@@ -411,6 +463,8 @@ $('f').addEventListener('submit', async (ev) => {
   if (!tagMain && tagExtra.length) return toast('Pick a main tag (the first tag is the one shown on the list)', true);
   set('tags', tagMain ? [tagMain, ...tagExtra] : []);
   set('photos', photos);
+  if ($('guideBox').classList.contains('hide')) { /* category without a guide form: keep whatever is stored */ }
+  else { const g = readGuide(); g ? (e.guide = g) : delete e.guide; }
   if (cat.ratings) {                                 // keeps sub-scores of ids this form doesn't show
     const rt = { ...(old.ratings || {}) };
     document.querySelectorAll('[data-rt]').forEach((i) => i.value.trim() === '' ? delete rt[i.dataset.rt] : (rt[i.dataset.rt] = Number(i.value)));

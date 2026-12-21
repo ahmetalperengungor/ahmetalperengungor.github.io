@@ -12,7 +12,7 @@
 
    Note: this is a client-side switch, not access control. The files stay publicly reachable by URL. */
 (function () {
-  var BLOG_ENABLED = false;
+  var BLOG_ENABLED = true;
 
   var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
   var preview = false;

@@ -3981,5 +3981,69 @@
       "Döner",
       "Yaprak döner"
     ]
+  },
+  {
+    "name": "La Scarpetta Ochtrup Ristorante Pizzeria",
+    "score": 6.3,
+    "subtitle": "Ochtrup, Germany",
+    "price": 3,
+    "comment": "Yet another (slightly above) avg italian place in Germany, location is very random next to a football field in a random town I think we were the first tourists there in the last 20 years",
+    "tags": [
+      "Italian",
+      "Pizza",
+      "Dessert"
+    ],
+    "lat": 52.20259,
+    "lng": 7.169393,
+    "maps_url": "https://maps.app.goo.gl/5JXcm3semDBeqQ3n9"
+  },
+  {
+    "name": "Lotus Garden",
+    "score": 9.3,
+    "subtitle": "Tübingen, Germany",
+    "price": 2,
+    "comment": "Freshest sushi I have tried, great 2+ person set course options. Interior is cozy and ideal for a date (Ay took me out on a date here for the first time during my birthday), rest of their items are around average for asian restaurants, service could be slightly better but overall just come here and eat sushi with your partner",
+    "tags": [
+      "Asian",
+      "Sushi",
+      "Vietnamese",
+      "Ramen",
+      "Date spot"
+    ],
+    "lat": 48.510738,
+    "lng": 9.049852,
+    "maps_url": "https://maps.app.goo.gl/1GqFHE48kNT3gcJH9"
+  },
+  {
+    "name": "SaiGon 1994",
+    "score": 9.1,
+    "subtitle": "Tübingen, Germany",
+    "price": 2,
+    "comment": "A very good asian restaurant, very small interior but great food. Especially their garlic pickle is the best antibiotic I ate in Europe, their pho is pretty smooth but its boiled meat was below average. Rest of their food options are pretty decent too, and they have their homemade chili sauce. Overall great place, come here whenever you feel a little sick to eat&drink the garlic pickle/vinegar",
+    "tags": [
+      "Asian",
+      "Ramen",
+      "Vietnamese",
+      "Pho"
+    ],
+    "lat": 48.521428,
+    "lng": 9.048554,
+    "maps_url": "https://maps.app.goo.gl/Nbz8PjGJL7vsUxJy8"
+  },
+  {
+    "name": "Yellow Donkey",
+    "score": 7.4,
+    "subtitle": "Tübingen, Germany",
+    "price": 1,
+    "comment": "A decent quick bite around AI Center, probably the best value there. What I (neither my Greek friends) don't understand is why they put mustard in gyro... weird",
+    "tags": [
+      "Greek",
+      "Döner",
+      "Dürüm",
+      "Gyro"
+    ],
+    "lat": 48.537592,
+    "lng": 9.05587,
+    "maps_url": "https://maps.app.goo.gl/TAcFZXrbZWYcLAGK9"
   }
 ]

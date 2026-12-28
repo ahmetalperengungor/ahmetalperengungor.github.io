@@ -1,8 +1,9 @@
-/* Blog: categories, data loading, map and list rendering.
-   To add a category: add it to GROUPS below and create data/<id>.json. `hidden: true` keeps a category out of the top bar
-   (its data file and config stay, remove the flag to bring it back); give it a colour in blog.css (.cat-<id>).
+/* Blog: one cover per category, each opening into its map, its numbers 2 to 10 and its full list.
+   To add a category: add it to GROUPS below and create data/<id>.json. `hidden: true` keeps a category off the covers
+   (its data file and config stay, remove the flag to bring it back); give it colours at the top of blog.css ([data-cat=<id>]).
    To add an entry: add an object to the matching data/<id>.json file (see data/README.md).
-   A category may define `ratings` (extra 1-10 sub-scores, stored per entry as "ratings": {id: value}). */
+   A category may define `ratings` (extra 1-10 sub-scores, stored per entry as "ratings": {id: value}).
+   The local editor reads GROUPS and the *_RATINGS lists from this file, so keep them as plain lists like they are. */
 
 // Sub-scores for cities & towns, each 1 to 10 in steps of 0.5. All read the same way: 10 is always the
 // good end (so Affordability: 10 = very cheap, 1 = very expensive). `w` is the weight in the average.
@@ -16,7 +17,7 @@ const CITY_RATINGS = [
 ];
 
 // Sub-scores for cheese, each 1 to 10 in steps of 0.5. Unlike the city ones these are TRAITS, not quality:
-// 10 is not "better", it is just "more" (harder, smellier, saltier), so the bars have a neutral colour and the
+// 10 is not "better", it is just "more" (harder, smellier, saltier), so the
 // sort offers both directions (`top` = label of the 10 end, `bottom` = label of the 1 end). They have no weight
 // `w` because an average of them would mean nothing. `optional` entries may be left empty (Ay did not try everything).
 const CHEESE_RATINGS = [
@@ -28,13 +29,12 @@ const CHEESE_RATINGS = [
   { id: 'ay',     label: 'Ay\'s score', sortLabel: 'Ay\'s highest score', optional: true, hint: 'Ay\'s own score, 1 to 10. Empty when Ay did not try it' },
 ];
 
-// Statistics box shown above the list (categories without a map): a few tiles and one bar chart with tabs.
+// Average scores shown above the full list: one bar chart with tabs.
 // Each group (= tab) charts the average score per tag; a row is a tag name or { label, any: [tags] };
-// `main: true` groups by the first (main) tag; `field: 'brand'` groups by that entry field (the brand is also a tag, so bars filter);
+// `main: true` groups by the first (main) tag; `field: 'brand'` groups by that entry field;
 // a group can set its own `max`, and `top: N` makes its bars the average of only the best N entries of each row. Rows with fewer than `min` entries are left out (at most `max` rows).
-// `pair` = a second person's score kept in ratings[id].
 const CHEESE_STATS = {
-  min: 2, max: 8, pair: { id: 'ay', label: 'Ay' },
+  min: 2, max: 8,
   groups: [
     { tab: 'Kind', main: true },
     { tab: 'Country', top: 4, tags: ['Netherlands', 'Switzerland', 'Austria', 'Germany', 'France', 'Italy', 'Spain', 'Denmark', 'Turkey', 'Ireland'] },
@@ -46,16 +46,16 @@ const CHEESE_STATS = {
 
 const GROUPS = [
   { id: 'places', label: 'Places', map: true, cats: [
-    { id: 'food',        label: 'Food places',
+    { id: 'food',        label: 'Food places', unit: ['place', 'places'],
                     note: 'Very biased list of places I have tried, score includes everything from taste to price and portions.' },
-    { id: 'cities',      label: 'Cities & towns', ratings: CITY_RATINGS,
+    { id: 'cities',      label: 'Cities & towns', unit: ['city or town', 'cities & towns'], ratings: CITY_RATINGS,
                     note: 'Ranking based on how much I would recommend visiting as a tourist, tried to be unbiased (but still is) as much as possible. Todo suggestions are written by LLM, üşendim.' },
     { id: 'museums',     label: 'Museums', hidden: true },
     { id: 'churches',    label: 'Churches', hidden: true },
     { id: 'sights',      label: 'Sights & other', hidden: true },
   ]},
   { id: 'tastes', label: 'Tastes', map: false, cats: [
-    { id: 'cheese',      label: 'Cheese', ratings: CHEESE_RATINGS,
+    { id: 'cheese',      label: 'Cheese', unit: ['cheese', 'cheeses'], ratings: CHEESE_RATINGS,
                     note: 'Ranking of my fully biased cheese list, price is not include in the ratings, purely how much I like it. Detailed explanations etc. are LLM generated based my initial comments',
                     guide: { vibe: 'About this cheese', do: 'How it is made & aged', tips: 'Good to know' }, aged: true, stats: CHEESE_STATS },
     { id: 'chocolate',   label: 'Chocolate', hidden: true },
@@ -71,526 +71,541 @@ const GROUPS = [
   ]},
 ];
 
-const $ = (id) => document.getElementById(id);
+// ---------- Small helpers ----------
+const $ = (s, root = document) => root.querySelector(s);
+const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
+const number = (v) => { const n = parseFloat(v); return isFinite(n) ? n : null; };
+// lower case without accents, so "dusseldorf" finds "Düsseldorf"
+const norm = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ı/g, 'i').toLowerCase().trim();
+const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scoreText = (s) => Number(s) === 10 ? '10' : Number(s).toFixed(1);
+const count = (n, cat) => `${n} ${(cat.unit || ['entry', 'entries'])[n === 1 ? 0 : 1]}`;
 
-let map = null, markerLayer = null, markers = {};
-let current = null;   // { group, cat, entries }
+// ---------- Reading an entry ----------
+const title = (e) => e.type ? e.name.replace(/ - /g, ', ') : e.name;   // cheese: "Gouda - Old Amsterdam"
+const kind = (e) => e.tags?.[0] || 'Other';
+const country = (e) => (e.subtitle || '').split(',').pop().trim().replace(/^Northern /, '');
+const town = (e) => (e.subtitle || '').split(',')[0].trim();
+// "Greek in Ochtrup, Germany" / "Big city, Turkey" / "Hard cheese, Netherlands"
+const where = (e, cat) => {
+  const k = e.tags?.[0] === 'Other' ? '' : e.tags?.[0];
+  return k && e.subtitle && cat.id === 'food' ? `${k} in ${e.subtitle}` : [k, e.subtitle].filter(Boolean).join(', ');
+};
+const mapsUrl = (e) => e.maps_url ||
+  (e.lat != null && e.lng != null ? `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}` : null);
+const ratingsOf = (e, cat) => (cat.ratings || []).map((r) => ({ ...r, v: number(e.ratings?.[r.id]) })).filter((r) => r.v != null);
+// Price level 1 (cheap) to 4 (most expensive)
+const priceText = (e) => { const n = Math.max(0, Math.min(4, Math.round(number(e.price) || 0))); return n ? `${'€'.repeat(n)} of €€€€` : ''; };
+// `aged` is stored in months; short ages read better in weeks
+const agedText = (e) => e.aged == null ? '' : `Aged ${e.aged_min ? 'at least ' : ''}` +
+  (e.aged < 3 ? `${Math.round(e.aged * 4.345)} weeks` : `${+e.aged.toFixed(1)} months`);
 
-// ---------- Navigation ----------
-function buildNav() {
-  $('nav').innerHTML =
-    `<button type="button" class="snav left" aria-label="Scroll categories left" hidden>‹</button>` +
-    `<div class="scroll"><div class="pgroups">` + GROUPS.flatMap((g) => g.cats.filter((c) => !c.hidden).map((c) =>
-    // one capsule per category, each with its own colour (.cat-<id> in blog.css)
-    `<div class="pgroup g-${g.id} cat-${c.id}" role="group" aria-label="${esc(c.label)}">
-       <a class="pill" href="#${c.id}" data-cat="${c.id}">${esc(c.label)}</a>
-     </div>`)).join('') + `</div></div>` +
-    `<button type="button" class="snav right" aria-label="Scroll categories right" hidden>›</button>`;
-
-  // Scroll hint: arrows + edge fade appear only on the side where there is more to scroll to
-  const sc = $('nav').querySelector('.scroll');
-  const left = $('nav').querySelector('.snav.left'), right = $('nav').querySelector('.snav.right');
-  const update = () => {
-    const canLeft = sc.scrollLeft > 4;
-    const canRight = sc.scrollLeft + sc.clientWidth < sc.scrollWidth - 4;
-    left.hidden = !canLeft; right.hidden = !canRight;
-    $('nav').classList.toggle('can-left', canLeft);
-    $('nav').classList.toggle('can-right', canRight);
-  };
-  sc.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  window.addEventListener('load', update);
-  left.addEventListener('click', () => sc.scrollBy({ left: -sc.clientWidth * 0.6, behavior: 'smooth' }));
-  right.addEventListener('click', () => sc.scrollBy({ left: sc.clientWidth * 0.6, behavior: 'smooth' }));
-  if (window.ResizeObserver) new ResizeObserver(update).observe(sc);
-  update();
-}
-
-function findCat(id) {
-  for (const group of GROUPS) {
-    const cat = group.cats.find((c) => c.id === id);
-    if (cat) return { group, cat };
+// Opening words of a comment: whole sentences until there is enough, cut at a word when one runs long
+function opening(e, min, max) {
+  let out = '';
+  for (const s of String(e.comment || '').split(/(?<=[.!?])\s+/)) {
+    out += (out ? ' ' : '') + s;
+    if (out.length >= min) break;
   }
-  return null;
+  return out.length <= max ? out : out.slice(0, max).replace(/[\s,;:.(]+\S*$/, '') + '…';
 }
+
+// A photo is either a full URL or a file name inside blog/photos/<category>/.
+// Wikimedia Commons thumbnails come in fixed widths (500, 960, 1280 …), so ask for the one that fits.
+const photoUrl = (p, cat, width = 960) =>
+  /^(https?:)?\/\/|^\//.test(p) ? p.replace(/\/960px-/, `/${width}px-`) : `photos/${cat.id}/${p}`;
 
 // ---------- Data ----------
-// ---------- Cities <-> food places ----------
-// A food place belongs to a city when one of the place names in its `subtitle` ("Kadıköy, Istanbul, Turkey")
-// is the city's name (the country, the last part, is ignored). Combined entries like "Dülmen & Coesfeld & Epe"
-// match on any of their parts. Nothing is stored: it is recomputed on load, so new food places show up by themselves.
-const norm = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase().trim();
-const CITY_ALIASES = { nuremberg: 'nurnberg', 'freiburg im breisgau': 'freiburg', izmit: 'kocaeli', glanerbrug: 'glanerburg', etterbeek: 'brussels' };
-function cityIndex(cities) {
-  const m = new Map();
-  for (const c of cities) for (const part of c.name.split('&')) m.set(norm(part), c.name);
-  return m;
-}
-function foodCity(f, idx) {
-  const parts = String(f.subtitle || '').split(',').map(norm).filter(Boolean);
-  for (const t of parts.length > 1 ? parts.slice(0, -1) : parts) {
-    const hit = idx.get(CITY_ALIASES[t] || t);
-    if (hit) return hit;
-  }
-  return null;
-}
-const withIds = (catId, list) => list.filter((e) => e.score != null).map((e, i) => ({ ...e, id: e.id || `${catId}-${i}` }));
-// { "Munich": [food entries, best first], … }
-async function loadFoodByCity(cities) {
-  const idx = cityIndex(cities), out = {};
-  for (const f of withIds('food', await loadEntries('food'))) {
-    const c = foodCity(f, idx);
-    if (c) (out[c] ||= []).push(f);
-  }
-  for (const list of Object.values(out)) list.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
-  return out;
-}
-
-async function loadEntries(catId) {
-  try {
-    const res = await fetch(`data/${catId}.json`, { cache: 'no-cache' });
-    if (!res.ok) return [];
-    return await res.json();
-  } catch (e) {
-    console.error('Could not load', catId, e);
-    return [];
-  }
-}
-
-// ---------- Rendering ----------
-const scoreText = (s) => Number(s).toFixed(1);
-// Score colour is deliberately NOT linear. Everything below 4 looks almost the same (dull red-brown);
-// from 4 to 9.5 the colour changes faster and faster (red-orange -> yellow -> green), so 7.9 and 8.9
-// look clearly different. Above 9.5 the badge becomes a two-colour gradient that carries the green on
-// through teal and blue into indigo and purple, so the very best stand out from the flat colours below.
-const scoreCurve = (x) => x < 4 ? 0.06 * (x - 1) / 3 : 0.06 + 0.94 * Math.pow((x - 4) / 6, 1.8);   // 0..1
-const baseHsl = (x) => { const f = scoreCurve(x); return [8 + 142 * f, 32 + 43 * f, 31 + 8 * f]; };
-const GREEN95 = baseHsl(9.5);                      // 9.5 and below: this flat green scale
-// Gradient tiers above 9.5: [score, start colour, end colour], each colour = [hue, saturation %, lightness %]
-const TOP_TIERS = [
-  [9.5,  GREEN95,         GREEN95],
-  [9.6,  GREEN95,         [166, 65, 34]],        // green  -> teal
-  [9.7,  [158, 72, 36],   [205, 70, 36]],        // teal   -> azure blue
-  [9.8,  [186, 74, 36],   [238, 60, 38]],        // cyan   -> indigo
-  [9.9,  [200, 60, 31],   [246, 54, 34]],        // blue   -> indigo-violet
-  [10.0, [228, 58, 28],   [282, 50, 36]],        // indigo -> purple
-];
-const hslStr = ([h, s, l]) => `hsl(${Math.round(h)},${Math.round(s)}%,${Math.round(l)}%)`;
-// angle: direction of the gradient above 9.5 (the map pins are rotated 45°, so they pass 180 to look the same)
-function scoreColor(s, angle = 135) {
-  const x = Math.max(1, Math.min(10, Number(s)));
-  if (x <= 9.5) return hslStr(baseHsl(x));         // unchanged flat colour
-  // blend between the two nearest tiers (scores normally have one decimal, so this is usually exact)
-  let i = 1;
-  while (i < TOP_TIERS.length - 1 && x > TOP_TIERS[i][0]) i++;
-  const [x0, a0, b0] = TOP_TIERS[i - 1], [x1, a1, b1] = TOP_TIERS[i], t = (x - x0) / (x1 - x0);
-  const mix = (p, q) => p.map((v, k) => v + (q[k] - v) * t);
-  return `linear-gradient(${angle}deg, ${hslStr(mix(a0, a1))}, ${hslStr(mix(b0, b1))})`;
-}
-const colorFor = (s, angle) => scoreColor(s, angle);
-const mapsUrl = (e) => e.maps_url ||
-  `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}`;
-
-// Price level 1 (cheap) to 4 (most expensive). Accepts 1-4, "3", or legacy "€€€" strings.
-function priceLevel(p) {
-  if (p == null || p === '') return 0;
-  const str = String(p).trim();
-  const n = typeof p === 'number' ? p : /^\d+$/.test(str) ? +str : (str.match(/€/g) || []).length;
-  return Math.max(0, Math.min(4, Math.round(n)));
-}
-const priceHTML = (n) =>
-  `<span class="price" role="img" aria-label="Price level ${n} of 4" title="Price level ${n} of 4 (1 = cheap, 4 = expensive)">` +
-  `<span class="on">${'€'.repeat(n)}</span>${'€'.repeat(4 - n)}</span>`;
-
-// A photo is either a full URL / absolute path, or a file name inside blog/photos/<category>/
-const photoUrl = (catId, p) => /^(https?:)?\/\/|^\//.test(p) ? p : `photos/${catId}/${p}`;
-
-function carouselHTML(e, urls) {
-  const many = urls.length > 1;
-  // optional `photo_credits`: [{title, author, license, url}] for photos taken from Wikimedia Commons etc.
-  const credits = (e.photo_credits || []).length
-    ? `<details class="credits"><summary>Photo credits</summary><ul>${e.photo_credits.map((c) =>
-        `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>${c.author ? `, ${esc(c.author)}` : ''}${c.license ? `, ${esc(c.license)}` : ''}</li>`).join('')}</ul></details>`
-    : '';
-  return `<div class="carwrap"><div class="car" data-n="${urls.length}">
-    <div class="slides">${urls.map((u, k) =>
-      `<div class="slide"><img src="${esc(u)}" alt="${esc(e.name)}, photo ${k + 1} of ${urls.length}" loading="lazy" draggable="false"></div>`).join('')}</div>
-    ${many ? `<button type="button" class="arrow prev" aria-label="Previous photo" hidden>‹</button>
-      <button type="button" class="arrow next" aria-label="Next photo">›</button>
-      <div class="count">1/${urls.length}</div>
-      <div class="dots">${urls.map((_, k) => `<i class="${k ? '' : 'on'}"></i>`).join('')}</div>` : ''}
-  </div>${credits}</div>`;
-}
-
-// Optional write-up of an entry: `guide: { vibe: "text", do: ["…"], tips: ["…"] }` (cities use only do + tips;
-// their overall feel is in `comment`). Any of the three can be left out; a string renders as a paragraph, a list as bullets.
-const GUIDE_SECTIONS = [
-  { key: 'vibe', label: 'Overall vibe' },
-  { key: 'do',   label: 'Things to do' },
-  { key: 'tips', label: 'Tips & recommendations' },
-];
-// A category can rename the three headings with `guide: { vibe: '…', do: '…', tips: '…' }` (cheese does)
-function guideHTML(g, labels = {}) {
-  const parts = GUIDE_SECTIONS.map(({ key, label }) => {
-    const v = g?.[key];
-    if (!v || (Array.isArray(v) && !v.length)) return '';
-    return `<h4>${esc(labels[key] || label)}</h4>` + (Array.isArray(v)
-      ? `<ul>${v.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(v)}</p>`);
-  }).join('');
-  return parts ? `<div class="guide">${parts}</div>` : '';
-}
-const guideText = (g) => g ? GUIDE_SECTIONS.flatMap(({ key }) => [].concat(g[key] || [])).join(' ') : '';
-
-// One entry: a compact row (score, name, location + Google Maps link) that expands to
-// comment, details and optional photos. Entries without photos simply have no photo column.
-// `aged` is stored in months; short ages read better in weeks
-const ageText = (m) => m < 3 ? `${Math.round(m * 4.345)} weeks` : `${+m.toFixed(1)} months`;
-
-function cardHTML(e, isMap) {
-  const gmaps = isMap && (e.maps_url || (e.lat != null && e.lng != null)) ? mapsUrl(e) : null;
-  const urls = (e.photos || []).map((p) => photoUrl(current.cat.id, p));
-  const price = priceLevel(e.price);
-  const facts = [];
-  if (price)   facts.push(priceHTML(price));
-  if (e.aged != null) facts.push(`<span class="fact">Aged ${e.aged_min ? 'at least ' : ''}${ageText(e.aged)}</span>`);
-  if (e.link)  facts.push(`<a href="${esc(e.link)}" target="_blank" rel="noopener">Link ↗</a>`);
-
-  // the first tag is the main one (cuisine / kind): shown in the row itself, the rest only when expanded
-  const main = e.tags?.[0], more = (e.tags || []).slice(1);
-  const tags = more.length ? `<p class="tags">${more.map((t) => `<span>${esc(t)}</span>`).join('')}</p>` : '';
-  const rated = (current.cat.ratings || []).filter((r) => isFinite(parseFloat(e.ratings?.[r.id])));
-  const rtRow = (label, v, cls = '', title = '', neutral = false) =>
-    `<div class="rt${cls}" title="${esc(title)}"><span class="rl">${esc(label)}</span>` +
-    `<span class="rbar"><i style="width:${Math.max(0, Math.min(10, v)) * 10}%;background:${neutral ? 'var(--accent)' : colorFor(v, 90)}"></i></span>` +
-    `<span class="rv">${scoreText(v)}</span></div>`;
-  const ratings = rated.length ? `<div class="ratings">${rated.map((r) => rtRow(r.label, Number(e.ratings[r.id]), '', r.hint, !!r.top)).join('')}</div>` : '';
-  const guide = guideHTML(e.guide, current.cat.guide);
-  const food = foodListHTML(current.foodByCity?.[e.name], e.name);
-  const expandable = !!(e.comment || facts.length || tags || urls.length || ratings || guide || food);
-  const open = expandable && current.open.has(e.id);
-
-  const name = expandable
-    ? `<button type="button" class="itoggle" aria-expanded="${open}">${esc(e.name)}</button>`
-    : esc(e.name);
-  const loc = (e.subtitle ? esc(e.subtitle) : '') +
-    (gmaps ? `${e.subtitle ? '<span class="sep">·</span>' : ''}<a href="${esc(gmaps)}" target="_blank" rel="noopener">Google Maps ↗</a>` : '');
-
-  return `
-    <li class="item${open ? ' open' : ''}" data-id="${esc(e.id)}">
-      <div class="ihead${expandable ? '' : ' static'}">
-        <span class="score" style="--sc:${colorFor(e.score)}">${scoreText(e.score)}</span>
-        <span><span class="iname">${name}${main ? `<span class="mtag">${esc(main)}</span>` : ''}</span>${loc ? `<span class="iloc">${loc}</span>` : ''}</span>
-        ${expandable ? '<span class="chev" aria-hidden="true">▼</span>' : ''}
-      </div>
-      ${expandable ? `<div class="ibody">
-        ${e.comment ? `<p class="lead">${esc(e.comment)}</p>` : ''}
-        ${facts.length || ratings || tags || food || urls.length ? `<div class="mid${urls.length ? ' has-photos' : ''}">
-          <div>
-            ${facts.length ? `<div class="facts">${facts.join('')}</div>` : ''}
-            ${ratings}
-            ${tags}
-            ${food}
-          </div>
-          ${urls.length ? carouselHTML(e, urls) : ''}
-        </div>` : ''}
-        ${guide}
-      </div>` : ''}
-    </li>`;
-}
-
-// Food places in this city (from the Food tab): the best three, then a link to the rest
-function foodListHTML(list, city) {
-  if (!list?.length) return '';
-  const shown = list.length <= 4 ? list : list.slice(0, 3);
-  const row = (f) => `<li><a href="#food?open=${encodeURIComponent(f.id)}"><span class="fscore" style="--sc:${colorFor(f.score)}">${scoreText(f.score)}</span>` +
-    `<span class="fname">${esc(f.name)}</span></a>${f.tags?.[0] ? `<span class="ftag">${esc(f.tags[0])}</span>` : ''}</li>`;
-  return `<div class="foodlist"><h4>Food places here</h4><ul>${shown.map(row).join('')}</ul>` +
-    (list.length > shown.length
-      ? `<a class="fmore" href="#food?city=${encodeURIComponent(city)}">+ ${list.length - shown.length} more in Food →</a>` : '') + `</div>`;
-}
-
-function popupHTML(e) {
-  return `<div class="pop-title">${esc(e.name)} — ${scoreText(e.score)}/10</div>
-    ${e.subtitle || e.tags?.[0] ? `<div>${esc([e.tags?.[0], e.subtitle].filter(Boolean).join(' · '))}</div>` : ''}
-    ${e.comment ? `<div class="pop-comment">${esc(e.comment)}</div>` : ''}
-    <div style="margin-top:6px"><a href="${esc(mapsUrl(e))}" target="_blank" rel="noopener">Google Maps ↗</a>
-      · <button type="button" class="pop-details" data-id="${esc(e.id)}">Show details ↓</button></div>`;
-}
-
-function visibleEntries() {
-  const q = $('search').value.trim().toLowerCase();
-  const sort = $('sort').value;
-  let list = current.entries.filter((e) => (!current.only || current.only.has(e.id)) && (!current.tag || current.tag.split('|').some((t) => (e.tags || []).includes(t) || e.brand === t)) && (!q ||
-    [e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' ').toLowerCase().includes(q)));
-  const rv = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : -1; };   // unrated sinks to the bottom
-  const rvLow = (e, id) => { const v = parseFloat(e.ratings?.[id]); return isFinite(v) ? v : 99; };   // for lowest-first: unrated still last
-  const by = sort.startsWith('r:')
-    ? (a, b) => rv(b, sort.slice(2)) - rv(a, sort.slice(2)) || b.score - a.score
-    : sort.startsWith('rl:')
-    ? (a, b) => rvLow(a, sort.slice(3)) - rvLow(b, sort.slice(3)) || b.score - a.score
-    : {
-      score: (a, b) => b.score - a.score,
-      'score-asc': (a, b) => a.score - b.score,
-      name:  (a, b) => a.name.localeCompare(b.name),
-      aged: (a, b) => (b.aged ?? -1) - (a.aged ?? -1) || b.score - a.score,                 // unknown age sinks to the bottom
-      'aged-asc': (a, b) => (a.aged ?? 999) - (b.aged ?? 999) || b.score - a.score,
-    }[sort];
-  return list.sort(by);
-}
-
-// ---------- Statistics box ----------
-const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
-function statsHTML(entries, cfg, tab = 0) {
-  if (!entries.length) return '';
-
-  // Donut: how the scores are spread over bands, average in the middle (colours match the bars).
-  const bands = [[9, 10.01, '9+'], [8, 9, '8–9'], [7, 8, '7–8'], [6, 7, '6–7'], [0, 6, 'under 6']]
-    .map(([lo, hi, label]) => ({ label, n: entries.filter((e) => e.score >= lo && e.score < hi).length, color: colorFor(Math.min(9.5, (lo + Math.min(hi, 10)) / 2), 90) }))
-    .filter((b) => b.n);
-  const R = 42, C = 2 * Math.PI * R, GAP = bands.length > 1 ? 1.5 : 0;
-  let off = 0;
-  const arcs = bands.map((b) => {
-    const len = b.n / entries.length * C, a = `<circle cx="60" cy="60" r="${R}" fill="none" stroke="${b.color}" stroke-width="14" stroke-dasharray="${Math.max(len - GAP, 0.01)} ${C}" stroke-dashoffset="${-off}" transform="rotate(-90 60 60)"><title>${b.label}: ${b.n}</title></circle>`;
-    off += len; return a;
-  }).join('');
-  const donut = `<div class="donut"><div class="dwrap"><svg viewBox="0 0 120 120" role="img" aria-label="Scores by band">` +
-    `<circle cx="60" cy="60" r="${R}" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="14"/>${arcs}</svg>` +
-    `<div class="dmid"><b>${Number(mean(entries.map((e) => Number(e.score)))).toFixed(2)}</b><span>average</span></div></div>` +
-    `<ul class="dleg">${bands.map((b) => `<li><i style="background:${b.color}"></i>${b.label}<em>${b.n}</em></li>`).join('')}</ul></div>`;
-
-  const g = cfg.groups[tab] || cfg.groups[0];
-  const matches = (e, tag) => (e.tags || []).includes(tag);
-  let rows;
-  if (g.main) {
-    const by = new Map();
-    for (const e of entries) if (e.tags?.[0]) (by.get(e.tags[0]) || by.set(e.tags[0], []).get(e.tags[0])).push(Number(e.score));
-    rows = [...by].map(([label, v]) => ({ label, q: label, v }));
-  } else if (g.field) {
-    const by = new Map();
-    for (const e of entries) if (e[g.field]) (by.get(e[g.field]) || by.set(e[g.field], []).get(e[g.field])).push(Number(e.score));
-    rows = [...by].map(([label, v]) => ({ label, q: label, v }));
-  } else {
-    rows = g.tags.map((t) => typeof t === 'string'
-      ? { label: t, q: t, v: entries.filter((e) => matches(e, t)).map((e) => Number(e.score)) }
-      : { label: t.label, q: t.any.join('|'), v: entries.filter((e) => t.any.some((x) => matches(e, x))).map((e) => Number(e.score)) });
-  }
-  const avgOf = (v) => g.top ? mean([...v].sort((x, y) => y - x).slice(0, g.top)) : mean(v);   // `top`: only the best N count
-  rows = rows.filter((r) => r.v.length >= (cfg.min || 2)).map((r) => ({ ...r, avg: avgOf(r.v) }))
-    .sort((a, b) => b.avg - a.avg || b.v.length - a.v.length).slice(0, g.max || cfg.max || 8);
-  const bar = (r) =>
-    `<button type="button" class="srow" data-tag="${esc(r.q)}" data-label="${esc(r.label)}" title="${r.v.length} entries · ${g.top ? `average of the best ${Math.min(g.top, r.v.length)}` : 'average'} ${scoreText(r.avg)}">` +
-    `<span class="sl">${esc(r.label)}</span><span class="sbar"><i style="width:${r.avg * 10}%;background:${colorFor(r.avg, 90)}"></i></span>` +
-    `<span class="sv">${scoreText(r.avg)}</span><span class="sn">${r.v.length}</span></button>`;
-
-  return donut +
-    `<div class="schart"><div class="stabs" role="tablist" aria-label="Average score by">${cfg.groups.map((x, k) =>
-      `<button type="button" role="tab" class="stab${k === tab ? ' on' : ''}" aria-selected="${k === tab}" data-tab="${k}">${esc(x.tab)}</button>`).join('')}</div>` +
-    `<div class="spanel">${rows.map(bar).join('') || '<p class="snote">Not enough entries.</p>'}</div>` +
-    `<p class="snote">${g.top ? `Average of the best ${g.top} per row` : 'Average score'} · entries. Click a bar to filter the list.</p></div>`;
-}
-function renderStats() {
-  const cfg = current.cat.stats;
-  $('stats').hidden = !cfg;
-  $('stats').innerHTML = cfg ? statsHTML(current.entries, cfg, current.statTab || 0) : '';
-}
-
-function render() {
-  const { group, entries } = current;
-  const list = visibleEntries();
-  $('count').textContent = `${list.length} of ${entries.length}`;
-  const note = current.onlyLabel
-    ? `<li class="filter-note">Food places in ${esc(current.onlyLabel)} · <a href="#food">show all</a></li>` : '';
-  const tagNote = current.tag
-    ? `<li class="filter-note">Showing “${esc(current.tagLabel)}” · <button type="button" class="linkbtn" data-clear-tag>show all</button></li>` : '';
-  $('list').innerHTML = list.length
-    ? note + tagNote + list.map((e) => cardHTML(e, group.map)).join('')
-    : `<li class="empty">${entries.length ? 'No matches.' : 'No entries yet.'}</li>`;
-  if (group.map) renderMarkers(list);
-}
-
-// ---------- Map ----------
-function ensureMap() {
-  if (map) return;
-  map = L.map('map', { scrollWheelZoom: true }).setView([48.5, 9.05], 5);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-  }).addTo(map);
-  markerLayer = L.layerGroup().addTo(map);
-  // "Show details ↓" inside a pin's popup jumps to that entry's box below and expands it
-  map.on('popupopen', (ev) => {
-    const b = ev.popup.getElement()?.querySelector('.pop-details');
-    if (b) b.onclick = () => revealEntry(b.dataset.id);
+const cache = {};
+const load = (catId) => cache[catId] ||= fetch(`data/${catId}.json`, { cache: 'no-cache' })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .catch((err) => { console.error('Could not load', catId, err); return []; })
+  .then((list) => {
+    const out = list.filter((e) => e.score != null).map((e, i) => ({ ...e, score: Number(e.score), id: e.id || `${catId}-${i}` }));
+    out.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+    out.forEach((e, i) => { e.rank = i && out[i - 1].score === e.score ? out[i - 1].rank : i + 1; });   // equal scores share a rank
+    return out;
   });
-}
 
-function renderMarkers(list) {
-  markerLayer.clearLayers();
-  markers = {};
-  const pts = [];
-  for (const e of list) {
-    if (e.lat == null || e.lng == null) continue;
-    const icon = L.divIcon({
-      className: '',
-      html: `<div class="pin" style="background:${colorFor(e.score, 180)}"><span>${scoreText(e.score)}</span></div>`,
-      iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28],
-    });
-    // Leaflet stacks pins by screen position; this offset makes the best score win where pins overlap
-    const m = L.marker([e.lat, e.lng], { icon, title: e.name, zIndexOffset: Math.round((Number(e.score) || 0) * 1000) })
-      .bindPopup(popupHTML(e), { maxWidth: 280 })
-      .addTo(markerLayer);
-    markers[e.id] = m;
-    pts.push([e.lat, e.lng]);
+// A food place belongs to a city when one of the place names in its `subtitle` ("Kadıköy, Istanbul, Turkey") is the
+// city's name (the country, the last part, is ignored). Combined entries like "Dülmen & Coesfeld & Epe" match on any of
+// their parts. Nothing is stored: it is worked out on load, so new food places show up by themselves.
+const CITY_ALIASES = { nuremberg: 'nurnberg', 'freiburg im breisgau': 'freiburg', izmit: 'kocaeli', glanerbrug: 'glanerburg', etterbeek: 'brussels' };
+let cityOf = null, foodIn = {}, cityList = [];   // Map(food entry -> city name), { city name: [food entries, best first] }
+async function linkFoodToCities() {
+  if (cityOf) return;
+  const [cities, food] = await Promise.all([load('cities'), load('food')]);
+  const index = new Map(cities.flatMap((c) => c.name.split('&').map((part) => [norm(part), c.name])));
+  cityOf = new Map(); foodIn = {}; cityList = cities;
+  for (const f of food) {
+    const parts = String(f.subtitle || '').split(',').map(norm);
+    const city = (parts.length > 1 ? parts.slice(0, -1) : parts).map((t) => index.get(CITY_ALIASES[t] || t)).find(Boolean);
+    if (city) { cityOf.set(f, city); (foodIn[city] ||= []).push(f); }
   }
-  if (pts.length === 1) map.setView(pts[0], 12);
-  else if (pts.length > 1) map.fitBounds(pts, { padding: [40, 40], maxZoom: 14 });
 }
 
-// Fly the map to an entry's pin (the page does not scroll, so you can keep reading the box).
-function focusEntry(id) {
-  const m = markers[id];
-  if (!m) return;
-  map.flyTo(m.getLatLng(), Math.max(map.getZoom(), 13), { duration: 0.8 });
-  m.openPopup();
+// ---------- State, search and sort ----------
+const CATS = GROUPS.flatMap((g) => g.cats.map((c) => ({ ...c, map: g.map })));
+// only: { label, set } shows just those entries in the full list
+const S = { cat: null, entries: [], q: '', kind: '', sort: 'score', only: null, tab: 0 };
+const byId = (id) => S.entries.find((e) => e.id === id);
+
+const guideText = (g) => g ? ['vibe', 'do', 'tips'].flatMap((k) => g[k] || []).join(' ') : '';
+function visibleEntries() {
+  const q = norm(S.q);
+  const list = S.entries.filter((e) => (!S.only || S.only.set.has(e)) && (!S.kind || kind(e) === S.kind) &&
+    (!q || norm([title(e), e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' ')).includes(q)));
+  // "r:<id>" / "rl:<id>" sort by a sub-score, highest / lowest first. Unknown values always go last.
+  const [, low, ratingId] = /^r(l?):(.+)$/.exec(S.sort) || [];
+  const by = (value, dir) => (a, b) => {
+    const x = value(a), y = value(b);
+    return x == null || y == null ? (x == null) - (y == null) || b.score - a.score : (x - y) * dir || b.score - a.score;
+  };
+  return list.sort(ratingId ? by((e) => number(e.ratings?.[ratingId]), low ? 1 : -1) : {
+    score: (a, b) => b.score - a.score,
+    'score-asc': (a, b) => a.score - b.score,
+    name: (a, b) => title(a).localeCompare(title(b)),
+    aged: by((e) => e.aged ?? null, -1),
+    'aged-asc': by((e) => e.aged ?? null, 1),
+  }[S.sort]);
+}
+const sortOptions = (cat) => [
+  ['score', 'Highest score'], ['score-asc', 'Lowest score'], ['name', 'Name, A to Z'],
+  ...(cat.aged ? [['aged', 'Longest aged first'], ['aged-asc', 'Shortest aged first']] : []),
+  ...(cat.ratings || []).flatMap((r) => r.top   // a trait (hardness, smell …) can be sorted either way
+    ? [[`r:${r.id}`, `${r.top} first`], [`rl:${r.id}`, `${r.bottom} first`]]
+    : [[`r:${r.id}`, r.sortLabel || `Best ${r.label.toLowerCase()}`]]),
+];
+
+// ---------- Country shapes (europe.js) ----------
+const SHAPE_NAMES = { 'Vatican City': 'Vatican' };   // where our name differs from the one in europe.js
+const shapeName = (c) => SHAPE_NAMES[c] || c;
+const shapeOf = (c) => EUROPE.countries.find((s) => s.n === shapeName(c));
+// The entry's country as a flat silhouette, with a dot where the place is
+function silhouette(e) {
+  const shape = shapeOf(country(e));
+  if (!shape) return '';
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.innerHTML = `<path d="${shape.d}"/>`;
+  svg.style.cssText = 'position:absolute;width:0;height:0';
+  document.body.append(svg);                     // it has to be in the page to be measured
+  const b = svg.firstChild.getBBox();
+  svg.remove();
+  const dot = e.lat != null && e.lng != null ? EUROPE.xy(e.lng, e.lat) : null;
+  return `<svg class="land" viewBox="${[b.x, b.y, b.width, b.height].map((v) => v.toFixed(2)).join(' ')}" aria-hidden="true"><path d="${shape.d}"/>` +
+    (dot ? `<circle cx="${dot[0].toFixed(2)}" cy="${dot[1].toFixed(2)}" r="${(Math.max(b.width, b.height) * 0.017).toFixed(2)}"/>` : '') + '</svg>';
 }
 
-function setOpen(li, open) {
-  li.classList.toggle('open', open);
-  li.querySelector('.itoggle')?.setAttribute('aria-expanded', open);
-  if (open) current.open.add(li.dataset.id); else current.open.delete(li.dataset.id);
+// ---------- The covers ----------
+// One cover per category, showing its number 1. They all stay in the page, so opening one is a single smooth move.
+let covers = [];
+async function buildCovers(alsoShow) {
+  const cats = CATS.filter((c) => !c.hidden || c.id === alsoShow);
+  const lists = await Promise.all(cats.map((c) => load(c.id)));
+  covers = cats.filter((_, i) => lists[i].length);
+  $('#rack').innerHTML = cats.map((cat, i) => lists[i].length ? coverHTML(cat, lists[i]) : '').join('');
+}
+function coverHTML(cat, list) {
+  const e = list[0], name = title(e);
+  // the name is set as large as its longest word allows (cqw = 1% of the cover's width)
+  const longest = Math.max(...name.split(' ').map((w) => w.length), name.length / 2.2);
+  const sizes = `--open:${Math.min(9.4, 88 / longest).toFixed(1)}cqw;--closed:${Math.min(13, 132 / longest).toFixed(1)}cqw`;
+  return `
+    <section class="issue${e.photos?.length ? ' pic' : ''}" data-cat="${cat.id}">
+      ${e.photos?.length ? `<img src="${esc(photoUrl(e.photos[0], cat, 1280))}" alt="${esc(e.name)}">` : silhouette(e)}
+      <span class="spine" aria-hidden="true">${esc(cat.label)}<small>${list.length}</small></span>
+      <div class="face">
+        <div class="mast">
+          <div><h2>${esc(cat.label)}</h2><p class="note">${esc(cat.note)}</p></div>
+          <span class="big">${scoreText(e.score)}</span>
+        </div>
+        <div class="star" style="${sizes}">
+          <span class="name">${esc(name)}</span>
+          <div class="row"><p><span class="of">Number 1 of ${list.length}<br></span>${esc(where(e, cat))}</p><p class="quote">${esc(opening(e, 90, 260))}</p></div>
+        </div>
+      </div>
+      <a class="go" href="#${cat.id}" aria-label="${esc(`${cat.label}. Number 1: ${name}, ${scoreText(e.score)}`)}"></a>
+    </section>`;
 }
 
-// From a map pin: scroll down to the entry's box, expand it and flash it briefly
-function revealEntry(id) {
-  const li = [...$('list').children].find((x) => x.dataset.id === id);
-  if (!li) return;
-  if (li.querySelector('.itoggle')) setOpen(li, true);
-  li.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  li.classList.remove('flash'); void li.offsetWidth; li.classList.add('flash');
+// ---------- Numbers 2 to 10 ----------
+function rankHTML(e, i) {
+  const [min, max] = i < 2 ? [140, 300] : i < 5 ? [80, 190] : [40, 110];   // the higher the rank, the more of the comment
+  return `<button type="button" class="card" data-id="${esc(e.id)}">
+    ${e.photos?.length ? `<img src="${esc(photoUrl(e.photos[0], S.cat, i < 2 ? 960 : 500))}" alt="" loading="lazy">` : ''}
+    <span class="n">${scoreText(e.score)}</span><h3>${esc(title(e))}</h3><small>${esc(where(e, S.cat))}</small><p>${esc(opening(e, min, max))}</p>
+  </button>`;
 }
+
+// ---------- Average scores (categories with `stats`) ----------
+let statRows = [];
+function renderStats() {
+  const cfg = S.cat.stats;
+  $('#stats').hidden = !cfg;
+  if (!cfg) return;
+  const g = cfg.groups[S.tab], rows = new Map();
+  const add = (label, e) => (rows.get(label) || rows.set(label, []).get(label)).push(e);
+  for (const e of S.entries) {
+    if (g.main) { if (e.tags?.[0]) add(e.tags[0], e); }
+    else if (g.field) { if (e[g.field]) add(e[g.field], e); }
+    else for (const t of g.tags) if ([].concat(t.any || t).some((x) => (e.tags || []).includes(x))) add(t.label || t, e);
+  }
+  // entries are sorted best first, so `top: N` is simply the first N
+  statRows = [...rows].map(([label, list]) => ({ label, list, avg: mean(list.slice(0, g.top || list.length).map((e) => e.score)) }))
+    .filter((r) => r.list.length >= (cfg.min || 2))
+    .sort((a, b) => b.avg - a.avg || b.list.length - a.list.length).slice(0, g.max || cfg.max || 8);
+  $('#stats').innerHTML = `<h2 class="sec">Average score</h2>
+    <div class="tabs">${cfg.groups.map((x, i) => `<button type="button" data-tab="${i}" aria-pressed="${i === S.tab}">${esc(x.tab)}</button>`).join('')}</div>
+    <div class="bars">${statRows.map((r, i) => `<button type="button" data-row="${i}" title="${count(r.list.length, S.cat)}, show them in the list">
+      <span>${esc(r.label)}</span><i style="width:${r.avg * 10}%"></i><b>${r.avg.toFixed(1)}</b></button>`).join('')}</div>
+    ${g.top ? `<p class="hint">Average of the best ${g.top} in each row.</p>` : ''}`;
+}
+
+// ---------- The full list ----------
+function renderList() {
+  const list = visibleEntries();
+  $('#count').textContent = list.length === S.entries.length ? count(list.length, S.cat) : `${list.length} of ${S.entries.length}`;
+  $('#only').hidden = !S.only;
+  $('#only').textContent = S.only ? `Only ${S.only.label}, show all` : '';
+  let last = null;
+  $('#index').innerHTML = list.map((e) => {
+    const band = Math.floor(e.score), head = S.sort === 'score' && band !== last ? `<h3>${band}</h3>` : '';
+    last = band;
+    return `${head}<button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span><u>${esc(title(e))}</u><small>${esc(where(e, S.cat))}</small></span></button>`;
+  }).join('') || '<p>Nothing matches that search.</p>';
+}
+// Show only these entries (a country, a town, a bar of the statistics) in the full list, and go there
+function showOnly(label, entries) {
+  S.only = entries ? { label, set: new Set(entries) } : null;
+  S.q = $('#search').value = '';
+  S.kind = $('#kind').value = '';
+  renderList();
+  if (entries) $('#all').scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' });
+}
+
+// ---------- Reading panel ----------
+const panel = $('#panel');
+const GUIDE = { vibe: 'Overall vibe', do: 'Things to do', tips: 'Tips & recommendations' };   // a category can rename these with `guide`
+// The guides are LLM-written (the category notes say so), so they are labelled and stay folded
+function guideHTML(e, cat) {
+  const parts = Object.keys(GUIDE).map((k) => {
+    const v = e.guide?.[k];
+    if (!v?.length) return '';
+    return `<h4>${esc(cat.guide?.[k] || GUIDE[k])}</h4>` +
+      (Array.isArray(v) ? `<ul>${v.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(v)}</p>`);
+  }).join('');
+  return parts ? `<details><summary>${cat.id === 'cities' ? 'Things to do and tips' : 'Background'} (LLM-written)</summary>${parts}</details>` : '';
+}
+function photosHTML(e, cat) {
+  const n = e.photos?.length;
+  if (!n) return '';
+  return `<div class="strip" tabindex="0" role="group" aria-label="Photos">${e.photos.map((p, i) => `<img src="${esc(photoUrl(p, cat))}" alt="${esc(e.name)}, photo ${i + 1} of ${n}" loading="lazy">`).join('')}</div>` +
+    (n > 1 ? `<div class="steps"><button type="button" data-step="-1" disabled>Previous</button><span>Photo 1 of ${n}</span><button type="button" data-step="1">Next</button></div>` : '');
+}
+const creditsHTML = (e) => !e.photo_credits?.length ? '' : `<details class="credits"><summary>Photo credits</summary><ul>${e.photo_credits.map((c) =>
+  `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>${esc([c.author, c.license].filter(Boolean).map((x) => `, ${x}`).join(''))}</li>`).join('')}</ul></details>`;
+// Food places in this city: the best three, then a link to all of them
+function foodHTML(e) {
+  const list = S.cat.id === 'cities' ? foodIn[e.name] : null;
+  if (!list) return '';
+  const best = list.slice(0, 3).map((f) => `<a href="#food/${esc(f.id)}">${esc(f.name)}</a> ${scoreText(f.score)}`).join(', ');
+  return `<p class="eats">Where I ate here: ${best}${list.length > 3 ? `, and <a href="#food?city=${encodeURIComponent(e.name)}">${list.length - 3} more</a>` : ''}</p>`;
+}
+function read(e) {
+  if (!e) return;
+  const cat = S.cat, ratings = ratingsOf(e, cat), maps = mapsUrl(e);
+  const facts = [priceText(e), agedText(e), (e.tags || []).slice(1).join(', ')].filter(Boolean);
+  panel.innerHTML = `${photosHTML(e, cat)}
+    <div class="pad">
+      <button type="button" class="close" autofocus>Close</button>
+      <div class="big">${scoreText(e.score)}</div>
+      <h2>${esc(title(e))}</h2>
+      <div>Number ${e.rank} of ${S.entries.length}. ${esc(where(e, cat))}</div>
+      ${e.comment ? `<p class="say">${esc(e.comment)}</p>` : ''}
+      ${ratings.length ? `<div class="traits">${ratings.map((r) => `<span title="${esc(r.hint)}">${esc(r.label)}</span><i style="--w:${r.v * 10}%"></i><span>${r.v}</span>`).join('')}</div>` : ''}
+      ${foodHTML(e)}
+      ${facts.length ? `<p>${facts.map(esc).join('. ')}</p>` : ''}
+      ${maps ? `<p><a href="${esc(maps)}" target="_blank" rel="noopener">Open in Google Maps</a></p>` : ''}
+      ${e.link ? `<p><a href="${esc(e.link)}" target="_blank" rel="noopener">Link</a></p>` : ''}
+      ${guideHTML(e, cat)}
+      ${creditsHTML(e)}
+    </div>`;
+  panel.setAttribute('aria-label', title(e));
+  if (!panel.open) panel.showModal();
+  panel.scrollTop = 0;
+}
+function closePanel() { panel.close(); tidyHash(); }
+// after closing an entry or a filter that came from a link, a reload should not bring it back
+function tidyHash() { if (S.cat && /[/?]/.test(location.hash)) history.replaceState(null, '', `#${S.cat.id}`); }
+
+// ---------- The map ----------
+// Flat country shapes with one dot per town (food), one per city (cities) or a number per country (cheese).
+// It covers Europe and its surroundings; an entry from anywhere else is simply not drawn.
+const Atlas = (() => {
+  // where a country's number sits (the middle of its outline is often in the sea)
+  const SPOT = { Denmark: [9.1, 56.1], Italy: [12.2, 43.2], Liechtenstein: [9.95, 47.45], Netherlands: [5.7, 52.4], Ireland: [-8, 53.2],
+    Switzerland: [7.7, 46.75], Austria: [14.6, 47.5], Spain: [-3.7, 40], France: [2.4, 46.8], Germany: [10.3, 51.2], Turkey: [34, 39] };
+  const PHONE = 860, ROWS = 8;
+  let dots = [], view = [0, 0, EUROPE.w, EUROPE.h], frame = 0;
+  let at = { country: null, place: null }, allCountries = false;
+
+  $('#map').innerHTML = `<svg preserveAspectRatio="none" aria-hidden="true">${EUROPE.countries.map((c) => `<path data-c="${esc(c.n)}" d="${c.d}"/>`).join('')}</svg>`;
+  const svg = $('#map svg'), paths = new Map($$('path', svg).map((p) => [p.dataset.c, p]));
+  const pathOf = (c) => paths.get(shapeName(c));
+  const inCountry = (c) => S.entries.filter((e) => country(e) === c);
+
+  // ---- dots ----
+  function buildDots() {
+    const { cat, entries } = S, groups = new Map(), cities = new Map(cityList.map((c) => [c.name, c]));
+    const keyOf = (e) => !cat.map ? country(e) : cat.id === 'cities' ? e.name : cityOf.get(e) || town(e);
+    for (const e of entries) {
+      const key = keyOf(e);
+      if (!pathOf(country(e))) continue;
+      if (!groups.has(key)) groups.set(key, { key, country: country(e), list: [] });
+      groups.get(key).list.push(e);
+    }
+    dots = [...groups.values()].map((g) => {
+      const best = g.list[0].score, placed = g.list.filter((e) => e.lat != null && e.lng != null), c = cat.id === 'food' && cities.get(g.key);
+      let xy, size = 0;
+      if (!cat.map) {
+        const b = pathOf(g.country).getBBox();
+        xy = SPOT[g.country] ? EUROPE.xy(...SPOT[g.country]) : [b.x + b.width / 2, b.y + b.height / 2];
+      } else {
+        if (!placed.length) return null;
+        xy = c ? EUROPE.xy(c.lng, c.lat) : EUROPE.xy(mean(placed.map((e) => e.lng)), mean(placed.map((e) => e.lat)));
+        size = cat.id === 'cities' ? 5 + (best / 10) ** 2 * 11 : 9 + Math.sqrt(g.list.length) * 3.4;
+      }
+      return { ...g, best, size, x: xy[0], y: xy[1] };
+    }).filter(Boolean).sort((a, b) => b.size - a.size || b.best - a.best);
+    $('#dots').innerHTML = dots.map((d) => `<button type="button" class="dot" style="--d:${d.size.toFixed(1)}px" aria-label="${esc(d.key)}, ${count(d.list.length, cat)}">` +
+      (cat.map ? `<i></i><span>${esc(d.key)}</span>` : `<em>${d.list.length}</em>`) + '</button>').join('');
+    $$('.dot').forEach((el, i) => { dots[i].el = el; });
+    const visited = new Set(entries.map((e) => shapeName(country(e))));
+    for (const [name, p] of paths) p.classList.toggle('live', visited.has(name));
+  }
+
+  // ---- camera: fit a box of map units into the free area beside the text column ----
+  function area() {
+    const { width: w, height: h } = $('#map').getBoundingClientRect();
+    return innerWidth <= PHONE ? { w, h, l: 24, t: 16, r: 24, b: 16 }
+      : { w, h, l: $('.atlas .col').getBoundingClientRect().right + 50, t: 50, r: 44, b: 60 };
+  }
+  function boxOf(c) {
+    const b = pathOf(c).getBBox(), own = dots.filter((d) => d.country === c), xs = own.map((d) => d.x), ys = own.map((d) => d.y);
+    const top = Math.max(b.y, Math.min(...ys, b.y + b.height) - 60);   // no need to show all of Sweden for one town in the south
+    return [Math.min(b.x, ...xs), top, Math.max(b.x + b.width, ...xs), Math.max(b.y + b.height, ...ys)];
+  }
+  function boxOfAll() {
+    const boxes = [...new Set(dots.map((d) => d.country))].map(boxOf);
+    return boxes.length ? [0, 1, 2, 3].map((i) => Math[i < 2 ? 'min' : 'max'](...boxes.map((b) => b[i]))) : [0, 0, EUROPE.w, EUROPE.h];
+  }
+  function viewFor([x0, y0, x1, y1]) {
+    const a = area(), fw = a.w - a.l - a.r, fh = a.h - a.t - a.b, k = Math.min(fw / (x1 - x0), fh / (y1 - y0), 7);
+    return [(x0 + x1) / 2 - (a.l + fw / 2) / k, (y0 + y1) / 2 - (a.t + fh / 2) / k, a.w / k, a.h / k];
+  }
+  function place() {
+    svg.setAttribute('viewBox', view.map((v) => v.toFixed(3)).join(' '));
+    const k = $('#map').getBoundingClientRect().width / view[2];
+    for (const d of dots) {
+      d.sx = (d.x - view[0]) * k; d.sy = (d.y - view[1]) * k;
+      d.el.style.transform = `translate(${d.sx.toFixed(1)}px,${d.sy.toFixed(1)}px)`;
+    }
+  }
+  // names only where there is room, biggest dots first
+  function nameDots() {
+    const a = area(), phone = innerWidth <= PHONE, max = phone ? 5 : at.country ? 16 : 9, numbers = !S.cat.map;
+    const taken = dots.map((d) => ({ d, box: [d.sx - d.size / 2 - 2, d.sy - d.size / 2 - 2, d.sx + d.size / 2 + 2, d.sy + d.size / 2 + 2] }));
+    let named = 0;
+    for (const d of dots) {
+      const off = (numbers && !!at.country) || (!phone && d.sx < a.l - 40), away = !!at.country && d.country !== at.country;
+      d.el.classList.remove('named', 'flip', 'up', 'down');
+      d.el.classList.toggle('off', off);
+      d.el.classList.toggle('away', away);
+      if (numbers || off || away || named >= max) continue;
+      const w = d.key.length * 7.9 + 9, r = d.size / 2;
+      for (const [side, x, y] of [['', d.sx + r + 5, d.sy], ['flip', d.sx - r - 7 - w, d.sy], ['up', d.sx - w / 2, d.sy - r - 13], ['down', d.sx - w / 2, d.sy + r + 14]]) {
+        const box = [x, y - 11, x + w, y + 11];
+        const clash = taken.some((t) => t.d !== d && box[0] < t.box[2] && box[2] > t.box[0] && box[1] < t.box[3] && box[3] > t.box[1]);
+        if (clash || box[0] < a.l - 40 || box[2] > a.w - 8) continue;
+        taken.push({ d: null, box });
+        d.el.classList.add('named');
+        if (side) d.el.classList.add(side);
+        named++;
+        break;
+      }
+    }
+  }
+  function fly(box, instant) {
+    const to = viewFor(box), from = view;
+    cancelAnimationFrame(frame);
+    if (instant || calm()) { view = to; place(); nameDots(); return; }
+    dots.forEach((d) => d.el.classList.remove('named'));
+    const start = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - start) / 620), ease = 1 - (1 - p) ** 4;
+      view = from.map((v, i) => v + (to[i] - v) * ease);
+      place();
+      if (p < 1) frame = requestAnimationFrame(step); else nameDots();
+    };
+    frame = requestAnimationFrame(step);
+  }
+
+  // ---- text column: all countries, one country, or one town ----
+  function columnHTML() {
+    const { cat } = S;
+    if (!at.country) {
+      const n = new Map();
+      for (const e of S.entries) if (country(e)) n.set(country(e), (n.get(country(e)) || 0) + 1);
+      const list = [...n].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+      return `<h2>By country</h2><ol class="list">${(allCountries ? list : list.slice(0, ROWS)).map(([c, k]) =>
+        `<li><button type="button" data-country="${esc(c)}"><b>${k}</b><span>${esc(c)}</span></button></li>`).join('')}</ol>` +
+        (!allCountries && list.length > ROWS ? `<button type="button" class="more" data-all-countries>All ${list.length} countries</button>` : '');
+    }
+    const name = at.place || at.country, list = current();
+    const side = (e) => at.place ? kind(e) : cat.id === 'food' ? town(e) : cat.map ? '' : kind(e).replace(' cheese', '');
+    return `<button type="button" class="crumb" data-up>Back to ${esc(at.place ? at.country : 'all')}</button>
+      <h2${name.length > 11 ? ' class="long"' : ''}>${esc(name)}</h2>
+      <p>${count(list.length, cat)}, average ${mean(list.map((e) => e.score)).toFixed(1)}</p>
+      <ol class="list">${list.slice(0, ROWS).map((e) => `<li><button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span>${esc(title(e))}</span><small>${esc(side(e))}</small></button></li>`).join('')}</ol>` +
+      (list.length > ROWS ? `<button type="button" class="more" data-show-all>Show all ${list.length}</button>` : '');
+  }
+  const current = () => at.place ? dots.find((d) => d.key === at.place).list : inCountry(at.country);
+
+  function draw(instant = false) {
+    $('#places').innerHTML = columnHTML();
+    $('.atlas').classList.toggle('deep', !!at.country);
+    dots.forEach((d) => d.el.classList.toggle('at', d.key === at.place));
+    for (const [name, p] of paths) p.classList.toggle('at', !!at.country && name === shapeName(at.country));
+    fly(at.country && pathOf(at.country) ? boxOf(at.country) : boxOfAll(), instant);
+  }
+  function go(c = null, p = null) { at = { country: c, place: p }; allCountries = false; draw(); }
+
+  $('.atlas').addEventListener('click', (ev) => {
+    const hit = (s) => ev.target.closest(s);
+    if (hit('[data-country]')) return go(hit('[data-country]').dataset.country);
+    if (hit('[data-all-countries]')) { allCountries = true; return draw(true); }
+    if (hit('[data-show-all]')) return showOnly(at.place || at.country, current());
+    if (hit('[data-up]')) return at.place ? go(at.country) : go();
+    if (hit('.dot')) {
+      const d = dots.find((x) => x.el === hit('.dot'));
+      if (S.cat.id !== 'cities') return go(d.country, S.cat.map ? d.key : null);
+      go(d.country);
+      return read(d.list[0]);
+    }
+    if (hit('path.live')) {
+      const c = S.entries.map(country).find((x) => shapeName(x) === hit('path').dataset.c);
+      return c === at.country ? go() : go(c);
+    }
+    if (hit('path') && at.country) go();
+  });
+  let timer;
+  addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(refresh, 120); });
+
+  // redraw at the current size (the map cannot be measured while it is hidden)
+  function refresh() { if (S.cat && !$('.atlas').hidden && !document.documentElement.classList.contains('home')) draw(true); }
+  function show() {
+    at = { country: null, place: null }; allCountries = false;
+    $('.atlas').hidden = !S.entries.some((e) => pathOf(country(e)));
+    if ($('.atlas').hidden) return;
+    buildDots();
+    draw(true);
+    setTimeout(() => $('.atlas').classList.add('ready'), 60);   // no colour fade on the very first paint
+  }
+  return { show, refresh };
+})();
 
 // ---------- Routing ----------
-let showToken = 0;
-async function show(catId, params = {}) {
-  const token = ++showToken;
-  const found = findCat(catId) || findCat(GROUPS[0].cats[0].id);
-  const { group, cat } = found;
-
-  let activePill = null;
-  document.querySelectorAll('.pill').forEach((a) => {
-    const on = a.dataset.cat === cat.id;
-    a.classList.toggle('active', on);
-    if (on) activePill = a;
-  });
-  // keep the active pill in view when the bar scrolls sideways (small screens)
-  const bar = document.querySelector('#nav .scroll');
-  if (bar && activePill) {
-    bar.scrollTo({ left: activePill.offsetLeft - (bar.clientWidth - activePill.offsetWidth) / 2, behavior: 'smooth' });
-  }
-
-  $('view').className = `g-${group.id} cat-${cat.id}`;
-  $('view-title').textContent = cat.label;
-  $('view-meta').textContent = 'Loading…';
-  $('view-note').textContent = cat.note || '';
-  $('view-note').hidden = !cat.note;
-  $('search').value = '';
-  // categories with sub-scores get one extra "Best <rating>" sort option each
-  $('sort').querySelectorAll('option[value^="r:"], option[value^="rl:"], option[value^="aged"]').forEach((o) => o.remove());
-  if (cat.aged) { $('sort').add(new Option('Longest aged first', 'aged')); $('sort').add(new Option('Shortest aged first', 'aged-asc')); }
-  (cat.ratings || []).forEach((r) => {
-    if (r.top) {   // a trait (hardness, smell …): sort either way
-      $('sort').add(new Option(`${r.top} first`, `r:${r.id}`));
-      $('sort').add(new Option(`${r.bottom} first`, `rl:${r.id}`));
-    } else $('sort').add(new Option(r.sortLabel || `Best ${r.label.toLowerCase()}`, `r:${r.id}`));
-  });
-  if (!$('sort').value) $('sort').value = 'score';
-
-  const entries = withIds(cat.id, await loadEntries(cat.id));
-  // cities list their food places; "#food?city=X" shows only the food places of one city
-  const foodByCity = cat.id === 'cities' ? await loadFoodByCity(entries) : null;
-  const cityIdx = cat.id === 'food' && params.city ? cityIndex(await loadEntries('cities')) : null;
-  if (token !== showToken) return;   // the visitor already switched to another category
-  current = { group, cat, entries, open: new Set(), foodByCity };
-  if (cityIdx) {
-    const want = cityIdx.get(norm(params.city.split('&')[0])) || params.city;
-    current.only = new Set(entries.filter((e) => foodCity(e, cityIdx) === want).map((e) => e.id));
-    current.onlyLabel = want;
-  }
-
-  const n = entries.length;
-  const avg = n ? (entries.reduce((s, e) => s + Number(e.score), 0) / n).toFixed(1) : null;
-  $('view-meta').textContent = n ? `${n} ${n === 1 ? 'entry' : 'entries'} · avg ${avg}` : 'No entries yet';
-
-  $('map').hidden = !group.map;
-  if (group.map) { ensureMap(); setTimeout(() => map.invalidateSize(), 0); }
+// "" = all covers, "#food" = one category, "#food/<id>" = one entry (also the older "#food?open=<id>"),
+// "#food?city=<name>" = only that city's food places
+function parseHash() {
+  const [, id, rest] = /^#?([^/?]*)(.*)$/.exec(location.hash), q = new URLSearchParams(rest.startsWith('?') ? rest : '');
+  return { id, open: rest.startsWith('/') ? decodeURIComponent(rest.slice(1)) : q.get('open'), city: q.get('city') };
+}
+let turn = 0;
+async function route() {
+  const mine = ++turn, { id, open, city } = parseHash(), cat = covers.find((c) => c.id === id) || null;
+  if (panel.open) panel.close();
+  document.documentElement.classList.toggle('home', !cat);
+  $$('.issue').forEach((el) => el.classList.toggle('open', el.dataset.cat === cat?.id));
+  document.title = `${cat ? cat.label : 'Blog'} · Ahmet Alperen Güngör`;
+  if (!cat) return scrollTo(0, 0);
+  if (S.cat !== cat) {
+    const [entries] = await Promise.all([load(cat.id), linkFoodToCities()]);
+    if (mine !== turn) return;                    // the visitor already went somewhere else
+    Object.assign(S, { cat, entries, q: '', kind: '', sort: 'score', only: null, tab: 0 });
+    showCategory();
+    scrollTo(0, 0);
+  } else Atlas.refresh();
+  if (city) showOnly(city, foodIn[city] || []);
+  if (open) read(byId(open));
+}
+function showCategory() {
+  const { cat, entries } = S, kinds = new Map();
+  document.documentElement.dataset.cat = cat.id;  // sets the colours, see the top of blog.css
+  entries.forEach((e) => kinds.set(kind(e), (kinds.get(kind(e)) || 0) + 1));
+  $('#search').value = '';
+  $('#kind').innerHTML = '<option value="">All kinds</option>' + [...kinds].sort((a, b) => b[1] - a[1])
+    .map(([k, n]) => `<option value="${esc(k)}">${esc(k)} (${n})</option>`).join('');
+  $('#sort').innerHTML = sortOptions(cat).map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('');
+  $('#ranks').innerHTML = entries.slice(1, 10).map(rankHTML).join('');
+  $('#ranks').classList.toggle('pics', entries.slice(1, 10).some((e) => e.photos?.length));
   renderStats();
-  render();
+  renderList();
+  Atlas.show();
 }
 
-// ---------- Photo carousel ----------
-function updateCarousel(slides) {
-  const car = slides.closest('.car');
-  const n = +car.dataset.n;
-  if (n < 2 || !slides.clientWidth) return;
-  const i = Math.max(0, Math.min(n - 1, Math.round(slides.scrollLeft / slides.clientWidth)));
-  car.querySelector('.prev').hidden = i === 0;
-  car.querySelector('.next').hidden = i === n - 1;
-  car.querySelector('.count').textContent = `${i + 1}/${n}`;
-  car.querySelectorAll('.dots i').forEach((d, k) => d.classList.toggle('on', k === i));
-}
-
-// ---------- Init ----------
-buildNav();
-$('search').addEventListener('input', render);
-$('sort').addEventListener('change', render);
-$('stats').addEventListener('click', (ev) => {      // a bar in the statistics filters the list by that tag
-  const tab = ev.target.closest('[data-tab]');
-  if (tab && current) { current.statTab = +tab.dataset.tab; renderStats(); return; }
-  const b = ev.target.closest('[data-tag]');
-  if (!b || !current) return;
-  const off = current.tag === b.dataset.tag;      // clicking the same bar again clears the filter
-  current.tag = off ? null : b.dataset.tag;
-  current.tagLabel = b.dataset.label;
-  render();
-  document.querySelector('.toolbar').scrollIntoView({ behavior: 'smooth', block: 'start' });
+// ---------- Events ----------
+$('#rack').addEventListener('click', (ev) => {    // the open cover opens its number 1
+  if (!ev.target.closest('.open .go')) return;
+  ev.preventDefault();
+  read(S.entries[0]);
 });
-$('list').addEventListener('click', (ev) => {
-  const t = ev.target;
-  if (t.closest('[data-clear-tag]')) { current.tag = null; render(); return; }
+$('main').addEventListener('click', (ev) => {
+  const hit = (s) => ev.target.closest(s);
+  if (hit('[data-id]')) return read(byId(hit('[data-id]').dataset.id));
+  if (hit('[data-tab]')) { S.tab = +hit('[data-tab]').dataset.tab; renderStats(); return $(`[data-tab="${S.tab}"]`).focus(); }
+  if (hit('[data-row]')) { const r = statRows[hit('[data-row]').dataset.row]; return showOnly(r.label, r.list); }
+  if (hit('#only')) { showOnly(); tidyHash(); }
+});
+$('#search').addEventListener('input', (ev) => { S.q = ev.target.value; renderList(); });
+$('#kind').addEventListener('change', (ev) => { S.kind = ev.target.value; renderList(); });
+$('#sort').addEventListener('change', (ev) => { S.sort = ev.target.value; renderList(); });
 
-  const arrow = t.closest('.arrow');             // photo arrows
-  if (arrow) {
-    const slides = arrow.closest('.car').querySelector('.slides');
-    slides.scrollBy({ left: (arrow.classList.contains('next') ? 1 : -1) * slides.clientWidth, behavior: 'smooth' });
-    return;
+panel.addEventListener('click', (ev) => {
+  const step = ev.target.closest('[data-step]');
+  if (step) {
+    const strip = $('.strip', panel), i = photoAt(strip) + +step.dataset.step;
+    return strip.scrollTo({ left: strip.children[i].offsetLeft - strip.offsetLeft, behavior: calm() ? 'auto' : 'smooth' });
   }
-  const li = t.closest('.item');
-  if (!li) return;
-  if (t.closest('a')) return;                    // let links (Google Maps, Link) work normally
-
-  if (!t.closest('.ihead:not(.static)')) return; // only the compact row toggles the box
-  const open = !li.classList.contains('open');
-  setOpen(li, open);
-  if (open && current.group.map) focusEntry(li.dataset.id);   // map follows
+  // a click left of the panel is on the dark area beside it
+  if (ev.target.closest('.close') || (ev.target === panel && ev.clientX < panel.getBoundingClientRect().left)) return closePanel();
+  if (ev.target.closest('a[href^="#"]')) panel.close();
 });
-// 'scroll' doesn't bubble, so listen in the capture phase
-$('list').addEventListener('scroll', (ev) => {
-  if (ev.target.classList?.contains('slides')) updateCarousel(ev.target);
+panel.addEventListener('cancel', tidyHash);       // Escape
+// keep "Photo 2 of 5" in step with the strip, however it is scrolled ("scroll" doesn't bubble, so listen while capturing)
+const photoAt = (strip) => {
+  const end = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 2;
+  return end ? strip.children.length - 1 : Math.round(strip.scrollLeft / strip.children[0].offsetWidth);
+};
+panel.addEventListener('scroll', (ev) => {
+  const steps = ev.target.classList?.contains('strip') && $('.steps', panel);
+  if (!steps) return;
+  const i = photoAt(ev.target), n = ev.target.children.length;
+  $('span', steps).textContent = `Photo ${i + 1} of ${n}`;
+  $('[data-step="-1"]', steps).disabled = i === 0;
+  $('[data-step="1"]', steps).disabled = i === n - 1;
 }, true);
-// A photo that fails to load is hidden rather than shown broken
-$('list').addEventListener('error', (ev) => {
-  if (ev.target.tagName === 'IMG') ev.target.classList.add('broken');
+
+// Not every Commons photo exists in every width: fall back to the stored one, and hide a photo that fails completely
+document.addEventListener('error', (ev) => {
+  const img = ev.target;
+  if (img.tagName !== 'IMG') return;
+  const stored = img.src.replace(/\/(500|1280)px-/, '/960px-');
+  if (stored !== img.src) img.src = stored; else img.style.visibility = 'hidden';
 }, true);
-// "#food" or "#food?open=<id>" (open that entry) or "#food?city=<name>" (only that city's places)
-function route() {
-  const [id, qs = ''] = location.hash.slice(1).split('?');
-  const params = Object.fromEntries(new URLSearchParams(qs));
-  return show(id, params).then(() => {
-    if (!params.open || !current?.entries.some((e) => e.id === params.open)) return;
-    setTimeout(() => { revealEntry(params.open); if (current.group.map) focusEntry(params.open); }, 60);
-  });
-}
-window.addEventListener('hashchange', route);
-route();
+
+addEventListener('hashchange', route);
+buildCovers(parseHash().id).then(route);          // a hidden category can still be previewed by its address, e.g. #museums

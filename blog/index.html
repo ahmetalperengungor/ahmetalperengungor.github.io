@@ -1,57 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="home">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog · Ahmet Alperen Güngör</title>
-  <meta name="description" content="My personal ratings of places, tastes and media.">
+  <meta name="description" content="My personal ratings of food places, cities and cheese.">
   <!-- Blog on/off switch: redirects to the main page while the blog is off (see ../blog-switch.js) -->
   <script src="../blog-switch.js"></script>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="fonts/besley-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="blog.css">
-  <!-- Leaflet + OpenStreetMap: interactive map, no API key needed -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 </head>
 <body>
-  <main class="container wide">
+  <h1 class="sr-only">Blog</h1>
+  <header class="bar">
+    <a href="../">Ahmet Alperen Güngör</a>
+    <a class="back" href="#">All covers</a>
+  </header>
 
-    <h1 class="sr-only">Blog</h1>
+  <!-- The covers, one per category (filled in by blog.js from the GROUPS list) -->
+  <div class="rack" id="rack"></div>
+  <noscript><p class="wrap">This page needs JavaScript to show the ratings.</p></noscript>
 
-    <!-- Top bar: Back button + category pills (pills are filled in by blog.js from the GROUPS list) -->
-    <div class="topbar">
-      <a class="back" href="../">← Back</a>
-      <nav id="nav" aria-label="Categories"></nav>
-    </div>
-
-    <section id="view" aria-live="polite">
-      <div class="view-title">
-        <h2><span class="orn" aria-hidden="true">✦</span><span id="view-title"></span><span class="orn" aria-hidden="true">✦</span></h2>
-        <div id="view-meta" class="tmeta"></div>
-        <p id="view-note" class="vnote" hidden></p>
-      </div>
-      <div id="map" hidden></div>
-      <div id="stats" hidden></div>
-      <div class="toolbar">
-        <input id="search" type="search" placeholder="Filter by name, place, tag or comment…" aria-label="Filter">
-        <select id="sort" aria-label="Sort">
-          <option value="score">Highest score</option>
-          <option value="score-asc">Lowest score</option>
-          <option value="name">Name (A–Z)</option>
-        </select>
-        <span id="count" class="muted"></span>
-      </div>
-      <ul id="list" class="items"></ul>
+  <!-- Everything below the open cover; hidden while all covers are shown -->
+  <main>
+    <section class="atlas" aria-label="Map">
+      <div id="map"></div>
+      <div id="dots"></div>
+      <div class="col"><div id="places"></div></div>
     </section>
 
-    <footer>
-      Maps © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors ·
-      Scores are personal opinions.
-    </footer>
+    <div class="wrap">
+      <h2 class="sec">Numbers 2 to 10</h2>
+      <div class="ranks" id="ranks"></div>
+
+      <section id="stats" hidden></section>
+
+      <h2 class="sec" id="all">The full list</h2>
+      <div class="find">
+        <input id="search" type="search" placeholder="Search a name, city, tag or comment" aria-label="Search">
+        <button type="button" id="only" hidden></button>
+        <select id="kind" aria-label="Kind"></select>
+        <select id="sort" aria-label="Sort"></select>
+        <span id="count" aria-live="polite"></span>
+      </div>
+      <div class="index" id="index"></div>
+
+      <footer>Scores are personal opinions.</footer>
+    </div>
   </main>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <!-- Reading panel: one entry in full -->
+  <dialog id="panel"></dialog>
+
+  <script src="europe.js"></script>
   <script src="blog.js"></script>
 </body>
 </html>

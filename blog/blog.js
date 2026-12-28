@@ -89,18 +89,18 @@ const title = (e) => e.type ? e.name.replace(/ - /g, ', ') : e.name;   // cheese
 const kind = (e) => e.tags?.[0] || 'Other';
 const country = (e) => (e.subtitle || '').split(',').pop().trim().replace(/^Northern /, '');
 const town = (e) => (e.subtitle || '').split(',')[0].trim();
-// "Greek in Ochtrup, Germany" / "Big city, Turkey" / "Hard cheese, Netherlands"
-const where = (e, cat) => {
-  const k = e.tags?.[0] === 'Other' ? '' : e.tags?.[0];
-  return k && e.subtitle && cat.id === 'food' ? `${k} in ${e.subtitle}` : [k, e.subtitle].filter(Boolean).join(', ');
-};
 const mapsUrl = (e) => e.maps_url ||
   (e.lat != null && e.lng != null ? `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}` : null);
 const ratingsOf = (e, cat) => (cat.ratings || []).map((r) => ({ ...r, v: number(e.ratings?.[r.id]) })).filter((r) => r.v != null);
-// Price level 1 (cheap) to 4 (most expensive)
-const priceText = (e) => { const n = Math.max(0, Math.min(4, Math.round(number(e.price) || 0))); return n ? `${'€'.repeat(n)} of €€€€` : ''; };
+// Price level 1 (cheap) to 4 (most expensive), as € signs with the missing ones pale
+function priceHTML(e) {
+  const n = Math.max(0, Math.min(4, Math.round(number(e.price) || 0)));
+  return n ? `<span class="price" role="img" aria-label="Price level ${n} of 4">${'€'.repeat(n)}<i>${'€'.repeat(4 - n)}</i></span>` : '';
+}
+// The line under a name: kind, place and price as separate items
+const metaHTML = (e) => `<span class="meta">${[e.tags?.[0] && e.tags[0] !== 'Other' && `<b>${esc(e.tags[0])}</b>`, e.subtitle && `<span>${esc(e.subtitle)}</span>`, priceHTML(e)].filter(Boolean).join('')}</span>`;
 // `aged` is stored in months; short ages read better in weeks
-const agedText = (e) => e.aged == null ? '' : `Aged ${e.aged_min ? 'at least ' : ''}` +
+const agedText = (e) => e.aged == null ? '' : (e.aged_min ? 'at least ' : '') +
   (e.aged < 3 ? `${Math.round(e.aged * 4.345)} weeks` : `${+e.aged.toFixed(1)} months`);
 
 // Opening words of a comment: whole sentences until there is enough, cut at a word when one runs long
@@ -146,18 +146,30 @@ async function linkFoodToCities() {
     if (city) { cityOf.set(f, city); (foodIn[city] ||= []).push(f); }
   }
 }
+const placeOf = (f) => cityOf?.get(f) || town(f);   // the city of a food place: one from the cities list if it is there
 
 // ---------- State, search and sort ----------
 const CATS = GROUPS.flatMap((g) => g.cats.map((c) => ({ ...c, map: g.map })));
-// only: { label, set } shows just those entries in the full list
-const S = { cat: null, entries: [], q: '', kind: '', sort: 'score', only: null, tab: 0 };
+// pick: { country: 'Germany', … } the filters that are on; wide: filter rows showing all their values;
+// only: { label, set } shows just those entries in the full list (a bar of the statistics)
+const fresh = () => ({ q: '', pick: {}, wide: new Set(), only: null, sort: 'score' });
+const S = { cat: null, entries: [], tab: 0, ...fresh() };
 const byId = (id) => S.entries.find((e) => e.id === id);
 
+// The filters under the search field, one row each (a category without values for a row does not get it)
+// (`label` comes first on purpose: the local editor takes every `{ id: …, label: …` below GROUPS for a category)
+const FILTERS = [
+  { label: 'Country', id: 'country', of: country },
+  { label: 'City',    id: 'city',    of: (e) => S.cat.id === 'food' ? placeOf(e) : '' },
+  { label: 'Kind',    id: 'kind',    of: (e) => e.tags?.[0] },
+  { label: 'Type',    id: 'type',    of: (e) => e.type },
+  { label: 'Brand',   id: 'brand',   of: (e) => e.brand },
+];
+const passes = (e, skip) => (!S.only || S.only.set.has(e)) && FILTERS.every((f) => f.id === skip || !S.pick[f.id] || f.of(e) === S.pick[f.id]);
 const guideText = (g) => g ? ['vibe', 'do', 'tips'].flatMap((k) => g[k] || []).join(' ') : '';
+const says = (e, q) => !q || (e.text ||= norm([title(e), e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' '))).includes(q);
 function visibleEntries() {
-  const q = norm(S.q);
-  const list = S.entries.filter((e) => (!S.only || S.only.set.has(e)) && (!S.kind || kind(e) === S.kind) &&
-    (!q || norm([title(e), e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' ')).includes(q)));
+  const q = norm(S.q), list = S.entries.filter((e) => passes(e) && says(e, q));
   // "r:<id>" / "rl:<id>" sort by a sub-score, highest / lowest first. Unknown values always go last.
   const [, low, ratingId] = /^r(l?):(.+)$/.exec(S.sort) || [];
   const by = (value, dir) => (a, b) => {
@@ -180,23 +192,26 @@ const sortOptions = (cat) => [
     : [[`r:${r.id}`, r.sortLabel || `Best ${r.label.toLowerCase()}`]]),
 ];
 
-// ---------- Country shapes (europe.js) ----------
-const SHAPE_NAMES = { 'Vatican City': 'Vatican' };   // where our name differs from the one in europe.js
+// ---------- Country shapes (countries.js) ----------
+const SHAPE_NAMES = { 'Vatican City': 'Vatican' };   // where our name differs from the one in countries.js
 const shapeName = (c) => SHAPE_NAMES[c] || c;
-const shapeOf = (c) => EUROPE.countries.find((s) => s.n === shapeName(c));
-// The entry's country as a flat silhouette, with a dot where the place is
+// "lng lat dlng dlat …" in 1/100 degree, rings separated by ";" -> [[[lat, lng], …], …]
+const ringsOf = (text) => (text ? text.split(';') : []).map((ring) => {
+  const v = ring.match(/-?\d+/g).map(Number), out = [];
+  for (let i = 0, x = 0, y = 0; i < v.length; i += 2) out.push([(y += v[i + 1]) / 100, (x += v[i]) / 100]);
+  return out;
+});
+const SHAPES = new Map(COUNTRIES.map((c) => [c.n, { near: ringsOf(c.near), far: ringsOf(c.far) }]));
+// The entry's country as a flat silhouette, with a dot where the place is (Mercator, like the map)
 function silhouette(e) {
-  const shape = shapeOf(country(e));
+  const shape = SHAPES.get(shapeName(country(e)));
   if (!shape) return '';
-  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.innerHTML = `<path d="${shape.d}"/>`;
-  svg.style.cssText = 'position:absolute;width:0;height:0';
-  document.body.append(svg);                     // it has to be in the page to be measured
-  const b = svg.firstChild.getBBox();
-  svg.remove();
-  const dot = e.lat != null && e.lng != null ? EUROPE.xy(e.lng, e.lat) : null;
-  return `<svg class="land" viewBox="${[b.x, b.y, b.width, b.height].map((v) => v.toFixed(2)).join(' ')}" aria-hidden="true"><path d="${shape.d}"/>` +
-    (dot ? `<circle cx="${dot[0].toFixed(2)}" cy="${dot[1].toFixed(2)}" r="${(Math.max(b.width, b.height) * 0.017).toFixed(2)}"/>` : '') + '</svg>';
+  const xy = ([lat, lng]) => [lng, -Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) * 180 / Math.PI];
+  const rings = shape.near.map((r) => r.map(xy)), xs = rings.flat().map((p) => p[0]), ys = rings.flat().map((p) => p[1]);
+  const x = Math.min(...xs), y = Math.min(...ys), w = Math.max(...xs) - x, h = Math.max(...ys) - y;
+  const dot = e.lat != null && e.lng != null ? xy([e.lat, e.lng]) : null;
+  return `<svg class="land" viewBox="${[x, y, w, h].map((v) => v.toFixed(3)).join(' ')}" aria-hidden="true"><path fill-rule="evenodd" d="${rings.map((r) => `M${r.map((p) => p.map((v) => v.toFixed(3)).join(' ')).join('L')}Z`).join('')}"/>` +
+    (dot ? `<circle cx="${dot[0].toFixed(3)}" cy="${dot[1].toFixed(3)}" r="${(Math.max(w, h) * 0.017).toFixed(3)}"/>` : '') + '</svg>';
 }
 
 // ---------- The covers ----------
@@ -224,7 +239,7 @@ function coverHTML(cat, list) {
         </div>
         <div class="star" style="${sizes}">
           <span class="name">${esc(name)}</span>
-          <div class="row"><p><span class="of">Number 1 of ${list.length}<br></span>${esc(where(e, cat))}</p><p class="quote">${esc(opening(e, 90, 260))}</p></div>
+          <div class="row"><p><span class="of">Number 1 of ${list.length}<br></span>${metaHTML(e)}</p><p class="quote">${esc(opening(e, 90, 260))}</p></div>
         </div>
       </div>
       <a class="go" href="#${cat.id}" aria-label="${esc(`${cat.label}. Number 1: ${name}, ${scoreText(e.score)}`)}"></a>
@@ -236,7 +251,7 @@ function rankHTML(e, i) {
   const [min, max] = i < 2 ? [140, 300] : i < 5 ? [80, 190] : [40, 110];   // the higher the rank, the more of the comment
   return `<button type="button" class="card" data-id="${esc(e.id)}">
     ${e.photos?.length ? `<img src="${esc(photoUrl(e.photos[0], S.cat, i < 2 ? 960 : 500))}" alt="" loading="lazy">` : ''}
-    <span class="n">${scoreText(e.score)}</span><h3>${esc(title(e))}</h3><small>${esc(where(e, S.cat))}</small><p>${esc(opening(e, min, max))}</p>
+    <span class="n">${scoreText(e.score)}</span><h3>${esc(title(e))}</h3><small>${metaHTML(e)}</small><p>${esc(opening(e, min, max))}</p>
   </button>`;
 }
 
@@ -264,75 +279,130 @@ function renderStats() {
     ${g.top ? `<p class="hint">Average of the best ${g.top} in each row.</p>` : ''}`;
 }
 
-// ---------- The full list ----------
+// ---------- The full list and its filters ----------
+const tier = (s) => s >= 9.5 ? '9.5+' : s < 3 ? 'Below 3' : String(Math.floor(s));   // the headings of the list
+// A row offers the values left by the search and the other rows. What is typed can also be the name of a value ("mun" -> Munich);
+// those come first, and choosing one replaces the typed text.
+const isNamed = (v, q) => !!q && (norm(v).startsWith(q) || norm(v).split(/[\s&,-]+/).some((w) => w.startsWith(q)));
+function renderFilters() {
+  const q = norm(S.q), max = innerWidth <= 760 ? 5 : 7;
+  $('#filters').innerHTML = FILTERS.map((f) => {
+    const n = new Map(), on = S.pick[f.id];
+    if (new Set(S.entries.map(f.of).filter(Boolean)).size < 2) return '';
+    for (const e of S.entries) {
+      const v = f.of(e);
+      if (v && passes(e, f.id) && (isNamed(v, q) || says(e, q))) n.set(v, (n.get(v) || 0) + 1);
+    }
+    if (on && !n.has(on)) n.set(on, 0);
+    const list = [...n].sort((a, b) => (b[0] === on) - (a[0] === on) || isNamed(b[0], q) - isNamed(a[0], q) || b[1] - a[1] || a[0].localeCompare(b[0]));
+    if (!list.length) return '';
+    return `<div class="filter" role="group" aria-label="${f.label}"><h3>${f.label}</h3><div>${(S.wide.has(f.id) ? list : list.slice(0, max)).map(([v, k]) =>
+      `<button type="button" data-filter="${f.id}" data-value="${esc(v)}" aria-pressed="${v === on}">${esc(v)} <small>${k}</small></button>`).join('')}${
+      !S.wide.has(f.id) && list.length > max ? `<button type="button" class="more" data-wide="${f.id}">All ${list.length}</button>` : ''}</div></div>`;
+  }).join('');
+}
+function openFilters(open) {
+  $('#filters').hidden = !open;
+  $('#toggle').setAttribute('aria-expanded', open);
+  $('#toggle').textContent = open ? 'Hide filters' : 'Filters';
+  if (open) renderFilters();
+}
+function setFilter(id, value) {
+  if (isNamed(value, norm(S.q))) S.q = $('#search').value = '';
+  if (S.pick[id] === value) delete S.pick[id]; else S.pick[id] = value;
+  tidyHash();
+  renderList();
+  $$('#filters [data-filter]').find((b) => b.dataset.filter === id && b.dataset.value === value)?.focus({ preventScroll: true });
+}
 function renderList() {
-  const list = visibleEntries();
+  const list = visibleEntries(), on = S.only || S.q || Object.keys(S.pick).length;
+  if (!$('#filters').hidden) renderFilters();
   $('#count').textContent = list.length === S.entries.length ? count(list.length, S.cat) : `${list.length} of ${S.entries.length}`;
-  $('#only').hidden = !S.only;
-  $('#only').textContent = S.only ? `Only ${S.only.label}, show all` : '';
+  $('#clear').hidden = !on;
+  $('#clear').textContent = S.only ? `Only ${S.only.label}, show all` : 'Show all';
   let last = null;
   $('#index').innerHTML = list.map((e) => {
-    const band = Math.floor(e.score), head = S.sort === 'score' && band !== last ? `<h3>${band}</h3>` : '';
+    const band = tier(e.score), head = S.sort === 'score' && band !== last ? `<h3>${band}</h3>` : '';
     last = band;
-    return `${head}<button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span><u>${esc(title(e))}</u><small>${esc(where(e, S.cat))}</small></span></button>`;
+    return `${head}<button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span><u>${esc(title(e))}</u><small>${metaHTML(e)}</small></span></button>`;
   }).join('') || '<p>Nothing matches that search.</p>';
 }
-// Show only these entries (a country, a town, a bar of the statistics) in the full list, and go there
-function showOnly(label, entries) {
-  S.only = entries ? { label, set: new Set(entries) } : null;
-  S.q = $('#search').value = '';
-  S.kind = $('#kind').value = '';
+// Start the list afresh: everything, only some entries (a bar of the statistics), or with filters on (a country or town of the map)
+function resetList(change = {}) {
+  Object.assign(S, fresh(), { sort: S.sort }, change);
+  $('#search').value = '';
   renderList();
-  if (entries) $('#all').scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' });
 }
+const toList = () => $('#all').scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' });
+function showOnly(label, entries) { openFilters(false); resetList({ only: { label, set: new Set(entries) } }); toList(); }
+function showPicks(pick) { resetList({ pick }); openFilters(true); toList(); }
 
 // ---------- Reading panel ----------
 const panel = $('#panel');
-const GUIDE = { vibe: 'Overall vibe', do: 'Things to do', tips: 'Tips & recommendations' };   // a category can rename these with `guide`
-// The guides are LLM-written (the category notes say so), so they are labelled and stay folded
-function guideHTML(e, cat) {
-  const parts = Object.keys(GUIDE).map((k) => {
+const GUIDE = { vibe: 'Overall vibe', do: 'Things to do', tips: 'Tips' };   // a category can rename these with `guide`
+// Rows with a "Show all" button once there are clearly more than `first`
+function rowsHTML(rows, first, cls = '') {
+  const cut = rows.length > first + 1 ? first : rows.length;
+  return `<ul class="rows ${cls}">${rows.map((r, i) => `<li${i < cut ? '' : ' hidden'}>${r}</li>`).join('')}</ul>` +
+    (cut < rows.length ? `<button type="button" class="more" data-more>Show all ${rows.length}</button>` : '');
+}
+// "Residenz: the former royal palace" -> the name in bold, the rest below it
+function adviceHTML(text) {
+  const [, name, rest] = /^([^:.]{3,70}): (.+)$/s.exec(text) || [];
+  return name ? `<b>${esc(name)}</b><span>${esc(rest[0].toUpperCase() + rest.slice(1))}</span>` : `<span>${esc(text)}</span>`;
+}
+// Everything below the comment, as { title, n, llm, html }. The guides are LLM-written (the category notes say so),
+// so they are labelled and start folded.
+function partsOf(e, cat) {
+  const parts = [], ratings = ratingsOf(e, cat), ate = cat.id === 'cities' ? foodIn[e.name] : null;
+  if (ratings.length) parts.push({ title: cat.id === 'cheese' ? 'Character' : 'Scores', html: `<div class="traits">${ratings.map((r) =>
+    `<span title="${esc(r.hint)}">${esc(r.label)}</span><i style="--w:${r.v * 10}%"></i><span>${r.v}</span>`).join('')}</div>` });
+  if (ate) parts.push({ title: 'Where I ate', n: ate.length, html: rowsHTML(ate.map((f) =>
+    `<a href="#food/${esc(f.id)}"><b>${scoreText(f.score)}</b><span>${esc(f.name)}</span><small>${esc(kind(f))}</small></a>`), 5, 'places') });
+  for (const k of Object.keys(GUIDE)) {
     const v = e.guide?.[k];
-    if (!v?.length) return '';
-    return `<h4>${esc(cat.guide?.[k] || GUIDE[k])}</h4>` +
-      (Array.isArray(v) ? `<ul>${v.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(v)}</p>`);
-  }).join('');
-  return parts ? `<details><summary>${cat.id === 'cities' ? 'Things to do and tips' : 'Background'} (LLM-written)</summary>${parts}</details>` : '';
+    if (v?.length) parts.push({ title: cat.guide?.[k] || GUIDE[k], n: Array.isArray(v) ? v.length : 0, llm: true,
+      html: Array.isArray(v) ? rowsHTML(v.map(adviceHTML), 4, 'advice') : `<p>${esc(v)}</p>` });
+  }
+  return parts;
 }
 function photosHTML(e, cat) {
   const n = e.photos?.length;
   if (!n) return '';
-  return `<div class="strip" tabindex="0" role="group" aria-label="Photos">${e.photos.map((p, i) => `<img src="${esc(photoUrl(p, cat))}" alt="${esc(e.name)}, photo ${i + 1} of ${n}" loading="lazy">`).join('')}</div>` +
-    (n > 1 ? `<div class="steps"><button type="button" data-step="-1" disabled>Previous</button><span>Photo 1 of ${n}</span><button type="button" data-step="1">Next</button></div>` : '');
+  return `<div class="photos"><div class="strip" tabindex="0" role="group" aria-label="Photos">${e.photos.map((p, i) => `<img src="${esc(photoUrl(p, cat))}" alt="${esc(e.name)}, photo ${i + 1} of ${n}" loading="lazy">`).join('')}</div>` +
+    (n > 1 ? `<button type="button" data-step="-1" aria-label="Previous photo" hidden>${ARROW}</button><button type="button" data-step="1" aria-label="Next photo">${ARROW}</button>` : '') + '</div>';
 }
+const ARROW = '<svg viewBox="0 0 12 20" aria-hidden="true"><path d="M2 2l8 8-8 8"/></svg>';
 const creditsHTML = (e) => !e.photo_credits?.length ? '' : `<details class="credits"><summary>Photo credits</summary><ul>${e.photo_credits.map((c) =>
   `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>${esc([c.author, c.license].filter(Boolean).map((x) => `, ${x}`).join(''))}</li>`).join('')}</ul></details>`;
-// Food places in this city: the best three, then a link to all of them
-function foodHTML(e) {
-  const list = S.cat.id === 'cities' ? foodIn[e.name] : null;
-  if (!list) return '';
-  const best = list.slice(0, 3).map((f) => `<a href="#food/${esc(f.id)}">${esc(f.name)}</a> ${scoreText(f.score)}`).join(', ');
-  return `<p class="eats">Where I ate here: ${best}${list.length > 3 ? `, and <a href="#food?city=${encodeURIComponent(e.name)}">${list.length - 3} more</a>` : ''}</p>`;
+// The top of an entry: score, name, links and the short facts
+function headHTML(e, cat) {
+  const maps = mapsUrl(e), k = e.tags?.[0] === 'Other' ? '' : e.tags?.[0];
+  const facts = [['Rank', `${e.rank} of ${S.entries.length}`], ['Kind', esc(k)], [cat.map ? 'Where' : 'From', esc(e.subtitle)], ['Price', priceHTML(e)], ['Aged', esc(agedText(e))]].filter(([, v]) => v);
+  return `<button type="button" class="close" autofocus>Close</button>
+    <div class="big">${scoreText(e.score)}</div>
+    <h2>${esc(title(e))}</h2>
+    ${maps || e.link ? `<p class="links">${maps ? `<a href="${esc(maps)}" target="_blank" rel="noopener">Open in Google Maps</a>` : ''}${e.link ? `<a href="${esc(e.link)}" target="_blank" rel="noopener">Link</a>` : ''}</p>` : ''}
+    <dl class="facts">${facts.map(([t, v]) => `<div><dt>${t}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+}
+function tagsHTML(e) {                              // without the tags that only repeat what is already shown above
+  const known = [e.type, e.brand, country(e)], tags = (e.tags || []).slice(1).filter((t) => !known.includes(t) && !(e.aged != null && /^Aged /.test(t)));
+  return tags.length ? `<div class="tags">${tags.map((t) => `<button type="button" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '';
+}
+function panelHTML(e, cat) {
+  return `${photosHTML(e, cat)}
+    <div class="pad">
+      ${headHTML(e, cat)}
+      ${e.comment ? `<p class="say">${esc(e.comment)}</p>` : ''}
+      ${tagsHTML(e)}
+      <div class="parts">${partsOf(e, cat).map((p) => `<details${p.llm ? '' : ' open'}><summary><h3>${esc(p.title)}${p.n > 1 ? ` <small>${p.n}</small>` : ''}</h3></summary>
+        <div>${p.llm ? '<p class="by">LLM-written</p>' : ''}${p.html}</div></details>`).join('')}</div>
+      ${creditsHTML(e)}
+    </div>`;
 }
 function read(e) {
   if (!e) return;
-  const cat = S.cat, ratings = ratingsOf(e, cat), maps = mapsUrl(e);
-  const facts = [priceText(e), agedText(e), (e.tags || []).slice(1).join(', ')].filter(Boolean);
-  panel.innerHTML = `${photosHTML(e, cat)}
-    <div class="pad">
-      <button type="button" class="close" autofocus>Close</button>
-      <div class="big">${scoreText(e.score)}</div>
-      <h2>${esc(title(e))}</h2>
-      <div>Number ${e.rank} of ${S.entries.length}. ${esc(where(e, cat))}</div>
-      ${e.comment ? `<p class="say">${esc(e.comment)}</p>` : ''}
-      ${ratings.length ? `<div class="traits">${ratings.map((r) => `<span title="${esc(r.hint)}">${esc(r.label)}</span><i style="--w:${r.v * 10}%"></i><span>${r.v}</span>`).join('')}</div>` : ''}
-      ${foodHTML(e)}
-      ${facts.length ? `<p>${facts.map(esc).join('. ')}</p>` : ''}
-      ${maps ? `<p><a href="${esc(maps)}" target="_blank" rel="noopener">Open in Google Maps</a></p>` : ''}
-      ${e.link ? `<p><a href="${esc(e.link)}" target="_blank" rel="noopener">Link</a></p>` : ''}
-      ${guideHTML(e, cat)}
-      ${creditsHTML(e)}
-    </div>`;
+  panel.innerHTML = panelHTML(e, S.cat);
   panel.setAttribute('aria-label', title(e));
   if (!panel.open) panel.showModal();
   panel.scrollTop = 0;
@@ -342,115 +412,240 @@ function closePanel() { panel.close(); tidyHash(); }
 function tidyHash() { if (S.cat && /[/?]/.test(location.hash)) history.replaceState(null, '', `#${S.cat.id}`); }
 
 // ---------- The map ----------
-// Flat country shapes with one dot per town (food), one per city (cities) or a number per country (cheese).
-// It covers Europe and its surroundings; an entry from anywhere else is simply not drawn.
+// Leaflet moves and zooms it. From afar: flat country shapes with one dot per town (food), one per city (cities) or a number
+// per country (cheese). Closer up the dots become score pins, and OpenStreetMap streets appear, repainted in the category's colours.
 const Atlas = (() => {
+  if (!window.L) return { show() { $('.atlas').hidden = true; }, refresh() {} };   // Leaflet did not load: the lists still work
   // where a country's number sits (the middle of its outline is often in the sea)
   const SPOT = { Denmark: [9.1, 56.1], Italy: [12.2, 43.2], Liechtenstein: [9.95, 47.45], Netherlands: [5.7, 52.4], Ireland: [-8, 53.2],
     Switzerland: [7.7, 46.75], Austria: [14.6, 47.5], Spain: [-3.7, 40], France: [2.4, 46.8], Germany: [10.3, 51.2], Turkey: [34, 39] };
   const PHONE = 860, ROWS = 8;
-  let dots = [], view = [0, 0, EUROPE.w, EUROPE.h], frame = 0;
+  const STREETS = 10, PINS = { food: 10, cities: 6 };   // the zoom levels from which streets and pins are shown
+  const atlas = $('.atlas');
+  let map = null, streets = null, countries = new Map(), districts = new Map();
+  let sets = { dots: [], pins: [] }, marks = [];        // everything that can be shown, and what is shown now
   let at = { country: null, place: null }, allCountries = false;
+  let auto = false, moved = false, awake = false;       // the map is moving by itself / was moved by the visitor / may use the mouse wheel
 
-  $('#map').innerHTML = `<svg preserveAspectRatio="none" aria-hidden="true">${EUROPE.countries.map((c) => `<path data-c="${esc(c.n)}" d="${c.d}"/>`).join('')}</svg>`;
-  const svg = $('#map svg'), paths = new Map($$('path', svg).map((p) => [p.dataset.c, p]));
-  const pathOf = (c) => paths.get(shapeName(c));
+  const phone = () => innerWidth <= PHONE;
+  const near = (c) => countries.get(shapeName(c));
   const inCountry = (c) => S.entries.filter((e) => country(e) === c);
+  const isPlaced = (e) => e.lat != null && e.lng != null;
+  const wantsPins = () => map.getZoom() >= (S.cat.map ? PINS[S.cat.id] ?? STREETS : Infinity);
 
-  // ---- dots ----
-  function buildDots() {
+  // ---- setting up ----
+  function create() {
+    map = L.map('map', { zoomControl: false, attributionControl: false, scrollWheelZoom: false, minZoom: 2, maxBounds: [[-60, -200], [84, 210]], wheelPxPerZoomLevel: 100 });
+    map.setView([48, 12], 4);
+    map.createPane('land').style.zIndex = 150;          // below the street tiles
+    const renderer = L.svg({ pane: 'land', padding: .7 });
+    for (const [name, s] of SHAPES) {
+      const layer = L.polygon([...s.near, ...s.far], { renderer, pane: 'land', className: 'country', smoothFactor: .7 }).addTo(map);
+      layer.on('click', () => {
+        const c = S.entries.map(country).find((x) => shapeName(x) === name);
+        if (c && !atlas.classList.contains('streets') && (c !== at.country || at.place)) go(c);
+      });
+      countries.set(name, { el: layer.getElement(), box: boxOfRings(s.near) });
+    }
+    // borders between a country's districts (districts.json), shown once the country is large enough
+    fetch('districts.json').then((r) => r.json()).then((all) => {
+      for (const [name, text] of Object.entries(all)) {
+        const line = L.polyline(ringsOf(text), { renderer, pane: 'land', className: 'district', smoothFactor: .7, interactive: false }).addTo(map);
+        districts.set(name, line.getElement());
+      }
+      showDistricts();
+    }).catch((err) => console.error('Could not load the district borders', err));
+    map.on('zoomstart', () => atlas.classList.add('zooming'));
+    map.on('dragstart', () => { auto = false; });
+    map.on('mousedown', () => { awake = true; });
+    map.on('moveend', settle);
+    // the wheel scrolls the page until the map has been clicked; pinching and ctrl/cmd + wheel always zoom
+    atlas.addEventListener('wheel', (ev) => map.scrollWheelZoom[awake || ev.ctrlKey || ev.metaKey ? 'enable' : 'disable'](), { capture: true, passive: true });
+    atlas.addEventListener('mouseleave', () => { awake = false; });
+  }
+  function showDistricts() {
+    const visited = new Set(S.entries.map((e) => shapeName(country(e)))), close = map.getZoom() >= 5.5;
+    let any = false;
+    for (const [name, el] of districts) {
+      const on = at.country ? name === shapeName(at.country) : close && visited.has(name);
+      el.classList.toggle('on', on);
+      any ||= on;
+    }
+    atlas.classList.toggle('districts', any);
+  }
+  const boxOfRings = (rings) => {
+    const all = rings.flat(), lat = all.map((p) => p[0]), lng = all.map((p) => p[1]);
+    return [Math.min(...lat), Math.min(...lng), Math.max(...lat), Math.max(...lng)];
+  };
+
+  // OpenStreetMap tiles, repainted pixel by pixel: land in the country's colour, water in the background colour, streets and names in the light ink
+  const Tiles = L.GridLayer.extend({
+    createTile({ x, y, z }, done) {
+      const tile = document.createElement('canvas'), img = new Image();
+      tile.width = tile.height = 256;
+      img.crossOrigin = 'anonymous';
+      img.onload = () => {
+        const g = tile.getContext('2d');
+        g.drawImage(img, 0, 0);
+        const px = g.getImageData(0, 0, 256, 256);
+        this.options.paint(px.data);
+        g.putImageData(px, 0, 0);
+        done(null, tile);
+      };
+      img.onerror = (err) => done(err, tile);
+      img.src = `https://tile.openstreetmap.org/${z}/${x}/${y}.png`;
+      return tile;
+    },
+  });
+  function painter() {
+    const css = getComputedStyle(document.documentElement);
+    const [bg, land, fg] = ['--bg', '--at', '--fg'].map((v) => css.getPropertyValue(v).trim().match(/\w\w/g).map((h) => parseInt(h, 16)));
+    return (d) => {
+      for (let i = 0; i < d.length; i += 4) {
+        const r = d[i], g = d[i + 1], b = d[i + 2], light = (.3 * r + .59 * g + .11 * b) / 255;
+        let to = fg, t;
+        if (light > .55 && b - r > 28 && g - r > 20 && b >= g) { to = bg; t = 1; }   // water
+        else if (light > .55 && r - b > 45) t = .26;                             // main roads
+        else if (light > .55 && g - r > 8 && g - b > 8) { to = bg; t = .16; }    // parks and woods
+        else if (light > .94) t = (light - .94) * 2.6;                           // small streets
+        else t = light > .7 ? (.94 - light) * .3 : .07 + (.7 - light) * .95;     // buildings, then names
+        for (let k = 0; k < 3; k++) d[i + k] = land[k] + (to[k] - land[k]) * t;
+      }
+    };
+  }
+
+  // ---- dots and pins ----
+  function build() {
     const { cat, entries } = S, groups = new Map(), cities = new Map(cityList.map((c) => [c.name, c]));
-    const keyOf = (e) => !cat.map ? country(e) : cat.id === 'cities' ? e.name : cityOf.get(e) || town(e);
+    marks.forEach((m) => m.marker.remove());
+    marks = [];
     for (const e of entries) {
-      const key = keyOf(e);
-      if (!pathOf(country(e))) continue;
+      const key = !cat.map ? country(e) : cat.id === 'food' ? placeOf(e) : cat.id === 'cities' ? e.name : town(e);
+      if (cat.map ? !isPlaced(e) : !near(key)) continue;
       if (!groups.has(key)) groups.set(key, { key, country: country(e), list: [] });
       groups.get(key).list.push(e);
     }
-    dots = [...groups.values()].map((g) => {
-      const best = g.list[0].score, placed = g.list.filter((e) => e.lat != null && e.lng != null), c = cat.id === 'food' && cities.get(g.key);
-      let xy, size = 0;
+    sets.dots = [...groups.values()].map((g) => {
+      const c = cat.id === 'food' && cities.get(g.key), best = g.list[0].score;
       if (!cat.map) {
-        const b = pathOf(g.country).getBBox();
-        xy = SPOT[g.country] ? EUROPE.xy(...SPOT[g.country]) : [b.x + b.width / 2, b.y + b.height / 2];
-      } else {
-        if (!placed.length) return null;
-        xy = c ? EUROPE.xy(c.lng, c.lat) : EUROPE.xy(mean(placed.map((e) => e.lng)), mean(placed.map((e) => e.lat)));
-        size = cat.id === 'cities' ? 5 + (best / 10) ** 2 * 11 : 9 + Math.sqrt(g.list.length) * 3.4;
+        const [s, w, n, e] = near(g.key).box, spot = SPOT[g.key] || [(w + e) / 2, (s + n) / 2];
+        return mark('dot', { ...g, best, size: 0, ll: [spot[1], spot[0]] }, `<em>${g.list.length}</em>`);
       }
-      return { ...g, best, size, x: xy[0], y: xy[1] };
-    }).filter(Boolean).sort((a, b) => b.size - a.size || b.best - a.best);
-    $('#dots').innerHTML = dots.map((d) => `<button type="button" class="dot" style="--d:${d.size.toFixed(1)}px" aria-label="${esc(d.key)}, ${count(d.list.length, cat)}">` +
-      (cat.map ? `<i></i><span>${esc(d.key)}</span>` : `<em>${d.list.length}</em>`) + '</button>').join('');
-    $$('.dot').forEach((el, i) => { dots[i].el = el; });
+      const ll = c && isPlaced(c) ? [c.lat, c.lng] : [mean(g.list.map((e) => e.lat)), mean(g.list.map((e) => e.lng))];
+      const size = cat.id === 'cities' ? 5 + (best / 10) ** 2 * 11 : 9 + Math.sqrt(g.list.length) * 3.4;
+      return mark('dot', { ...g, best, size, ll }, `<i></i><span>${esc(g.key)}</span>`);
+    }).sort((a, b) => b.size - a.size || b.best - a.best);
+    sets.pins = !cat.map ? [] : entries.filter(isPlaced).map((e) => mark('pin', { key: e.name, country: country(e), list: [e], best: e.score, size: 34, ll: [e.lat, e.lng] },
+      `<i><b>${scoreText(e.score)}</b></i><span>${esc(e.name)}</span>`));
     const visited = new Set(entries.map((e) => shapeName(country(e))));
-    for (const [name, p] of paths) p.classList.toggle('live', visited.has(name));
+    for (const [name, c] of countries) c.el.classList.toggle('live', visited.has(name));
+    streets?.remove();
+    streets = cat.map ? new Tiles({ minZoom: STREETS, maxZoom: 18, updateWhenZooming: false, paint: painter() }).addTo(map) : null;
+    map.setMaxZoom(cat.map ? 18 : 7);
+  }
+  function mark(type, m, html) {
+    const strong = m.best >= 9 ? 100 : m.best >= 8 ? 84 : m.best >= 7 ? 68 : 54;    // the higher the score, the brighter the pin
+    m.marker = L.marker(m.ll, { icon: L.divIcon({ className: `mark ${type}`, iconSize: null, html }), zIndexOffset: Math.round(type === 'pin' ? m.best * 1000 : -m.size * 10), riseOnHover: true, riseOffset: 20000 });
+    m.type = type;
+    m.marker.on('add', () => {
+      m.el = m.marker.getElement();
+      m.el.style.setProperty('--d', `${m.size.toFixed(1)}px`);
+      m.el.style.setProperty('--strong', `${strong}%`);
+      m.el.setAttribute('aria-label', type === 'pin' || S.cat.id === 'cities' ? `${m.key}, ${scoreText(m.best)}` : `${m.key}, ${count(m.list.length, S.cat)}`);
+      m.el.onkeydown = (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); pick(m); } };
+    });
+    m.marker.on('click', () => pick(m));
+    return m;
+  }
+  function pick(m) {
+    if (!S.cat.map) return go(m.country);
+    if (m.type === 'dot' && S.cat.id !== 'cities') return go(m.country, m.key);
+    const e = m.list[0], maps = mapsUrl(e), a = area();
+    L.popup({ offset: [0, m.type === 'pin' ? -40 : -m.size / 2 - 3], minWidth: 236, maxWidth: 260, autoPanPaddingTopLeft: [Math.max(12, a.l - 40), phone() ? 30 : 14], autoPanPaddingBottomRight: phone() ? [12, 14] : [30, 116] })
+      .setLatLng(m.ll)
+      .setContent(`<div class="top"><b>${scoreText(e.score)}</b><div><strong>${esc(title(e))}</strong><small>${metaHTML(e)}</small></div></div>
+        ${e.comment ? `<p>${esc(opening(e, 50, 130))}</p>` : ''}
+        <button type="button" data-id="${esc(e.id)}">Read more</button>${maps ? `<a href="${esc(maps)}" target="_blank" rel="noopener">Google Maps</a>` : ''}`)
+      .openOn(map);
   }
 
-  // ---- camera: fit a box of map units into the free area beside the text column ----
+  // ---- camera: fit a box [south, west, north, east] into the free area beside the text column ----
   function area() {
     const { width: w, height: h } = $('#map').getBoundingClientRect();
-    return innerWidth <= PHONE ? { w, h, l: 24, t: 16, r: 24, b: 16 }
-      : { w, h, l: $('.atlas .col').getBoundingClientRect().right + 50, t: 50, r: 44, b: 60 };
+    return phone() ? { w, h, l: 24, t: 24, r: 24, b: 70 } : { w, h, l: $('.atlas .col').getBoundingClientRect().right + 50, t: 50, r: 60, b: 60 };
   }
+  const join = (boxes) => [0, 1, 2, 3].map((i) => Math[i < 2 ? 'min' : 'max'](...boxes.map((b) => b[i])));
+  const boxOfPoints = (points) => join(points.map(([lat, lng]) => [lat, lng, lat, lng]));
   function boxOf(c) {
-    const b = pathOf(c).getBBox(), own = dots.filter((d) => d.country === c), xs = own.map((d) => d.x), ys = own.map((d) => d.y);
-    const top = Math.max(b.y, Math.min(...ys, b.y + b.height) - 60);   // no need to show all of Sweden for one town in the south
-    return [Math.min(b.x, ...xs), top, Math.max(b.x + b.width, ...xs), Math.max(b.y + b.height, ...ys)];
+    const own = sets.dots.filter((d) => d.country === c).map((d) => d.ll), box = near(c)?.box;
+    if (!box) return own.length ? boxOfPoints(own) : null;
+    const [s, w, n, e] = own.length ? join([box, boxOfPoints(own)]) : box;
+    return [s, w, own.length ? Math.min(n, Math.max(...own.map((p) => p[0])) + 3) : n, e];   // no need to show all of Sweden for one town in the south
   }
-  function boxOfAll() {
-    const boxes = [...new Set(dots.map((d) => d.country))].map(boxOf);
-    return boxes.length ? [0, 1, 2, 3].map((i) => Math[i < 2 ? 'min' : 'max'](...boxes.map((b) => b[i]))) : [0, 0, EUROPE.w, EUROPE.h];
+  const boxOfAll = () => join([...new Set(sets.dots.map((d) => d.country))].map(boxOf).filter(Boolean));
+  const boxNow = () => at.place ? boxOfPoints(current().filter(isPlaced).map((e) => [e.lat, e.lng])) : at.country ? boxOf(at.country) : boxOfAll();
+  function fly(instant) {
+    const [s, w, n, e] = boxNow(), box = L.latLngBounds([s, w], [n, e]), a = area();
+    map.options.zoomSnap = at.place ? 1 : 0;            // the flat map may stop between two zoom levels, street tiles would get blurry
+    const fit = map.getBoundsZoom(box, false, L.point(a.l + a.r, a.t + a.b)), zoom = at.place ? Math.max(STREETS, Math.min(15, fit)) : Math.min(7.4, fit);
+    const middle = map.project(box.getSouthWest(), zoom).add(map.project(box.getNorthEast(), zoom)).divideBy(2);
+    const centre = map.unproject(middle.subtract([(a.l - a.r) / 2, (a.t - a.b) / 2]), zoom);
+    auto = true; moved = false;
+    if (instant || calm()) map.setView(centre, zoom, { animate: false }); else map.flyTo(centre, zoom, { duration: .8 });
+    map.options.zoomSnap = 1;
   }
-  function viewFor([x0, y0, x1, y1]) {
-    const a = area(), fw = a.w - a.l - a.r, fh = a.h - a.t - a.b, k = Math.min(fw / (x1 - x0), fh / (y1 - y0), 7);
-    return [(x0 + x1) / 2 - (a.l + fw / 2) / k, (y0 + y1) / 2 - (a.t + fh / 2) / k, a.w / k, a.h / k];
-  }
-  function place() {
-    svg.setAttribute('viewBox', view.map((v) => v.toFixed(3)).join(' '));
-    const k = $('#map').getBoundingClientRect().width / view[2];
-    for (const d of dots) {
-      d.sx = (d.x - view[0]) * k; d.sy = (d.y - view[1]) * k;
-      d.el.style.transform = `translate(${d.sx.toFixed(1)}px,${d.sy.toFixed(1)}px)`;
+  // after every move: dots or pins, names where there is room, and a selection that is out of sight is dropped
+  function settle() {
+    if (!S.cat) return;
+    if (!auto) moved = true;
+    auto = false;
+    const next = wantsPins() ? sets.pins : sets.dots, a = area();
+    if (next !== marks) {
+      marks.forEach((m) => m.marker.remove());
+      marks = next;
+      marks.forEach((m) => m.marker.addTo(map));
+      map.closePopup();
     }
+    atlas.classList.toggle('streets', S.cat.map && map.getZoom() >= STREETS);
+    if (moved && at.country) {
+      const [s, w, n, e] = boxNow(), p = map.latLngToContainerPoint([n, w]), q = map.latLngToContainerPoint([s, e]);
+      if (q.x < a.l - 50 || p.x > a.w || q.y < 0 || p.y > a.h) { at = { country: null, place: null }; text(); }
+    }
+    $('[data-whole]').hidden = !moved && !at.country;
+    showDistricts();
+    names();
+    atlas.classList.remove('zooming');
   }
   // names only where there is room, biggest dots first
-  function nameDots() {
-    const a = area(), phone = innerWidth <= PHONE, max = phone ? 5 : at.country ? 16 : 9, numbers = !S.cat.map;
-    const taken = dots.map((d) => ({ d, box: [d.sx - d.size / 2 - 2, d.sy - d.size / 2 - 2, d.sx + d.size / 2 + 2, d.sy + d.size / 2 + 2] }));
+  function names() {
+    const a = area(), numbers = !S.cat.map, left = phone() ? 4 : a.l - 40;
+    const max = numbers || (marks === sets.pins && S.cat.id !== 'cities') ? 0 : phone() ? 6 : map.getZoom() > 5 ? 18 : 9;
+    const spots = marks.map((m) => { const { x, y } = map.latLngToContainerPoint(m.ll), r = m.size / 2; return { m, x, y: m.type === 'pin' ? y - 23 : y, r }; });
+    const taken = spots.map((s) => ({ m: s.m, box: [s.x - s.r - 2, s.y - s.r - 2, s.x + s.r + 2, s.y + s.r + 2] }));
+    const frame = $('#map').getBoundingClientRect();
+    for (const el of $$('.tools, .credit', atlas)) {    // keep names clear of the buttons and the credit
+      const b = el.getBoundingClientRect();
+      taken.push({ m: null, box: [b.left - frame.left, b.top - frame.top, b.right - frame.left, b.bottom - frame.top] });
+    }
     let named = 0;
-    for (const d of dots) {
-      const off = (numbers && !!at.country) || (!phone && d.sx < a.l - 40), away = !!at.country && d.country !== at.country;
-      d.el.classList.remove('named', 'flip', 'up', 'down');
-      d.el.classList.toggle('off', off);
-      d.el.classList.toggle('away', away);
-      if (numbers || off || away || named >= max) continue;
-      const w = d.key.length * 7.9 + 9, r = d.size / 2;
-      for (const [side, x, y] of [['', d.sx + r + 5, d.sy], ['flip', d.sx - r - 7 - w, d.sy], ['up', d.sx - w / 2, d.sy - r - 13], ['down', d.sx - w / 2, d.sy + r + 14]]) {
-        const box = [x, y - 11, x + w, y + 11];
-        const clash = taken.some((t) => t.d !== d && box[0] < t.box[2] && box[2] > t.box[0] && box[1] < t.box[3] && box[3] > t.box[1]);
-        if (clash || box[0] < a.l - 40 || box[2] > a.w - 8) continue;
-        taken.push({ d: null, box });
-        d.el.classList.add('named');
-        if (side) d.el.classList.add(side);
+    for (const { m, x, y, r } of spots) {
+      const away = !!at.country && m.country !== at.country;
+      m.el.classList.remove('named', 'flip', 'up', 'down');
+      m.el.classList.toggle('off', numbers && !!at.country);
+      m.el.classList.toggle('away', away);
+      if (away || named >= max || x < left || x > a.w || y < 0 || y > a.h) continue;
+      const w = m.key.length * 7.9 + 9;
+      for (const [side, bx, by] of [['', x + r + 5, y], ['flip', x - r - 7 - w, y], ['up', x - w / 2, y - r - 13], ['down', x - w / 2, y + r + 14]]) {
+        if (m.type === 'pin' && side === 'down') continue;
+        const box = [bx, by - 11, bx + w, by + 11];
+        if (box[0] < left || box[2] > a.w - 8 || taken.some((t) => t.m !== m && box[0] < t.box[2] && box[2] > t.box[0] && box[1] < t.box[3] && box[3] > t.box[1])) continue;
+        taken.push({ m: null, box });
+        m.el.classList.add('named');
+        if (side) m.el.classList.add(side);
         named++;
         break;
       }
     }
-  }
-  function fly(box, instant) {
-    const to = viewFor(box), from = view;
-    cancelAnimationFrame(frame);
-    if (instant || calm()) { view = to; place(); nameDots(); return; }
-    dots.forEach((d) => d.el.classList.remove('named'));
-    const start = performance.now();
-    const step = (now) => {
-      const p = Math.min(1, (now - start) / 620), ease = 1 - (1 - p) ** 4;
-      view = from.map((v, i) => v + (to[i] - v) * ease);
-      place();
-      if (p < 1) frame = requestAnimationFrame(step); else nameDots();
-    };
-    frame = requestAnimationFrame(step);
   }
 
   // ---- text column: all countries, one country, or one town ----
@@ -472,47 +667,50 @@ const Atlas = (() => {
       <ol class="list">${list.slice(0, ROWS).map((e) => `<li><button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span>${esc(title(e))}</span><small>${esc(side(e))}</small></button></li>`).join('')}</ol>` +
       (list.length > ROWS ? `<button type="button" class="more" data-show-all>Show all ${list.length}</button>` : '');
   }
-  const current = () => at.place ? dots.find((d) => d.key === at.place).list : inCountry(at.country);
-
-  function draw(instant = false) {
+  const current = () => at.place ? sets.dots.find((d) => d.key === at.place).list : inCountry(at.country);
+  function text() {
     $('#places').innerHTML = columnHTML();
-    $('.atlas').classList.toggle('deep', !!at.country);
-    dots.forEach((d) => d.el.classList.toggle('at', d.key === at.place));
-    for (const [name, p] of paths) p.classList.toggle('at', !!at.country && name === shapeName(at.country));
-    fly(at.country && pathOf(at.country) ? boxOf(at.country) : boxOfAll(), instant);
+    atlas.classList.toggle('deep', !!at.country);
+    for (const [name, c] of countries) c.el.classList.toggle('at', !!at.country && name === shapeName(at.country));
+    showDistricts();
   }
-  function go(c = null, p = null) { at = { country: c, place: p }; allCountries = false; draw(); }
+  function draw(instant = false) { text(); fly(instant); }
+  function go(c = null, p = null) { at = { country: c, place: p }; allCountries = false; map.closePopup(); draw(); }
 
-  $('.atlas').addEventListener('click', (ev) => {
+  atlas.addEventListener('click', (ev) => {
     const hit = (s) => ev.target.closest(s);
     if (hit('[data-country]')) return go(hit('[data-country]').dataset.country);
-    if (hit('[data-all-countries]')) { allCountries = true; return draw(true); }
-    if (hit('[data-show-all]')) return showOnly(at.place || at.country, current());
+    if (hit('[data-all-countries]')) { allCountries = true; return text(); }
+    if (hit('[data-show-all]')) return showPicks({ country: at.country, ...(at.place && { city: at.place }) });
     if (hit('[data-up]')) return at.place ? go(at.country) : go();
-    if (hit('.dot')) {
-      const d = dots.find((x) => x.el === hit('.dot'));
-      if (S.cat.id !== 'cities') return go(d.country, S.cat.map ? d.key : null);
-      go(d.country);
-      return read(d.list[0]);
+    if (hit('[data-whole]')) return go();
+    if (hit('[data-zoom]')) {
+      const a = area();
+      awake = true;
+      map.setZoomAround(L.point((a.l + a.w - a.r) / 2, (a.t + a.h - a.b) / 2), map.getZoom() + +hit('[data-zoom]').dataset.zoom);
     }
-    if (hit('path.live')) {
-      const c = S.entries.map(country).find((x) => shapeName(x) === hit('path').dataset.c);
-      return c === at.country ? go() : go(c);
-    }
-    if (hit('path') && at.country) go();
   });
   let timer;
   addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(refresh, 120); });
 
-  // redraw at the current size (the map cannot be measured while it is hidden)
-  function refresh() { if (S.cat && !$('.atlas').hidden && !document.documentElement.classList.contains('home')) draw(true); }
+  // measure again (the map has no size while it is hidden), and fit it unless the visitor has moved it
+  function refresh() {
+    if (!map || !S.cat || atlas.hidden || document.documentElement.classList.contains('home')) return;
+    const keep = moved;
+    auto = true;
+    map.invalidateSize({ animate: false });
+    if (keep) { settle(); moved = true; $('[data-whole]').hidden = false; } else fly(true);
+  }
   function show() {
     at = { country: null, place: null }; allCountries = false;
-    $('.atlas').hidden = !S.entries.some((e) => pathOf(country(e)));
-    if ($('.atlas').hidden) return;
-    buildDots();
+    atlas.hidden = !S.entries.some((e) => S.cat.map ? isPlaced(e) : near(country(e)) || SHAPES.has(shapeName(country(e))));
+    if (atlas.hidden) return;
+    if (!map) create();
+    map.closePopup();
+    map.invalidateSize({ animate: false });
+    build();
     draw(true);
-    setTimeout(() => $('.atlas').classList.add('ready'), 60);   // no colour fade on the very first paint
+    setTimeout(() => atlas.classList.add('ready'), 60);   // no colour fade on the very first paint
   }
   return { show, refresh };
 })();
@@ -535,20 +733,18 @@ async function route() {
   if (S.cat !== cat) {
     const [entries] = await Promise.all([load(cat.id), linkFoodToCities()]);
     if (mine !== turn) return;                    // the visitor already went somewhere else
-    Object.assign(S, { cat, entries, q: '', kind: '', sort: 'score', only: null, tab: 0 });
+    Object.assign(S, { cat, entries, tab: 0 }, fresh());
     showCategory();
     scrollTo(0, 0);
   } else Atlas.refresh();
-  if (city) showOnly(city, foodIn[city] || []);
+  if (city) showPicks({ city });
   if (open) read(byId(open));
 }
 function showCategory() {
-  const { cat, entries } = S, kinds = new Map();
+  const { cat, entries } = S;
   document.documentElement.dataset.cat = cat.id;  // sets the colours, see the top of blog.css
-  entries.forEach((e) => kinds.set(kind(e), (kinds.get(kind(e)) || 0) + 1));
   $('#search').value = '';
-  $('#kind').innerHTML = '<option value="">All kinds</option>' + [...kinds].sort((a, b) => b[1] - a[1])
-    .map(([k, n]) => `<option value="${esc(k)}">${esc(k)} (${n})</option>`).join('');
+  openFilters(false);
   $('#sort').innerHTML = sortOptions(cat).map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('');
   $('#ranks').innerHTML = entries.slice(1, 10).map(rankHTML).join('');
   $('#ranks').classList.toggle('pics', entries.slice(1, 10).some((e) => e.photos?.length));
@@ -568,35 +764,45 @@ $('main').addEventListener('click', (ev) => {
   if (hit('[data-id]')) return read(byId(hit('[data-id]').dataset.id));
   if (hit('[data-tab]')) { S.tab = +hit('[data-tab]').dataset.tab; renderStats(); return $(`[data-tab="${S.tab}"]`).focus(); }
   if (hit('[data-row]')) { const r = statRows[hit('[data-row]').dataset.row]; return showOnly(r.label, r.list); }
-  if (hit('#only')) { showOnly(); tidyHash(); }
+  if (hit('[data-filter]')) return setFilter(hit('[data-filter]').dataset.filter, hit('[data-filter]').dataset.value);
+  if (hit('[data-wide]')) { S.wide.add(hit('[data-wide]').dataset.wide); return renderFilters(); }
+  if (hit('#toggle')) return openFilters($('#filters').hidden);
+  if (hit('#clear')) { resetList(); tidyHash(); }
 });
-$('#search').addEventListener('input', (ev) => { S.q = ev.target.value; renderList(); });
-$('#kind').addEventListener('change', (ev) => { S.kind = ev.target.value; renderList(); });
+$('#search').addEventListener('input', (ev) => { S.q = ev.target.value; if ($('#filters').hidden) openFilters(true); renderList(); });
+$('#search').addEventListener('focus', () => openFilters(true));
 $('#sort').addEventListener('change', (ev) => { S.sort = ev.target.value; renderList(); });
 
 panel.addEventListener('click', (ev) => {
-  const step = ev.target.closest('[data-step]');
-  if (step) {
-    const strip = $('.strip', panel), i = photoAt(strip) + +step.dataset.step;
-    return strip.scrollTo({ left: strip.children[i].offsetLeft - strip.offsetLeft, behavior: calm() ? 'auto' : 'smooth' });
+  const hit = (s) => ev.target.closest(s);
+  if (hit('[data-step]')) {
+    const strip = $('.strip', panel), quick = ev.timeStamp - (strip.clicked || -1e4) < 500;   // a quick second click counts from where the first one is going
+    const to = Math.max(0, Math.min(strip.children.length - 1, (quick ? strip.to : photoAt(strip)) + +hit('[data-step]').dataset.step));
+    strip.clicked = ev.timeStamp; strip.to = to;
+    return strip.scrollTo({ left: strip.children[to].offsetLeft, behavior: calm() ? 'auto' : 'smooth' });
+  }
+  if (hit('[data-more]')) {                       // "Show all 26"
+    const list = hit('[data-more]').previousElementSibling, next = $('[hidden]', list);
+    $$('[hidden]', list).forEach((li) => { li.hidden = false; });
+    hit('[data-more]').remove();
+    return $('a', next)?.focus({ preventScroll: true });
+  }
+  if (hit('[data-tag]')) {                        // everything else with this tag
+    const tag = hit('[data-tag]').dataset.tag;
+    closePanel();
+    return showOnly(tag, S.entries.filter((e) => e.tags?.includes(tag)));
   }
   // a click left of the panel is on the dark area beside it
   if (ev.target.closest('.close') || (ev.target === panel && ev.clientX < panel.getBoundingClientRect().left)) return closePanel();
   if (ev.target.closest('a[href^="#"]')) panel.close();
 });
 panel.addEventListener('cancel', tidyHash);       // Escape
-// keep "Photo 2 of 5" in step with the strip, however it is scrolled ("scroll" doesn't bubble, so listen while capturing)
-const photoAt = (strip) => {
-  const end = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 2;
-  return end ? strip.children.length - 1 : Math.round(strip.scrollLeft / strip.children[0].offsetWidth);
-};
+// the arrows in the photo only show where there is more to see ("scroll" doesn't bubble, so listen while capturing)
+const photoAt = (strip) => Math.round(strip.scrollLeft / strip.clientWidth);
 panel.addEventListener('scroll', (ev) => {
-  const steps = ev.target.classList?.contains('strip') && $('.steps', panel);
-  if (!steps) return;
-  const i = photoAt(ev.target), n = ev.target.children.length;
-  $('span', steps).textContent = `Photo ${i + 1} of ${n}`;
-  $('[data-step="-1"]', steps).disabled = i === 0;
-  $('[data-step="1"]', steps).disabled = i === n - 1;
+  if (!ev.target.classList?.contains('strip')) return;
+  const i = photoAt(ev.target);
+  $$('[data-step]', panel).forEach((b) => { b.hidden = b.dataset.step < 0 ? i === 0 : i === ev.target.children.length - 1; });
 }, true);
 
 // Not every Commons photo exists in every width: fall back to the stored one, and hide a photo that fails completely

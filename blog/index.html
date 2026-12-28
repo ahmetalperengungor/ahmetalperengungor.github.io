@@ -8,15 +8,12 @@
   <!-- Blog on/off switch: redirects to the main page while the blog is off (see ../blog-switch.js) -->
   <script src="../blog-switch.js"></script>
   <link rel="preload" href="fonts/besley-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="blog.css">
 </head>
 <body>
   <h1 class="sr-only">Blog</h1>
-  <header class="bar">
-    <a href="../">Ahmet Alperen Güngör</a>
-    <a class="back" href="#">All covers</a>
-  </header>
-
   <!-- The covers, one per category (filled in by blog.js from the GROUPS list) -->
   <div class="rack" id="rack"></div>
   <noscript><p class="wrap">This page needs JavaScript to show the ratings.</p></noscript>
@@ -25,8 +22,16 @@
   <main>
     <section class="atlas" aria-label="Map">
       <div id="map"></div>
-      <div id="dots"></div>
       <div class="col"><div id="places"></div></div>
+      <div class="tools">
+        <button type="button" data-whole hidden>Whole map</button>
+        <button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+        <button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+      </div>
+      <p class="credit">
+        <span class="of-streets">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</span>
+        <span class="of-districts">District borders © EuroGeographics, <a href="https://www.geoboundaries.org" target="_blank" rel="noopener">geoBoundaries</a></span>
+      </p>
     </section>
 
     <div class="wrap">
@@ -37,22 +42,26 @@
 
       <h2 class="sec" id="all">The full list</h2>
       <div class="find">
-        <input id="search" type="search" placeholder="Search a name, city, tag or comment" aria-label="Search">
-        <button type="button" id="only" hidden></button>
-        <select id="kind" aria-label="Kind"></select>
+        <input id="search" type="search" placeholder="Search a name, city or comment" aria-label="Search">
+        <button type="button" id="toggle" aria-expanded="false" aria-controls="filters">Filters</button>
         <select id="sort" aria-label="Sort"></select>
         <span id="count" aria-live="polite"></span>
+        <button type="button" id="clear" hidden></button>
       </div>
+      <!-- Country, city, kind …: comes up when the search field is used -->
+      <div id="filters" hidden></div>
       <div class="index" id="index"></div>
 
-      <footer>Scores are personal opinions.</footer>
+      <footer><a href="#">All covers</a><a href="../">Main page</a><span>Scores are personal opinions.</span></footer>
     </div>
   </main>
 
   <!-- Reading panel: one entry in full -->
   <dialog id="panel"></dialog>
 
-  <script src="europe.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="countries.js"></script>
   <script src="blog.js"></script>
 </body>
 </html>

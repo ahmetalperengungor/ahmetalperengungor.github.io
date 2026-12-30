@@ -1,6 +1,5 @@
 /* Blog: one cover per category, each opening into its map, its numbers 2 to 10 and its full list.
-   To add a category: add it to GROUPS below and create data/<id>.json. `hidden: true` keeps a category off the covers
-   (its data file and config stay, remove the flag to bring it back); give it colours at the top of blog.css ([data-cat=<id>]).
+   To add a category: add it to GROUPS below, create data/<id>.json and give it colours at the top of blog.css ([data-cat=<id>]).
    To add an entry: add an object to the matching data/<id>.json file (see data/README.md).
    A category may define `ratings` (extra 1-10 sub-scores, stored per entry as "ratings": {id: value}).
    The local editor reads GROUPS and the *_RATINGS lists from this file, so keep them as plain lists like they are. */
@@ -50,24 +49,11 @@ const GROUPS = [
                     note: 'Very biased list of places I have tried, score includes everything from taste to price and portions.' },
     { id: 'cities',      label: 'Cities & towns', unit: ['city or town', 'cities & towns'], ratings: CITY_RATINGS,
                     note: 'Ranking based on how much I would recommend visiting as a tourist, tried to be unbiased (but still is) as much as possible. Todo suggestions are written by LLM, üşendim.' },
-    { id: 'museums',     label: 'Museums', hidden: true },
-    { id: 'churches',    label: 'Churches', hidden: true },
-    { id: 'sights',      label: 'Sights & other', hidden: true },
   ]},
   { id: 'tastes', label: 'Tastes', map: false, cats: [
     { id: 'cheese',      label: 'Cheese', unit: ['cheese', 'cheeses'], ratings: CHEESE_RATINGS,
                     note: 'Ranking of my fully biased cheese list, price is not include in the ratings, purely how much I like it. Detailed explanations etc. are LLM generated based my initial comments',
                     guide: { vibe: 'About this cheese', do: 'How it is made & aged', tips: 'Good to know' }, aged: true, stats: CHEESE_STATS },
-    { id: 'chocolate',   label: 'Chocolate', hidden: true },
-    { id: 'alcohol',     label: 'Alcohol', hidden: true },
-    { id: 'iced-coffee', label: 'Iced coffee', hidden: true },
-    { id: 'drinks',      label: 'Drinks', hidden: true },
-  ]},
-  { id: 'media', label: 'Media', map: false, cats: [
-    { id: 'books',       label: 'Books', hidden: true },
-    { id: 'tv-shows',    label: 'TV shows', hidden: true },
-    { id: 'anime',       label: 'Anime', hidden: true },
-    { id: 'manga',       label: 'Manga', hidden: true },
   ]},
 ];
 
@@ -83,6 +69,16 @@ const norm = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').r
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const scoreText = (s) => Number(s) === 10 ? '10' : Number(s).toFixed(1);
 const count = (n, cat) => `${n} ${(cat.unit || ['entry', 'entries'])[n === 1 ? 0 : 1]}`;
+
+// The width of a name's longest word at font size 1, so that the styles can keep a name small enough for its words to fit
+// (`--word` in blog.css). Measured with the real font, see `ready` in buildCovers; a little is added to be safe.
+const pen = document.createElement('canvas').getContext('2d');
+function widest(name) {
+  pen.font = '800 100px Besley, Rockwell, Georgia, serif';
+  const words = name.split(/\s+/).flatMap((w) => w.length > 15 ? w.split(/(?<=-)/) : w);   // only a very long word may break at its hyphen
+  return +(Math.max(...words.map((w) => pen.measureText(w).width)) / 98).toFixed(2);
+}
+const fit = (name) => `style="--word:${widest(name)}"`;
 
 // ---------- Reading an entry ----------
 const title = (e) => e.type ? e.name.replace(/ - /g, ', ') : e.name;   // cheese: "Gouda - Old Amsterdam"
@@ -246,16 +242,16 @@ function silhouette(e) {
 // ---------- The covers ----------
 // One cover per category, showing its number 1. They all stay in the page, so opening one is a single smooth move.
 let covers = [];
-async function buildCovers(alsoShow) {
-  const cats = CATS.filter((c) => !c.hidden || c.id === alsoShow);
-  const lists = await Promise.all(cats.map((c) => load(c.id)));
-  covers = cats.filter((_, i) => lists[i].length);
-  $('#rack').innerHTML = cats.map((cat, i) => lists[i].length ? coverHTML(cat, lists[i]) : '').join('');
+async function buildCovers() {
+  const ready = document.fonts?.load('800 100px Besley', 'aş').catch(() => {});   // both font files (ş is in the second), for `widest`
+  const [lists] = await Promise.all([Promise.all(CATS.map((c) => load(c.id))), ready]);
+  covers = CATS.filter((_, i) => lists[i].length);
+  $('#rack').innerHTML = CATS.map((cat, i) => lists[i].length ? coverHTML(cat, lists[i]) : '').join('');
 }
 function coverHTML(cat, list) {
   const e = list[0], name = title(e);
   // the name is set as large as its longest word allows (cqw = 1% of the cover's width)
-  const longest = Math.max(...name.split(' ').map((w) => w.length), name.length / 2.2);
+  const longest = Math.max(widest(name) / .6, name.length / 2.2);   // in letters, one is about .6 of the font size
   const sizes = `--open:${Math.min(9.4, 88 / longest).toFixed(1)}cqw;--closed:${Math.min(13, 132 / longest).toFixed(1)}cqw`;
   return `
     <section class="issue${e.photos?.length ? ' pic' : ''}" data-cat="${cat.id}">
@@ -281,7 +277,7 @@ function rankHTML(e, i) {
   const [min, max] = i < 2 ? [140, 300] : i < 5 ? [80, 190] : [40, 110];   // the higher the rank, the more of the comment
   return `<button type="button" class="card" data-id="${esc(e.id)}">
     ${e.photos?.length ? photoHTML(e, 0, S.cat, { sizes: `(max-width: 760px) ${i < 4 ? '100vw' : '50vw'}, ${i < 2 ? 600 : i < 5 ? 400 : 300}px`, more: ' loading="lazy"' }) : ''}
-    <span class="n">${scoreText(e.score)}</span><h3>${esc(title(e))}</h3><small>${metaHTML(e)}</small><p>${esc(opening(e, min, max))}</p>
+    <div class="top"><div><h3 ${fit(title(e))}>${esc(title(e))}</h3><span class="n">${scoreText(e.score)}</span><small>${metaHTML(e)}</small></div></div><p>${esc(opening(e, min, max))}</p>
   </button>`;
 }
 
@@ -411,7 +407,7 @@ function headHTML(e, cat) {
   const facts = [['Rank', `${e.rank} of ${S.entries.length}`], ['Kind', esc(k)], [cat.map ? 'Where' : 'From', esc(e.subtitle)], ['Price', priceHTML(e)], ['Aged', esc(agedText(e))]].filter(([, v]) => v);
   return `<button type="button" class="close" autofocus>Close</button>
     <div class="big">${scoreText(e.score)}</div>
-    <h2>${esc(title(e))}</h2>
+    <h2 ${fit(title(e))}>${esc(title(e))}</h2>
     ${maps || e.link ? `<p class="links">${maps ? `<a href="${esc(maps)}" target="_blank" rel="noopener">Open in Google Maps</a>` : ''}${e.link ? `<a href="${esc(e.link)}" target="_blank" rel="noopener">Link</a>` : ''}</p>` : ''}
     <dl class="facts">${facts.map(([t, v]) => `<div><dt>${t}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
 }
@@ -593,7 +589,7 @@ const Atlas = (() => {
     const e = m.list[0], maps = mapsUrl(e), a = area();
     L.popup({ offset: [0, m.type === 'pin' ? -40 : -m.size / 2 - 3], minWidth: 236, maxWidth: Math.min(300, a.w - 60), autoPanPaddingTopLeft: [Math.max(12, a.l - 40), phone() ? 30 : 14], autoPanPaddingBottomRight: phone() ? [12, 14] : [30, 116] })
       .setLatLng(m.ll)
-      .setContent(`<div class="top"><b>${scoreText(e.score)}</b><div><div class="who"><strong>${esc(title(e))}</strong><span>${esc(e.subtitle)}</span></div><small>${metaHTML({ ...e, subtitle: '' })}</small></div></div>
+      .setContent(`<div class="top"><b>${scoreText(e.score)}</b><div><div class="who"><strong ${fit(title(e))}>${esc(title(e))}</strong><span>${esc(e.subtitle)}</span></div><small>${metaHTML({ ...e, subtitle: '' })}</small></div></div>
         ${e.comment ? `<p>${esc(opening(e, 50, 130))}</p>` : ''}
         <button type="button" data-id="${esc(e.id)}">Read more</button>${maps ? `<a href="${esc(maps)}" target="_blank" rel="noopener">Google Maps</a>` : ''}`)
       .openOn(map);
@@ -679,21 +675,22 @@ const Atlas = (() => {
   }
 
   // ---- text column: all countries, one country, or one town ----
+  const summary = (list) => `${count(list.length, S.cat)}, average ${mean(list.map((e) => e.score)).toFixed(1)}`;
   function columnHTML() {
     const { cat } = S;
     if (!at.country) {
       const n = new Map();
       for (const e of S.entries) if (country(e)) n.set(country(e), (n.get(country(e)) || 0) + 1);
       const list = [...n].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-      return `<h2>By country</h2><ol class="list">${(allCountries ? list : list.slice(0, ROWS)).map(([c, k]) =>
+      return `<h2>By country</h2><p>${summary(S.entries)}</p><ol class="list">${(allCountries ? list : list.slice(0, ROWS)).map(([c, k]) =>
         `<li><button type="button" data-country="${esc(c)}"><b>${k}</b><span>${esc(c)}</span></button></li>`).join('')}</ol>` +
         (!allCountries && list.length > ROWS ? `<button type="button" class="more" data-all-countries>All ${list.length} countries</button>` : '');
     }
     const name = at.place || at.country, list = current();
     const side = (e) => at.place ? kind(e) : cat.id === 'food' ? town(e) : cat.map ? '' : kind(e).replace(' cheese', '');
     return `<button type="button" class="crumb" data-up>Back to ${esc(at.place ? at.country : 'all')}</button>
-      <h2${name.length > 11 ? ' class="long"' : ''}>${esc(name)}</h2>
-      <p>${count(list.length, cat)}, average ${mean(list.map((e) => e.score)).toFixed(1)}</p>
+      <h2${name.length > 11 ? ' class="long"' : ''} ${fit(name)}>${esc(name)}</h2>
+      <p>${summary(list)}</p>
       <ol class="list">${list.slice(0, ROWS).map((e) => `<li><button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span>${esc(title(e))}</span><small>${esc(side(e))}</small></button></li>`).join('')}</ol>` +
       (list.length > ROWS ? `<button type="button" class="more" data-show-all>Show all ${list.length}</button>` : '');
   }
@@ -777,7 +774,6 @@ function showCategory() {
   openFilters(false);
   $('#sort').innerHTML = sortOptions(cat).map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('');
   $('#ranks').innerHTML = entries.slice(1, 10).map(rankHTML).join('');
-  $('#ranks').classList.toggle('pics', entries.slice(1, 10).some((e) => e.photos?.length));
   renderStats();
   renderList();
   Atlas.show();
@@ -846,4 +842,4 @@ document.addEventListener('error', (ev) => {
 }, true);
 
 addEventListener('hashchange', route);
-buildCovers(parseHash().id).then(route);          // a hidden category can still be previewed by its address, e.g. #museums
+buildCovers().then(route);

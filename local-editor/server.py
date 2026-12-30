@@ -29,7 +29,7 @@ def known_categories():
     """Category ids are read from GROUPS in blog.js, so the editor can't drift from the site."""
     src = open(os.path.join(ROOT, 'blog', 'blog.js'), encoding='utf-8').read()
     src = src[src.index('const GROUPS'):]          # skip the rating definitions above it (they look similar)
-    return set(re.findall(r"\{\s*id:\s*'([a-z0-9-]+)',\s*label:", src)) - {'places', 'tastes', 'media'}
+    return set(re.findall(r"\{\s*id:\s*'([a-z0-9-]+)',\s*label:", src)) - {'places', 'tastes'}
 
 
 def slug(s):

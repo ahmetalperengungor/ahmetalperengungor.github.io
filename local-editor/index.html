@@ -8,7 +8,7 @@
       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <style>
   :root { --bg:#2F3932; --card:#38443c; --text:#FCF6EB; --muted:#aab5ac; --accent:#F5C0A9; --border:#475249;
-          --places:#7cc4a3; --tastes:#DA8E6E; --media:#e57f90; --ok:#7cc4a3; --bad:#e57f90; }
+          --places:#7cc4a3; --tastes:#DA8E6E; --ok:#7cc4a3; --bad:#e57f90; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system, system-ui, sans-serif; }
   a { color:var(--accent); }
@@ -16,7 +16,7 @@
   header h1 { font-size:1rem; margin:0 8px 0 0; color:var(--accent); }
   .groups { display:flex; gap:10px; flex-wrap:wrap; flex:1; }
   .grp { display:flex; gap:4px; padding:3px; border-radius:999px; border:1px solid color-mix(in srgb, var(--c) 38%, transparent); background:color-mix(in srgb, var(--c) 12%, transparent); }
-  .grp.places { --c:var(--places); } .grp.tastes { --c:var(--tastes); } .grp.media { --c:var(--media); }
+  .grp.places { --c:var(--places); } .grp.tastes { --c:var(--tastes); }
   .pill { border:0; background:none; color:var(--c); padding:4px 11px; border-radius:999px; cursor:pointer; font:inherit; font-size:.88rem; }
   .pill:hover { background:color-mix(in srgb, var(--c) 20%, transparent); }
   .pill.on { background:var(--c); color:var(--bg); font-weight:700; }
@@ -56,13 +56,15 @@
   .chip:hover { border-color:var(--accent); }
   .chip.on { background:var(--accent); border-color:var(--accent); color:#2F3932; font-weight:700; }
   .chip.on small { color:#2F3932; }
-  .tagother { margin-top:6px; }
+  .chip.hit { outline:2px solid var(--accent); outline-offset:-2px; }   /* the one Enter picks */
+  .chip.new { border-style:dashed; color:var(--accent); }
+  .tagfind { margin-bottom:5px; }
   label.sub { font-size:.8rem; margin-top:8px; }
   .rtavg { float:right; color:var(--accent); font-size:.74rem; }
   .chk { display:flex; gap:7px; align-items:center; margin-top:8px; color:var(--text); font-size:.86rem; } .chk input { width:auto; }
   /* place box */
   #placeBox { border:1px solid color-mix(in srgb, var(--places) 40%, transparent); border-radius:10px; padding:10px 12px 12px; margin:6px 0 4px; background:color-mix(in srgb, var(--places) 6%, transparent); }
-  #pmap { height:230px; border-radius:8px; margin-top:10px; border:1px solid var(--border); }
+  #pmap { position:relative; z-index:0; height:230px; border-radius:8px; margin-top:10px; border:1px solid var(--border); }
   #results { list-style:none; margin:6px 0 0; padding:0; }
   #results li { padding:6px 8px; border-radius:6px; cursor:pointer; font-size:.88rem; }
   #results li:hover { background:#3d4b41; } #results li small { color:var(--muted); display:block; }
@@ -135,7 +137,7 @@
         <div><label for="aged">Aged for (months; optional, e.g. 12, or 2.8 for 12 weeks)</label><input id="aged" type="number" min="0" step="0.1"></div>
         <div><label for="agedMin">&nbsp;</label><label style="font-weight:normal"><input id="agedMin" type="checkbox"> that is a minimum ("at least")</label></div>
       </div>
-      <label for="subtitle">Subtitle (city, author, cuisine …)</label>
+      <label for="subtitle">Subtitle (city or region, country last)</label>
       <input id="subtitle">
       <div class="row" id="priceRow" style="grid-template-columns: 1fr 2fr">
         <div><label for="price"><span id="priceLbl">Price level</span></label>
@@ -153,11 +155,11 @@
       <label for="comment">Comment</label>
       <textarea id="comment"></textarea>
       <label>Main tag <span class="muted">(click one: it is shown on the list row; the sort of place, e.g. Döner, Asian, Dessert)</span></label>
+      <input id="tagMainFind" class="tagfind" data-kind="main" placeholder="Search tags, or type a new one: Enter picks the outlined tag" aria-label="Search main tags">
       <div id="tagMain" class="chips"></div>
-      <input id="tagMainOther" class="tagother" placeholder="Other main tag: type it and press Enter">
       <label>More tags <span class="muted">(click to add or remove; shown when the row is expanded)</span></label>
+      <input id="tagExtraFind" class="tagfind" data-kind="extra" placeholder="Search tags, or type a new one: Enter picks the outlined tag" aria-label="Search more tags">
       <div id="tagExtra" class="chips"></div>
-      <input id="tagExtraOther" class="tagother" placeholder="Other tag: type it and press Enter">
       <div class="muted" id="tagSummary" style="margin-top:6px"></div>
       <div id="guideBox" class="hide">
         <div id="g_vibeWrap">
@@ -370,7 +372,7 @@ function clearForm() {
   F.forEach((k) => $(k).value = '');
   document.querySelectorAll('[data-rt]').forEach((i) => i.value = ''); updateAvg();
   fillGuide(null);
-  tagMain = ''; tagExtra = []; renderTags(); $('gurl').value = ''; $('results').innerHTML = ''; origSub = ''; updateNameWarn();
+  tagMain = ''; tagExtra = []; clearFinds(); renderTags(); $('gurl').value = ''; $('results').innerHTML = ''; origSub = ''; updateNameWarn();
   $('formTitle').textContent = 'New entry'; $('saveBtn').textContent = 'Add entry';
   renderPhotos(); syncPin(); renderList(); updateTest(); updatePinUI();
 }
@@ -379,7 +381,7 @@ function loadForm(i) {
   F.forEach((k) => $(k).value = e[k] ?? '');
   fillGuide(e.guide);
   $('brand').value = e.brand || ''; $('type').value = e.type || ''; $('variant').value = e.variant || ''; $('aged').value = e.aged ?? ''; $('agedMin').checked = !!e.aged_min;
-  tagMain = e.tags?.[0] || ''; tagExtra = (e.tags || []).slice(1); renderTags();
+  tagMain = e.tags?.[0] || ''; tagExtra = (e.tags || []).slice(1); clearFinds(); renderTags();
   $('price').value = e.price ?? '';
   document.querySelectorAll('[data-rt]').forEach((i) => i.value = e.ratings?.[i.dataset.rt] ?? ''); updateAvg();
   photos = [...(e.photos || [])];
@@ -387,7 +389,7 @@ function loadForm(i) {
   $('formTitle').textContent = 'Edit: ' + e.name; $('saveBtn').textContent = 'Save changes';
   renderPhotos(); syncPin(true); renderList(); updateTest(); updatePinUI();
 }
-$('f').addEventListener('input', () => dirty = true);
+$('f').addEventListener('input', (ev) => { if (!ev.target.matches('.tagfind')) dirty = true; });   // searching is not a change
 const cheeseTitle = (ty, va, br) => [ty, va, br].filter(Boolean).join(' - ');
 ['type', 'variant', 'brand'].forEach((id) => $(id).addEventListener('input', () => {   // cheese: show the title as it will be saved
   if (cat?.id === 'cheese') $('name').value = cheeseTitle(...['type', 'variant', 'brand'].map((k) => $(k).value.trim()));
@@ -402,8 +404,17 @@ function updateAvg() {
 }
 $('ratingsGrid').addEventListener('input', updateAvg);
 
-// ---------- tags: click to pick; the main tag (first in the saved list) is chosen on its own ----------
+// ---------- tags: search or click to pick; the main tag (first in the saved list) is chosen on its own ----------
 let tagMain = '', tagExtra = [];
+const finds = { main: $('tagMainFind'), extra: $('tagExtraFind') };
+const clearFinds = () => Object.values(finds).forEach((i) => i.value = '');
+const tidyTag = (t) => t.trim().replace(/\s+/g, ' ');
+const plain = (t) => tidyTag(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').toLowerCase();   // "doner" finds "Döner"
+// 0 = the tag itself, 1 = starts with the text, 2 = one of its words does, 3 = contains it, 4 = no match
+function closeness(tag, q) {
+  const t = plain(tag);
+  return t === q ? 0 : t.startsWith(q) ? 1 : t.split(/[\s&/-]+/).some((w) => w.startsWith(q)) ? 2 : t.includes(q) ? 3 : 4;
+}
 function tagStats() {              // what this category already uses: how often as main tag / anywhere
   const main = new Map(), all = new Map();
   for (const e of entries) (e.tags || []).forEach((t, k) => {
@@ -415,32 +426,50 @@ function tagStats() {              // what this category already uses: how often
 function renderTags() {
   const { main, all } = tagStats();
   const order = (m) => (a, b) => (m.get(b) || 0) - (m.get(a) || 0) || a.localeCompare(b);
-  const chip = (t, on, n, kind) =>
-    `<button type="button" class="chip${on ? ' on' : ''}" data-kind="${kind}" data-t="${esc(t)}">${esc(t)}${n ? `<small>${n}</small>` : ''}</button>`;
+  const chip = (t, on, n, kind, cls = '') =>
+    `<button type="button" class="chip${on ? ' on' : ''}${cls}" data-kind="${kind}" data-t="${esc(t)}">${cls.includes('new') ? `+ Add “${esc(t)}”` : esc(t)}${n ? `<small>${n}</small>` : ''}</button>`;
+  // while searching: the matches, closest first, and at the end the typed text as a new tag unless it exists
+  const search = (kind, tags, isOn, n) => {
+    const text = tidyTag(finds[kind].value), q = plain(text);
+    const hits = tags.map((t) => [t, closeness(t, q)]).filter(([, c]) => c < 4).sort((a, b) => a[1] - b[1]);   // keeps the order by use within a group
+    const out = hits.map(([t], i) => chip(t, isOn(t), n.get(t), kind, i ? '' : ' hit'));
+    if (hits[0]?.[1] !== 0) out.push(chip(text, false, 0, kind, hits.length ? ' new' : ' new hit'));
+    return out.join('');
+  };
   const mains = [...new Set([...main.keys(), ...(tagMain ? [tagMain] : [])])].sort(order(main));
-  $('tagMain').innerHTML = mains.map((t) => chip(t, t === tagMain, main.get(t), 'main')).join('')
-    || '<span class="muted">No tags in this category yet: type the first one below.</span>';
+  $('tagMain').innerHTML = tidyTag(finds.main.value)   // a search also finds tags that were never a main tag so far
+    ? search('main', [...new Set([...mains, ...[...all.keys()].sort(order(all)), ...tagExtra])], (t) => t === tagMain, all)
+    : mains.map((t) => chip(t, t === tagMain, main.get(t), 'main')).join('')
+    || '<span class="muted">No tags in this category yet: type the first one above.</span>';
   const extras = [...new Set([...all.keys(), ...tagExtra])].filter((t) => t !== tagMain).sort(order(all));
-  $('tagExtra').innerHTML = extras.map((t) => chip(t, tagExtra.includes(t), all.get(t), 'extra')).join('');
+  $('tagExtra').innerHTML = tidyTag(finds.extra.value) ? search('extra', extras, (t) => tagExtra.includes(t), all) : extras.map((t) => chip(t, tagExtra.includes(t), all.get(t), 'extra')).join('');
   $('tagSummary').textContent = tagMain || tagExtra.length ? 'Saved as: ' + [tagMain, ...tagExtra].filter(Boolean).join(' · ') : '';
 }
 function addTag(kind, raw) {       // reuses an existing spelling (ignoring case) instead of creating a near-duplicate
-  const t = raw.trim().replace(/\s+/g, ' '); if (!t) return;
+  const t = tidyTag(raw); if (!t) return;
   const known = [...tagStats().all.keys(), tagMain, ...tagExtra].find((x) => x && x.toLowerCase() === t.toLowerCase()) || t;
-  if (kind === 'main') { tagMain = known; tagExtra = tagExtra.filter((x) => x !== known); $('tagMainOther').value = ''; }
-  else if (known !== tagMain && !tagExtra.includes(known)) { tagExtra.push(known); $('tagExtraOther').value = ''; }
-  else $('tagExtraOther').value = '';
-  dirty = true; renderTags();
+  if (kind === 'main') { tagMain = known; tagExtra = tagExtra.filter((x) => x !== known); }
+  else if (known !== tagMain && !tagExtra.includes(known)) tagExtra.push(known);
+  finds[kind].value = ''; dirty = true; renderTags();
 }
 $('f').addEventListener('click', (ev) => {
   const c = ev.target.closest('.chip'); if (!c) return;
-  const t = c.dataset.t;
-  if (c.dataset.kind === 'main') { tagMain = tagMain === t ? '' : t; tagExtra = tagExtra.filter((x) => x !== t); }
+  const t = c.dataset.t, kind = c.dataset.kind, find = finds[kind];
+  if (find.value.trim() && !c.classList.contains('on')) { addTag(kind, t); return find.focus(); }   // picked from a search: ready for the next one
+  if (kind === 'main') { tagMain = tagMain === t ? '' : t; tagExtra = tagExtra.filter((x) => x !== t); }
   else tagExtra = tagExtra.includes(t) ? tagExtra.filter((x) => x !== t) : [...tagExtra, t];
   dirty = true; renderTags();
 });
-[['tagMainOther', 'main'], ['tagExtraOther', 'extra']].forEach(([id, kind]) =>
-  $(id).addEventListener('keydown', (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); addTag(kind, $(id).value); } }));
+for (const [kind, find] of Object.entries(finds)) {
+  find.addEventListener('input', renderTags);
+  find.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Enter') {
+      ev.preventDefault();                           // never saves the form
+      const hit = document.querySelector(`.chip.hit[data-kind="${kind}"]`);
+      if (hit) addTag(kind, hit.dataset.t);
+    } else if (ev.key === 'Escape' && find.value) { find.value = ''; renderTags(); }
+  });
+}
 
 $('f').addEventListener('submit', async (ev) => {
   ev.preventDefault();
@@ -458,8 +487,13 @@ $('f').addEventListener('submit', async (ev) => {
   set('subtitle', $('subtitle').value.trim());
   set('price', $('price').value === '' ? '' : Number($('price').value));
   set('comment', $('comment').value.trim());
-  // text typed into an "Other" box but not confirmed with Enter still counts
-  addTag('main', $('tagMainOther').value); addTag('extra', $('tagExtraOther').value);
+  // text left in a tag search: a full tag name still counts, anything else could be half a word, so ask
+  for (const [kind, find] of Object.entries(finds)) {
+    const text = plain(find.value); if (!text) continue;
+    const same = [...tagStats().all.keys()].find((t) => plain(t) === text);
+    if (!same) { find.focus(); return toast(`“${tidyTag(find.value)}” is still in the tag search: press Enter to pick the outlined tag, or empty the box`, true); }
+    addTag(kind, same);
+  }
   if (!tagMain && tagExtra.length) return toast('Pick a main tag (the first tag is the one shown on the list)', true);
   set('tags', tagMain ? [tagMain, ...tagExtra] : []);
   set('photos', photos);

@@ -6573,13 +6573,20 @@
     "lat": 41.02524,
     "lng": 29.003419,
     "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Istanbul_Ortak%C3%B6y_%2854514468726%29.jpg/960px-Istanbul_Ortak%C3%B6y_%2854514468726%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg/960px-Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Galata_Bridge_from_Galata_Tower.JPG/960px-Galata_Bridge_from_Galata_Tower.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Istanbul_Ortak%C3%B6y_%2854514468726%29.jpg/960px-Istanbul_Ortak%C3%B6y_%2854514468726%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Karak%C3%B6y_Mars_2013_02.jpg/960px-Karak%C3%B6y_Mars_2013_02.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Balat_houses.jpg/960px-Balat_houses.jpg"
     ],
     "photo_credits": [
+      {
+        "title": "Istanbul Ortaköy (54514468726)",
+        "author": "Jorge Franganillo",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Istanbul_Ortak%C3%B6y_(54514468726).jpg",
+        "width": 5951
+      },
       {
         "title": "Blue Mosque Courtyard Dusk Wikimedia Commons",
         "author": "Benh LIEU SONG (Flickr)",
@@ -6593,13 +6600,6 @@
         "license": "CC BY-SA 3.0",
         "url": "https://commons.wikimedia.org/wiki/File:Galata_Bridge_from_Galata_Tower.JPG",
         "width": 3924
-      },
-      {
-        "title": "Istanbul Ortaköy (54514468726)",
-        "author": "Jorge Franganillo",
-        "license": "CC BY 2.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Istanbul_Ortak%C3%B6y_(54514468726).jpg",
-        "width": 5951
       },
       {
         "title": "Karaköy Mars 2013 02",

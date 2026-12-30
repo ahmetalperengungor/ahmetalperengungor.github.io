@@ -114,26 +114,55 @@ function opening(e, min, max) {
 }
 
 // A photo is either a full URL or a file name inside blog/photos/<category>/.
-// Wikimedia Commons thumbnails come in fixed widths (500, 960, 1280 …), so ask for the one that fits.
+// Wikimedia Commons thumbnails come in fixed widths, so the browser gets all of them and takes the one that fits
+// (`sizes` = how wide the photo is shown, `max` = the largest width worth offering there). `width` is the size of the original,
+// from the photo's credit: a cover may load the original itself when it is smaller than the largest thumbnail.
+const WIDTHS = [500, 960, 1280, 1920, 3840];
 const photoUrl = (p, cat, width = 960) =>
   /^(https?:)?\/\/|^\//.test(p) ? p.replace(/\/960px-/, `/${width}px-`) : `photos/${cat.id}/${p}`;
+function photoHTML(e, i, cat, { sizes, alt = '', max = 1920, more = '' }) {
+  const p = e.photos[i], width = e.photo_credits?.[i]?.width || Infinity;
+  const set = !p.includes('/960px-') ? [] : WIDTHS.filter((w) => w <= max && w < width).map((w) => [photoUrl(p, cat, w), w]);
+  if (set.length && width > 1920 && width < max) set.push([p.replace(/\/thumb(\/.+)\/960px-[^/]*$/, '$1'), width]);
+  return `<img src="${esc(photoUrl(p, cat))}"${set.length ? ` srcset="${set.map(([url, w]) => `${esc(url)} ${w}w`).join(', ')}" sizes="${sizes}"` : ''} alt="${esc(alt)}"${more}>`;
+}
+
+// Entries without a photo of their own share one per dish or type (shared-photos.json): the first rule whose tags the entry
+// all has (its country counts as a tag) wins, so the rules go from specific to general. A rule with several photos deals them out in turn.
+// A rule's optional `names` picks entries by name, before any tags are looked at.
+const sharedPhotos = () => cache.shared ||= fetch('shared-photos.json', { cache: 'no-cache' })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .catch((err) => { console.error('Could not load the shared photos', err); return {}; });
+function sharePhotos(entries, rules = []) {
+  const used = new Map();
+  for (const e of entries) {
+    if (e.photos?.length) continue;
+    const has = new Set([...(e.tags || []), country(e)]);
+    const rule = rules.find((r) => r.names?.includes(e.name)) || rules.find((r) => r.tags.every((t) => has.has(t)));
+    if (!rule) continue;
+    const n = used.get(rule) || 0, photo = rule.photos[n % rule.photos.length];
+    used.set(rule, n + 1);
+    e.photos = [photo.src]; e.photo_credits = [photo]; e.shows = photo.shows;   // `shows` = what is on it, also marks it as shared
+  }
+}
 
 // ---------- Data ----------
 const cache = {};
-const load = (catId) => cache[catId] ||= fetch(`data/${catId}.json`, { cache: 'no-cache' })
+const load = (catId) => cache[catId] ||= Promise.all([fetch(`data/${catId}.json`, { cache: 'no-cache' })
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .catch((err) => { console.error('Could not load', catId, err); return []; })
-  .then((list) => {
+  .catch((err) => { console.error('Could not load', catId, err); return []; }), sharedPhotos()])
+  .then(([list, shared]) => {
     const out = list.filter((e) => e.score != null).map((e, i) => ({ ...e, score: Number(e.score), id: e.id || `${catId}-${i}` }));
     out.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
     out.forEach((e, i) => { e.rank = i && out[i - 1].score === e.score ? out[i - 1].rank : i + 1; });   // equal scores share a rank
+    sharePhotos(out, shared[catId]);
     return out;
   });
 
 // A food place belongs to a city when one of the place names in its `subtitle` ("Kadıköy, Istanbul, Turkey") is the
 // city's name (the country, the last part, is ignored). Combined entries like "Dülmen & Coesfeld & Epe" match on any of
 // their parts. Nothing is stored: it is worked out on load, so new food places show up by themselves.
-const CITY_ALIASES = { nuremberg: 'nurnberg', 'freiburg im breisgau': 'freiburg', izmit: 'kocaeli', glanerbrug: 'glanerburg', etterbeek: 'brussels' };
+const CITY_ALIASES = { nuremberg: 'nurnberg', 'freiburg im breisgau': 'freiburg', izmit: 'kocaeli', etterbeek: 'brussels' };
 let cityOf = null, foodIn = {}, cityList = [];   // Map(food entry -> city name), { city name: [food entries, best first] }
 async function linkFoodToCities() {
   if (cityOf) return;
@@ -230,7 +259,8 @@ function coverHTML(cat, list) {
   const sizes = `--open:${Math.min(9.4, 88 / longest).toFixed(1)}cqw;--closed:${Math.min(13, 132 / longest).toFixed(1)}cqw`;
   return `
     <section class="issue${e.photos?.length ? ' pic' : ''}" data-cat="${cat.id}">
-      ${e.photos?.length ? `<img src="${esc(photoUrl(e.photos[0], cat, 1280))}" alt="${esc(e.name)}">` : silhouette(e)}
+      ${e.photos?.length ? photoHTML(e, 0, cat, { alt: e.shows || e.name, max: 3840, sizes: '(max-width: 760px) 160vw, max(100vw, 150vh)',
+        more: ` style="background-image:url('${esc(photoUrl(e.photos[0], cat, 500))}')"` }) : silhouette(e)}
       <span class="spine" aria-hidden="true">${esc(cat.label)}<small>${list.length}</small></span>
       <div class="face">
         <div class="mast">
@@ -250,7 +280,7 @@ function coverHTML(cat, list) {
 function rankHTML(e, i) {
   const [min, max] = i < 2 ? [140, 300] : i < 5 ? [80, 190] : [40, 110];   // the higher the rank, the more of the comment
   return `<button type="button" class="card" data-id="${esc(e.id)}">
-    ${e.photos?.length ? `<img src="${esc(photoUrl(e.photos[0], S.cat, i < 2 ? 960 : 500))}" alt="" loading="lazy">` : ''}
+    ${e.photos?.length ? photoHTML(e, 0, S.cat, { sizes: `(max-width: 760px) ${i < 4 ? '100vw' : '50vw'}, ${i < 2 ? 600 : i < 5 ? 400 : 300}px`, more: ' loading="lazy"' }) : ''}
     <span class="n">${scoreText(e.score)}</span><h3>${esc(title(e))}</h3><small>${metaHTML(e)}</small><p>${esc(opening(e, min, max))}</p>
   </button>`;
 }
@@ -369,11 +399,11 @@ function partsOf(e, cat) {
 function photosHTML(e, cat) {
   const n = e.photos?.length;
   if (!n) return '';
-  return `<div class="photos"><div class="strip" tabindex="0" role="group" aria-label="Photos">${e.photos.map((p, i) => `<img src="${esc(photoUrl(p, cat))}" alt="${esc(e.name)}, photo ${i + 1} of ${n}" loading="lazy">`).join('')}</div>` +
+  return `<div class="photos"><div class="strip" tabindex="0" role="group" aria-label="Photos">${e.photos.map((_, i) => photoHTML(e, i, cat, { sizes: 'min(620px, 100vw)', alt: e.shows || `${e.name}, photo ${i + 1} of ${n}`, more: ' loading="lazy"' })).join('')}</div>` +
     (n > 1 ? `<button type="button" data-step="-1" aria-label="Previous photo" hidden>${ARROW}</button><button type="button" data-step="1" aria-label="Next photo">${ARROW}</button>` : '') + '</div>';
 }
 const ARROW = '<svg viewBox="0 0 12 20" aria-hidden="true"><path d="M2 2l8 8-8 8"/></svg>';
-const creditsHTML = (e) => !e.photo_credits?.length ? '' : `<details class="credits"><summary>Photo credits</summary><ul>${e.photo_credits.map((c) =>
+const creditsHTML = (e) => !e.photo_credits?.some(Boolean) ? '' : `<details class="credits"><summary>Photo credits</summary>${e.shows ? `<p>An example (${esc(e.shows)}), not ${S.cat.map ? 'taken at this place' : 'this exact cheese'}.</p>` : ''}<ul>${e.photo_credits.filter(Boolean).map((c) =>
   `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>${esc([c.author, c.license].filter(Boolean).map((x) => `, ${x}`).join(''))}</li>`).join('')}</ul></details>`;
 // The top of an entry: score, name, links and the short facts
 function headHTML(e, cat) {
@@ -561,9 +591,9 @@ const Atlas = (() => {
     if (!S.cat.map) return go(m.country);
     if (m.type === 'dot' && S.cat.id !== 'cities') return go(m.country, m.key);
     const e = m.list[0], maps = mapsUrl(e), a = area();
-    L.popup({ offset: [0, m.type === 'pin' ? -40 : -m.size / 2 - 3], minWidth: 236, maxWidth: 260, autoPanPaddingTopLeft: [Math.max(12, a.l - 40), phone() ? 30 : 14], autoPanPaddingBottomRight: phone() ? [12, 14] : [30, 116] })
+    L.popup({ offset: [0, m.type === 'pin' ? -40 : -m.size / 2 - 3], minWidth: 236, maxWidth: Math.min(300, a.w - 60), autoPanPaddingTopLeft: [Math.max(12, a.l - 40), phone() ? 30 : 14], autoPanPaddingBottomRight: phone() ? [12, 14] : [30, 116] })
       .setLatLng(m.ll)
-      .setContent(`<div class="top"><b>${scoreText(e.score)}</b><div><strong>${esc(title(e))}</strong><small>${metaHTML(e)}</small></div></div>
+      .setContent(`<div class="top"><b>${scoreText(e.score)}</b><div><div class="who"><strong>${esc(title(e))}</strong><span>${esc(e.subtitle)}</span></div><small>${metaHTML({ ...e, subtitle: '' })}</small></div></div>
         ${e.comment ? `<p>${esc(opening(e, 50, 130))}</p>` : ''}
         <button type="button" data-id="${esc(e.id)}">Read more</button>${maps ? `<a href="${esc(maps)}" target="_blank" rel="noopener">Google Maps</a>` : ''}`)
       .openOn(map);
@@ -805,12 +835,14 @@ panel.addEventListener('scroll', (ev) => {
   $$('[data-step]', panel).forEach((b) => { b.hidden = b.dataset.step < 0 ? i === 0 : i === ev.target.children.length - 1; });
 }, true);
 
-// Not every Commons photo exists in every width: fall back to the stored one, and hide a photo that fails completely
+// Not every Commons photo exists in every width: go down to the next one, and hide a photo that fails completely
 document.addEventListener('error', (ev) => {
   const img = ev.target;
   if (img.tagName !== 'IMG') return;
-  const stored = img.src.replace(/\/(500|1280)px-/, '/960px-');
-  if (stored !== img.src) img.src = stored; else img.style.visibility = 'hidden';
+  const failed = +(/\/(\d+)px-/.exec(img.currentSrc) || [, 1e5])[1], smaller = img.srcset.split(', ').filter((s) => parseInt(s.split(' ')[1]) < failed);
+  if (img.srcset && smaller.length) img.srcset = smaller.join(', ');
+  else if (img.srcset) img.removeAttribute('srcset');              // the stored width is in `src`
+  else img.style.visibility = 'hidden';
 }, true);
 
 addEventListener('hashchange', route);

@@ -26,10 +26,10 @@
     "tags": [
       "Fish & chips",
       "British",
-      "Chippy",
-      "Cod",
-      "Curry sauce",
-      "Near Hyde Park"
+      "Great sauces",
+      "Near a landmark",
+      "Seafood",
+      "Great value"
     ]
   },
   {
@@ -61,7 +61,9 @@
       "Chinese",
       "Date spot",
       "Chinatown",
-      "Set menu"
+      "Set menu",
+      "Duck",
+      "Nice atmosphere"
     ]
   },
   {
@@ -76,7 +78,10 @@
     "tags": [
       "Turkish",
       "Döner",
-      "Künefe"
+      "Künefe",
+      "Baklava",
+      "Near station/airport",
+      "Crowded"
     ]
   },
   {
@@ -91,7 +96,10 @@
     "tags": [
       "Asian",
       "Vietnamese",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Takeaway",
+      "Few seats",
+      "Great value"
     ]
   },
   {
@@ -106,7 +114,8 @@
     "tags": [
       "Uyghur",
       "Laghmen",
-      "Kazan kebap"
+      "Noodles",
+      "Cool interior"
     ]
   },
   {
@@ -116,12 +125,11 @@
     "subtitle": "Freiburg im Breisgau, Germany",
     "maps_url": "https://www.google.com/maps/place/Il+Gusto/data=!4m2!3m1!1s0x47911c9ed5ec8c17:0x705d708448687a3e",
     "comment": "Tried out their margarita pizza, regular price is definitely not worth it but had a discount for that day, not the worst for the price (7 euros) but doesn't offer much over frozen pizzas.",
-    "score": 5,
+    "score": 4.5,
     "price": 2,
     "tags": [
       "Pizza",
-      "Italian",
-      "Margherita"
+      "Italian"
     ]
   },
   {
@@ -134,10 +142,10 @@
     "score": 7.4,
     "price": 1,
     "tags": [
-      "Other",
       "Bakery",
-      "Pastry",
-      "Too Good To Go"
+      "Pastries",
+      "Takeaway",
+      "Great value"
     ]
   },
   {
@@ -147,11 +155,12 @@
     "subtitle": "Reutlingen, Germany",
     "maps_url": "https://www.google.com/maps/place/NUA+-+Caf%C3%A9+am+Markt+Reutlingen/data=!4m2!3m1!1s0x4799f215e0d54dc5:0x840bf966f267943c",
     "comment": "Very mid icecream at a good location and good price",
-    "score": 5.9,
+    "score": 5.5,
     "price": 1,
     "tags": [
       "Ice cream",
-      "Cafe"
+      "Cafe",
+      "Great value"
     ]
   },
   {
@@ -166,10 +175,9 @@
     "tags": [
       "Asian",
       "Vietnamese",
-      "Banh mi",
       "Sandwich",
       "Takeaway",
-      "Asian market"
+      "Inside a store"
     ]
   },
   {
@@ -199,7 +207,8 @@
       "Turkish",
       "Tantuni",
       "Köfte",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Great service"
     ]
   },
   {
@@ -214,7 +223,9 @@
     "tags": [
       "Ice cream",
       "Cafe",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Great value",
+      "Cozy"
     ]
   },
   {
@@ -230,7 +241,10 @@
       "Asian",
       "Japanese",
       "Ramen",
-      "Date spot"
+      "Date spot",
+      "Vegan options",
+      "Book ahead",
+      "Nice atmosphere"
     ]
   },
   {
@@ -245,8 +259,9 @@
     "tags": [
       "Döner",
       "Yaprak döner",
-      "Turkish tea",
-      "Handmade yufka"
+      "Tea",
+      "Handmade",
+      "Yufka"
     ]
   },
   {
@@ -260,7 +275,10 @@
     "price": 1,
     "tags": [
       "Burger",
-      "Student discount"
+      "Student friendly",
+      "Central",
+      "Great value",
+      "Great service"
     ]
   },
   {
@@ -276,7 +294,22 @@
       "Asian",
       "Japanese",
       "Ramen",
-      "Reservation recommended"
+      "Book ahead",
+      "Authentic",
+      "Michelin listed",
+      "Themed"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Kodawari_Ramen%2C_29_Rue_Mazarine%2C_75006_Paris%2C_France_003.jpg/960px-Kodawari_Ramen%2C_29_Rue_Mazarine%2C_75006_Paris%2C_France_003.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Kodawari Ramen, 29 Rue Mazarine, 75006 Paris, France 003",
+        "author": "Guilhem Vellut from Paris, France",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Kodawari_Ramen,_29_Rue_Mazarine,_75006_Paris,_France_003.jpg",
+        "width": 5472
+      }
     ]
   },
   {
@@ -292,7 +325,8 @@
       "Pasta",
       "Italian",
       "Date spot",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Central"
     ]
   },
   {
@@ -306,7 +340,10 @@
     "price": 2,
     "tags": [
       "Ice cream",
-      "Near Duomo"
+      "Near a landmark",
+      "Gelato",
+      "Takeaway",
+      "Unusual flavours"
     ]
   },
   {
@@ -316,12 +353,16 @@
     "subtitle": "Milan, Italy",
     "maps_url": "https://www.google.com/maps/place/Cesarino/data=!4m2!3m1!1s0x4786c76c16db2153:0xe65b6bdf26a585d4",
     "comment": "Right next to duomo, actually very tasty sandwich the bread was very fresh with high quality ingredients and nice atmosphere, prices are okay too would recommend.",
-    "score": 8,
+    "score": 7.7,
     "price": 2,
     "tags": [
       "Sandwich",
       "Italian",
-      "Near Duomo"
+      "Near a landmark",
+      "Handmade",
+      "Few seats",
+      "Great value",
+      "Nice atmosphere"
     ]
   },
   {
@@ -331,12 +372,13 @@
     "subtitle": "Varenna, Italy",
     "maps_url": "https://www.google.com/maps/place/My+Friends+Pizza/data=!4m2!3m1!1s0x47841761e51be5ff:0xfde6861695b2ac3",
     "comment": "I guess the only place at Varenna with reasonable price, not the best tasting pizza in Italy but you get what you paid for, no place to sit nearby.",
-    "score": 6,
+    "score": 5.5,
     "price": 1,
     "tags": [
       "Pizza",
       "Italian",
-      "Takeaway"
+      "Takeaway",
+      "Great value"
     ]
   },
   {
@@ -350,7 +392,8 @@
     "price": 2,
     "tags": [
       "Ice cream",
-      "Pistachio"
+      "Pistachio",
+      "Gelato"
     ]
   },
   {
@@ -366,7 +409,9 @@
       "Italian",
       "Cafe",
       "Outdoor seating",
-      "Burger"
+      "Burger",
+      "Great value",
+      "Nice atmosphere"
     ]
   },
   {
@@ -379,13 +424,12 @@
     "score": 8.7,
     "price": 2,
     "tags": [
-      "Other",
       "Bakery",
-      "Pastry",
+      "Pastries",
       "Croissant",
       "Coffee",
-      "Pistachio croissant",
-      "Near Lake Como"
+      "Pistachio",
+      "Near a landmark"
     ]
   },
   {
@@ -402,7 +446,8 @@
       "Cafe",
       "Coffee",
       "Croissant",
-      "Near Lake Como"
+      "Near a landmark",
+      "Takeaway"
     ]
   },
   {
@@ -416,7 +461,8 @@
     "comment": "Nice ingredients, but nothing too crazy and a little bit crowded, there are probably better options in Rome.",
     "tags": [
       "Sandwich",
-      "Italian"
+      "Italian",
+      "Crowded"
     ]
   },
   {
@@ -430,7 +476,6 @@
     "price": 3,
     "tags": [
       "Kebap & meat",
-      "Adana kebap",
       "Turkish",
       "Charcoal grill",
       "Authentic"
@@ -450,7 +495,8 @@
       "Italian",
       "Historic",
       "Long queue",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Authentic"
     ]
   },
   {
@@ -460,10 +506,11 @@
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/IssWas/data=!4m2!3m1!1s0x4799fad300b6aaab:0x56500467e2f9c3b5",
     "comment": "Your average German döner place, not the worst but there are definitely better places out there, atmosphere is not the greatest, vegetables were fresh.",
-    "score": 6,
+    "score": 5.7,
     "price": 2,
     "tags": [
-      "Döner"
+      "Döner",
+      "German döner"
     ]
   },
   {
@@ -478,7 +525,9 @@
     "tags": [
       "Fast food",
       "Burger",
-      "Fries"
+      "Fries",
+      "Chain",
+      "Great value"
     ]
   },
   {
@@ -492,7 +541,8 @@
     "price": 3,
     "tags": [
       "Pasta",
-      "Takeaway"
+      "Takeaway",
+      "Italian"
     ]
   },
   {
@@ -502,10 +552,11 @@
     "subtitle": "Bruges, Belgium",
     "maps_url": "https://www.google.com/maps/place/The+Potato+Bar/data=!4m2!3m1!1s0x47c350da80096ca9:0x752c0d00aee3f4c3",
     "comment": "Below average, not worth given all the better options we have tried before",
-    "score": 4.8,
+    "score": 4.1,
     "price": 3,
     "tags": [
-      "Fries"
+      "Fries",
+      "Vegan options"
     ]
   },
   {
@@ -520,8 +571,8 @@
     "tags": [
       "Breakfast",
       "Garden",
-      "Photogenic",
-      "Long queue"
+      "Long queue",
+      "Nice atmosphere"
     ]
   },
   {
@@ -535,7 +586,8 @@
     "price": 3,
     "tags": [
       "Other",
-      "Poké"
+      "Central",
+      "Cool interior"
     ]
   },
   {
@@ -551,7 +603,9 @@
       "Dessert",
       "Waffles",
       "Ice cream",
-      "Takeaway"
+      "Takeaway",
+      "Belgian",
+      "Chain"
     ]
   },
   {
@@ -566,7 +620,9 @@
     "tags": [
       "Pizza",
       "Neapolitan",
-      "Italian"
+      "Italian",
+      "Few seats",
+      "Book ahead"
     ]
   },
   {
@@ -581,12 +637,14 @@
     "tags": [
       "Asian",
       "Chinese",
-      "Noodle soup",
+      "Noodles",
+      "Soup",
       "Beef",
       "Chinatown",
       "Hole in the wall",
-      "Chili oil",
-      "Large portions"
+      "Great sauces",
+      "Large portions",
+      "Great value"
     ]
   },
   {
@@ -596,7 +654,7 @@
     "subtitle": "Antwerp, Belgium",
     "maps_url": "https://www.google.com/maps/place/Beni+Falafel/data=!4m2!3m1!1s0x47c3f71e858a11e7:0xd87cf2a51a854eb3",
     "comment": "Probably the best falafel I have eaten, atmosphere is very fresh and soft too. Slightly above average pricing but would definitely recommend trying it out.",
-    "score": 8.6,
+    "score": 8.3,
     "price": 3,
     "tags": [
       "Vegetarian",
@@ -610,15 +668,15 @@
     "subtitle": "Ochtrup, Germany",
     "maps_url": "https://www.google.com/maps/place/Restaurant+Odysseus/data=!4m2!3m1!1s0x47b839eb1b495509:0xf4887ff04dce1ec0",
     "comment": "My favourite place in Europe so far, everything about it is close to perfect. Their shared platter comes with multiple different meat variations with candle heat below and all of them are great. I don't like pork and prefer to avoid mostly, but their pork gyro that they lay at the bottom is the tastiest I have tried, and as a Turkish competitive yaprak döner taster would recommend it. Their open bar has the freshest greens, orange and olives I found in Europe that come from Greece and they serve small Ouzo shots to cleanse the palate. The owner Niko is a very cool guy and welcomed us each time, interior is very spacious and fresh with outdoor seating options in a cool little square. I went there regularly during my exchange at Enschede (2024 summer), wish I could continue eating there. The only downside is its at a very random location and I doubt any tourist would be within 100 km of this place",
-    "score": 10,
+    "score": 9.9,
     "price": 1,
     "tags": [
       "Greek",
       "Gyro",
-      "Grill",
-      "Ouzo",
-      "Shared platter",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Buffet",
+      "Great service",
+      "Cool interior"
     ]
   },
   {
@@ -672,10 +730,12 @@
     "subtitle": "Bonn, Germany",
     "maps_url": "https://www.google.com/maps/place/L'Osteria+Bonn+In+der+S%C3%BCrst/data=!4m2!3m1!1s0x47bee12c45f159cd:0x4236f73abdd9020c",
     "comment": "Expensive, not tasty but good location and good atmosphere, wouldn't go again",
-    "score": 5.2,
+    "score": 3.9,
     "price": 3,
     "tags": [
-      "Italian"
+      "Italian",
+      "Chain",
+      "Nice atmosphere"
     ]
   },
   {
@@ -707,7 +767,7 @@
       "Japanese",
       "Ramen",
       "Little Tokyo",
-      "Teriyaki ramen"
+      "Chain"
     ]
   },
   {
@@ -721,7 +781,9 @@
     "price": 3,
     "tags": [
       "Burger",
-      "Car-themed"
+      "Themed",
+      "Outdoor seating",
+      "Cool interior"
     ]
   },
   {
@@ -731,10 +793,11 @@
     "subtitle": "Krefeld, Germany",
     "maps_url": "https://www.google.com/maps/place/Mevlana+Restaurant+Krefeld/data=!4m2!3m1!1s0x47b8b1b7b7394edd:0x901017823ce273cb",
     "comment": "Very average german döner, just a quick grab if you are hungry, nothing too significantly positive or negative about it",
-    "score": 5.7,
+    "score": 5.1,
     "price": 1,
     "tags": [
-      "Döner"
+      "Döner",
+      "German döner"
     ]
   },
   {
@@ -748,7 +811,8 @@
     "price": 2,
     "tags": [
       "Döner",
-      "Yufka"
+      "Yufka",
+      "German döner"
     ]
   },
   {
@@ -761,7 +825,8 @@
     "score": 6,
     "price": 2,
     "tags": [
-      "Döner"
+      "Döner",
+      "German döner"
     ]
   },
   {
@@ -775,7 +840,11 @@
     "price": 3,
     "tags": [
       "Döner",
-      "Yaprak döner"
+      "Yaprak döner",
+      "Few seats",
+      "Out of the way",
+      "Large portions",
+      "Great service"
     ]
   },
   {
@@ -790,7 +859,8 @@
     "tags": [
       "Döner",
       "Yaprak döner",
-      "Yufka"
+      "Yufka",
+      "Great value"
     ]
   },
   {
@@ -804,7 +874,10 @@
     "price": 2,
     "tags": [
       "Döner",
-      "Yaprak döner"
+      "Yaprak döner",
+      "German döner",
+      "Large portions",
+      "Nice atmosphere"
     ]
   },
   {
@@ -819,7 +892,6 @@
     "tags": [
       "Asian",
       "Chinese",
-      "Malatang",
       "Build-your-own"
     ]
   },
@@ -834,7 +906,10 @@
     "price": 3,
     "tags": [
       "Burger",
-      "Gourmet burger"
+      "Gourmet burger",
+      "Beer",
+      "Vegan options",
+      "Nice atmosphere"
     ]
   },
   {
@@ -844,7 +919,7 @@
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/Eethuis+Zeytin/data=!4m2!3m1!1s0x47b8147657f51861:0xa53cb2fbce560226",
     "comment": "An average Turkish place for Netherlands, their döner is bad but rest of the kebap-like items are okay. Not bad to try for the first time, but wouldn't be a regular there.",
-    "score": 6,
+    "score": 5.7,
     "price": 3,
     "tags": [
       "Turkish",
@@ -863,7 +938,7 @@
     "price": 3,
     "tags": [
       "Indian",
-      "Chicken masala"
+      "Chicken"
     ]
   },
   {
@@ -888,11 +963,12 @@
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/D%C3%B6nerMax/data=!4m2!3m1!1s0x47b815d79fd99ea1:0x283d54762af460ed",
     "comment": "Dirt cheap low quality Dutch döner. Ideal to eat at 3 a.m when you are drunk af, accomplishes what it is supposed to do so I guess respect?",
-    "score": 5,
+    "score": 4,
     "price": 1,
     "tags": [
       "Döner",
-      "Late night"
+      "Late night",
+      "Great value"
     ]
   },
   {
@@ -902,10 +978,11 @@
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/Happy+Italy+Enschede/data=!4m2!3m1!1s0x47b81474830fb075:0x956e3d579c0202e2",
     "comment": "Atmosphere is nice but everything else is disappointing, and the price is also a bit high",
-    "score": 5.1,
+    "score": 4.8,
     "price": 3,
     "tags": [
-      "Italian"
+      "Italian",
+      "Chain"
     ]
   },
   {
@@ -919,7 +996,9 @@
     "price": 3,
     "tags": [
       "French",
-      "Cozy"
+      "Cozy",
+      "Wood-fired",
+      "Flammkuchen"
     ]
   },
   {
@@ -929,15 +1008,15 @@
     "subtitle": "Strasbourg, France",
     "maps_url": "https://www.google.com/maps/place/Flam's/data=!4m2!3m1!1s0x4796c85408f0611f:0xee58961897d7e59b",
     "comment": "We ate straight up unlimited flam's there lmao, thought we read the menu wrong but it was actually unlimited flam's for around 12 euro pp which is the same price for a single flam at other places. Interior was also cozy and nice, so what is the catch? I guess they offer this only during Christmas markets but go there during that time period anyways to see the (best?) market in Europe, and you start to wait a bit longer towards 4th-5th flams so good to go, eat, chat and rest. We ordered every single flavour option (so a total of 7 flams?) and they were pretty good too, I guess our most romantic date so far rolling and devouring whole flams competitively. If they didn't remove it just go there and abuse this lol location is also pretty central.",
-    "score": 9.9,
+    "score": 9.7,
     "price": 1,
     "tags": [
       "French",
       "Flammkuchen",
-      "Alsatian",
       "All-you-can-eat",
-      "Christmas market",
-      "Cozy"
+      "Cozy",
+      "Chain",
+      "Date spot"
     ]
   },
   {
@@ -947,10 +1026,11 @@
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Salam+Imbiss+T%C3%BCbingen/data=!4m2!3m1!1s0x4799fad311e78643:0x577f858c1f9e0ddf",
     "comment": "Your average german döner with a little more eastern twist with some spices and herbs, not too much space to sit but has a nice location and always smells when you leave the bus at Nonnenhaus.",
-    "score": 6,
+    "score": 5.9,
     "price": 2,
     "tags": [
-      "Döner"
+      "Döner",
+      "German döner"
     ]
   },
   {
@@ -960,7 +1040,7 @@
     "subtitle": "Tübingen, Germany",
     "maps_url": "https://www.google.com/maps/place/Eiscafe+La+Dolce+Vita/data=!4m2!3m1!1s0x4799fad3c9740449:0xe65e577f1055d5a5",
     "comment": "Just your average german ice cream, at least they have some weird flavours like lime & basil",
-    "score": 6.1,
+    "score": 5.9,
     "price": 2,
     "tags": [
       "Ice cream",
@@ -979,7 +1059,8 @@
     "price": 4,
     "tags": [
       "Döner",
-      "Large portions"
+      "Large portions",
+      "German döner"
     ]
   },
   {
@@ -1008,7 +1089,7 @@
     "tags": [
       "Vegetarian",
       "Falafel",
-      "Vegan"
+      "Vegan options"
     ]
   },
   {
@@ -1038,7 +1119,9 @@
     "tags": [
       "Döner",
       "Yaprak döner",
-      "Yufka"
+      "Yufka",
+      "Few seats",
+      "Often sells out"
     ]
   },
   {
@@ -1051,7 +1134,11 @@
     "score": 7.1,
     "price": 1,
     "tags": [
-      "Vegetarian"
+      "Vegetarian",
+      "Falafel",
+      "Takeaway",
+      "Great value",
+      "Great service"
     ]
   },
   {
@@ -1061,12 +1148,13 @@
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Mamma+Bao+-+Augustenstra%C3%9Fe/data=!4m2!3m1!1s0x479e7505fafba5a7:0x4a9ec116b996196c",
     "comment": "Not terrible, but out of all the asian options in Munich this was one of the weakest ones. Atmosphere is nice and the portions are also relatively large, but wouldn't recommend",
-    "score": 5.5,
+    "score": 5.2,
     "price": 4,
     "tags": [
       "Asian",
       "Bao",
-      "Chinese"
+      "Chinese",
+      "Nice atmosphere"
     ]
   },
   {
@@ -1080,7 +1168,8 @@
     "price": 2,
     "tags": [
       "Döner",
-      "Falafel"
+      "Falafel",
+      "Handmade"
     ]
   },
   {
@@ -1094,9 +1183,12 @@
     "price": 2,
     "tags": [
       "Asian",
-      "Peanut sauce",
+      "Great sauces",
       "Large portions",
-      "Chinese"
+      "Chinese",
+      "Noodles",
+      "Vegan options",
+      "Great value"
     ]
   },
   {
@@ -1112,7 +1204,9 @@
       "Greek",
       "Gyro",
       "Large portions",
-      "Garlic sauce"
+      "Garlicky",
+      "Great sauces",
+      "Great value"
     ]
   },
   {
@@ -1127,7 +1221,8 @@
     "tags": [
       "Asian",
       "Vietnamese",
-      "Japanese"
+      "Japanese",
+      "Great value"
     ]
   },
   {
@@ -1142,7 +1237,9 @@
     "tags": [
       "Uyghur",
       "Laghmen",
-      "Large portions"
+      "Large portions",
+      "Chinese",
+      "Noodles"
     ]
   },
   {
@@ -1157,7 +1254,11 @@
     "tags": [
       "Georgian",
       "Date spot",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Caucasian",
+      "Khachapuri",
+      "Vegan options",
+      "Family-run"
     ]
   },
   {
@@ -1172,7 +1273,9 @@
     "tags": [
       "Asian",
       "Japanese",
-      "Bento"
+      "Bento",
+      "Family-run",
+      "Authentic"
     ]
   },
   {
@@ -1187,8 +1290,10 @@
     "tags": [
       "North European",
       "German",
-      "Goulash",
-      "Near Neuschwanstein"
+      "Near a landmark",
+      "Beer",
+      "Beer garden",
+      "Cool interior"
     ]
   },
   {
@@ -1198,12 +1303,24 @@
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/HANS+IM+GL%C3%9CCK+-+M%C3%9CNCHEN+S%C3%BCdwink/data=!4m2!3m1!1s0x479dd95d8305d0f3:0x41f251bffcd46ebe",
     "comment": "Just your regular \"beyaz yaka silkeleme\" place, very overrated, overpriced, small portions high prices, ambiance looks good/cool when you first enter but seatings are really uncomfortable, overall just bad",
-    "score": 3.8,
+    "score": 3.2,
     "price": 4,
     "tags": [
       "Fast food",
       "Burger",
       "Chain"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/13.7.20_Munchen_089_%2850113880228%29.jpg/960px-13.7.20_Munchen_089_%2850113880228%29.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "13.7.20 Munchen 089 (50113880228)",
+        "author": "Donald Judge",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:13.7.20_Munchen_089_(50113880228).jpg",
+        "width": 5472
+      }
     ]
   },
   {
@@ -1218,7 +1335,7 @@
     "tags": [
       "Other",
       "Soup",
-      "Market"
+      "Food hall"
     ]
   },
   {
@@ -1233,9 +1350,10 @@
     "tags": [
       "North European",
       "German",
-      "Franconian",
-      "Traditional",
-      "Near the castle"
+      "Authentic",
+      "Near a landmark",
+      "Great value",
+      "Nice atmosphere"
     ]
   },
   {
@@ -1244,13 +1362,15 @@
     "lng": 11.564575,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Bombay+Indien+Grill/data=!4m2!3m1!1s0x479e75f2c7690fbb:0x6f4772c7383eb332",
-    "score": 8.6,
+    "score": 7.8,
     "price": 1,
     "comment": "Dirt cheap and didn't \"midemizi bozmak\" even though it was pretty spicy, also pretty tasty too. One of the best budget places, no seating but museum garden closeby has nice benches. Unironically would be a regular there probably if lived longer in Munich",
     "tags": [
       "Indian",
       "Takeaway",
-      "Spicy"
+      "Spicy",
+      "Few seats",
+      "Great value"
     ]
   },
   {
@@ -1259,13 +1379,14 @@
     "lng": 11.56328,
     "subtitle": "Munich, Germany",
     "maps_url": "https://www.google.com/maps/place/Kentucky+Fried+Chicken/data=!4m2!3m1!1s0x479e75f7656ced53:0x4010260b3440a326",
-    "score": 4.5,
+    "score": 3.7,
     "price": 2,
     "comment": "Wanted to add a KFC to this list, for some reason KFC might be the only chain that has better food in Turkiye lmao",
     "tags": [
       "Fast food",
       "Fried chicken",
-      "Chain"
+      "Chain",
+      "Chicken"
     ]
   },
   {
@@ -1281,7 +1402,9 @@
       "North European",
       "German",
       "Beer garden",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Beer",
+      "Nice atmosphere"
     ]
   },
   {
@@ -1297,7 +1420,10 @@
       "North European",
       "German",
       "Lunch",
-      "Student-friendly"
+      "Student friendly",
+      "Great value",
+      "Book ahead",
+      "Nice atmosphere"
     ]
   },
   {
@@ -1313,7 +1439,8 @@
       "Fast food",
       "Burger",
       "Chain",
-      "Garden"
+      "Garden",
+      "Great view"
     ]
   },
   {
@@ -1327,7 +1454,7 @@
     "price": 2,
     "tags": [
       "Middle Eastern",
-      "Shawarma"
+      "Few seats"
     ]
   },
   {
@@ -1341,7 +1468,8 @@
     "price": 2,
     "tags": [
       "Döner",
-      "Yaprak döner"
+      "Yaprak döner",
+      "Handmade"
     ]
   },
   {
@@ -1356,7 +1484,7 @@
     "tags": [
       "Asian",
       "Pho",
-      "Crispy duck",
+      "Duck",
       "Vietnamese"
     ]
   },
@@ -1373,7 +1501,9 @@
       "Asian",
       "Ramen",
       "Chain",
-      "Japanese"
+      "Japanese",
+      "Chinese",
+      "Nice atmosphere"
     ]
   },
   {
@@ -1389,7 +1519,20 @@
       "Fast food",
       "Burger",
       "Chain"
-    ]
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Paper-bag-with-three-mcdonalds-hamburgers.jpg/960px-Paper-bag-with-three-mcdonalds-hamburgers.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Paper-bag-with-three-mcdonalds-hamburgers",
+        "author": "些細な日常",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Paper-bag-with-three-mcdonalds-hamburgers.jpg",
+        "width": 6000
+      }
+    ],
+    "shows": "McDonald's burgers to go"
   },
   {
     "name": "Restaurant Gao",
@@ -1404,7 +1547,8 @@
       "Asian",
       "Buffet",
       "Lunch",
-      "All-you-can-eat"
+      "All-you-can-eat",
+      "Great value"
     ]
   },
   {
@@ -1417,7 +1561,8 @@
     "score": 6,
     "price": 3,
     "tags": [
-      "Döner"
+      "Döner",
+      "German döner"
     ]
   },
   {
@@ -1432,7 +1577,8 @@
     "tags": [
       "Asian",
       "Vietnamese",
-      "Street food"
+      "Street food",
+      "Bao"
     ]
   },
   {
@@ -1442,11 +1588,12 @@
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Mu%C3%A0+Caddebostan+(Mu%C3%A0+Gelatieri+d'italia)/data=!4m2!3m1!1s0x14cac709fb922d8b:0x41866e0f2e153531",
     "comment": "Very expensive, below average tastewise. Small interior that is not very inviting, wouldn't recommend",
-    "score": 3.7,
+    "score": 2.9,
     "price": 4,
     "tags": [
       "Ice cream",
-      "Italian"
+      "Italian",
+      "Gelato"
     ]
   },
   {
@@ -1460,7 +1607,8 @@
     "price": 3,
     "tags": [
       "Döner",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Turkish"
     ]
   },
   {
@@ -1474,7 +1622,8 @@
     "comment": "German style döner (so fully kıyma) at a nice location, their sauces and ingredients were fresh with average bread, overall an okay quick bite especially if you are around the university there",
     "tags": [
       "Döner",
-      "German style"
+      "German döner",
+      "Turkish"
     ]
   },
   {
@@ -1488,7 +1637,11 @@
     "comment": "Relatively upscale kebap place, spacious and clean ambiance and the service is high quality. The meats are tasty and with okay prices. The only downside is its location - at an unpleasant neighborhood but if you are around that are definitely worth a try",
     "tags": [
       "Kebap & meat",
-      "Upscale"
+      "Upscale",
+      "Künefe",
+      "Great service",
+      "Cool interior",
+      "Turkish"
     ]
   },
   {
@@ -1503,7 +1656,9 @@
     "tags": [
       "Turkish",
       "Mantı",
-      "Garlicky"
+      "Garlicky",
+      "Out of the way",
+      "Crowded"
     ]
   },
   {
@@ -1512,16 +1667,18 @@
     "lng": 28.987084,
     "subtitle": "Şişli, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Mahir+Lokantas%C4%B1/data=!4m2!3m1!1s0x14cab711e55eb8cb:0xd89f76d4b565162b",
-    "score": 8,
+    "score": 7.9,
     "price": 4,
     "comment": "One of the most popular restaurants in Istanbul needs no introduction. The line is very long and prices are high, but they had by far the best içli köfte I have ever eaten. Ambiance is nice but they definitely need to expand their location, it can take 2+ hours with the initial queue outside. They have pide fırını so their lahmacun is tasty and crispy, they use meat for their çiğköfte and it was again very tasty, but not worth the price and the wait. Overall would recommend if you come across at an empty time to try their içliköfte",
     "tags": [
       "Turkish",
       "Lokanta",
-      "İçli köfte",
+      "Köfte",
       "Lahmacun",
       "Çiğköfte",
-      "Long queue"
+      "Long queue",
+      "Nice atmosphere",
+      "Michelin listed"
     ]
   },
   {
@@ -1538,7 +1695,12 @@
       "Cocktails",
       "Pizza",
       "Upscale",
-      "Duck"
+      "Duck",
+      "Great sauces",
+      "Börek",
+      "Mantı",
+      "Date spot",
+      "Nice atmosphere"
     ]
   },
   {
@@ -1553,7 +1715,13 @@
     "tags": [
       "Kebap & meat",
       "Cağ kebap",
-      "Car needed"
+      "Car recommended",
+      "Out of the way",
+      "Great value",
+      "Crowded",
+      "Authentic",
+      "Regional speciality",
+      "Turkish"
     ]
   },
   {
@@ -1567,10 +1735,12 @@
     "comment": "Another one of the popular spots on social media, their fumed salmon sandwich is pretty tasty and felt high quality, but no place to sit around and is somewhat crowded. Price is above average for what it offers, overall worth trying if you are around Istiklal caddesi",
     "tags": [
       "Sandwich",
-      "Fish",
-      "Smoked salmon",
+      "Seafood",
       "Takeaway",
-      "Near İstiklal"
+      "Near a landmark",
+      "Few seats",
+      "Crowded",
+      "Social media hype"
     ]
   },
   {
@@ -1587,7 +1757,10 @@
       "Dürüm",
       "Street food",
       "Hole in the wall",
-      "Bourdain visited"
+      "Celebrity link",
+      "Great value",
+      "Ciğer",
+      "Turkish"
     ]
   },
   {
@@ -1604,7 +1777,9 @@
       "Çiğköfte",
       "Street food",
       "Social media hype",
-      "Large portions"
+      "Large portions",
+      "Great value",
+      "Student friendly"
     ]
   },
   {
@@ -1621,7 +1796,9 @@
       "Noodles",
       "Hand-pulled noodles",
       "Spicy",
-      "Uyghur"
+      "Uyghur",
+      "Out of the way",
+      "Great value"
     ]
   },
   {
@@ -1636,7 +1813,10 @@
     "tags": [
       "Döner",
       "Yaprak döner",
-      "Often sells out"
+      "Often sells out",
+      "Few seats",
+      "Crowded",
+      "Turkish"
     ]
   },
   {
@@ -1651,7 +1831,9 @@
     "tags": [
       "Breakfast",
       "Garden",
-      "Unlimited"
+      "All-you-can-eat",
+      "Crowded",
+      "Turkish"
     ]
   },
   {
@@ -1660,11 +1842,10 @@
     "lng": 29.055038,
     "subtitle": "Üsküdar, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Kirpi/data=!4m2!3m1!1s0x14cac7fa86b00035:0xef0794468c7f2473",
-    "score": 4.8,
+    "score": 3.7,
     "price": 4,
     "comment": "Just your average AVM \"I-have-a-large-cool-interior-but-taste-and-prices-are-bad\" spot at an AVM, not the worst out there but no one would recommend for any kind of food",
     "tags": [
-      "Other",
       "Cafe",
       "In a mall"
     ]
@@ -1681,7 +1862,12 @@
     "tags": [
       "Döner",
       "Yaprak döner",
-      "Car recommended"
+      "Car recommended",
+      "Wood-fired",
+      "Long queue",
+      "Crowded",
+      "Celebrity link",
+      "Turkish"
     ]
   },
   {
@@ -1697,7 +1883,9 @@
       "Kebap & meat",
       "Ciğer",
       "Meze",
-      "Car recommended"
+      "Car recommended",
+      "Great value",
+      "Turkish"
     ]
   },
   {
@@ -1713,7 +1901,9 @@
       "Bosnian",
       "Börek",
       "Mantı",
-      "Handmade"
+      "Handmade",
+      "Cozy",
+      "Family-run"
     ]
   },
   {
@@ -1726,7 +1916,8 @@
     "price": 4,
     "comment": "An upscale yet small sandwich-shop-like place in an expensive neighborhood. They have some interesting combinations for their sandwiches and the ingredients felt fresh, but the portions were small and very expensive. Also I received my first visa rejection mail here so I kind of associate it with an overall negative vibe lol",
     "tags": [
-      "Sandwich"
+      "Sandwich",
+      "Tiramisu"
     ]
   },
   {
@@ -1740,7 +1931,9 @@
     "comment": "One of the best Neapolitan pizzas I tried in Istanbul, both their classic Margherita and pistachio-burrata pizzas were very delicious. High quality ingredients with a nice Neapolitan crust thanks to their pizza oven. Portions are also okay, but prices are relatively high and there is very little space to sit",
     "tags": [
       "Pizza",
-      "Neapolitan"
+      "Neapolitan",
+      "Italian",
+      "Pistachio"
     ]
   },
   {
@@ -1749,12 +1942,14 @@
     "lng": 28.975717,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Ficcin+Restaurant/data=!4m2!3m1!1s0x14cab75ffbe62c6f:0x666ddddb1f030713",
-    "score": 5,
+    "score": 4.8,
     "price": 4,
     "comment": "Had very high expectations here (because of Burak) but disappointed us. Tries to be an upscale Caucassian restaurant, got the high price part right but not so much on the service and taste part. Most of the things we ordered were bland and portions were small. It took them so long to prepare our dish, very little place to sit and crowded & cramped. Burak said it used to be better, so maybe ownership was changed but overall would not recommend",
     "tags": [
       "Caucasian",
-      "Upscale"
+      "Upscale",
+      "Few seats",
+      "Crowded"
     ]
   },
   {
@@ -1768,10 +1963,11 @@
     "comment": "One of the random balık ekmek/ dürüm spots near the Bosphorus. Wouldn't disappoint but nothing too significant, if you don't know better places to try it won't disappoint",
     "tags": [
       "Turkish",
-      "Balık ekmek",
+      "Balık dürüm",
       "Dürüm",
-      "Fish",
-      "Near the Bosphorus"
+      "Seafood",
+      "Near a landmark",
+      "By the water"
     ]
   },
   {
@@ -1786,8 +1982,12 @@
     "tags": [
       "Kebap & meat",
       "Cağ kebap",
-      "Wood fire",
-      "Lamb"
+      "Wood-fired",
+      "Lamb",
+      "Great service",
+      "Cool interior",
+      "Regional speciality",
+      "Turkish"
     ]
   },
   {
@@ -1802,7 +2002,8 @@
     "tags": [
       "Italian",
       "Pizza",
-      "Tiramisu"
+      "Tiramisu",
+      "Celebrity link"
     ]
   },
   {
@@ -1830,8 +2031,19 @@
     "comment": "Nostalgic Boza place, founded in 18th century, sources say Atatürk also drank there. It is something like a thick fermented wheat drink with a lot of cinnamon on top. Overall a nice little historic experience in the historical peninsula",
     "tags": [
       "Drink",
-      "Boza",
       "Historic"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Boza_in_Vefa_%286385861403%29.jpg/960px-Boza_in_Vefa_%286385861403%29.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Boza in Vefa (6385861403)",
+        "author": "William Neuheisel from DC, US",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Boza_in_Vefa_(6385861403).jpg",
+        "width": 3456
+      }
     ]
   },
   {
@@ -1845,8 +2057,19 @@
     "comment": "Just in front of Vefa bozacısı, just go there and witness the history",
     "tags": [
       "Drink",
-      "Gazoz",
-      "Historic"
+      "Great value"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Sevda_Gazozcusu_bottle_collection_Istanbul_2026.jpg/960px-Sevda_Gazozcusu_bottle_collection_Istanbul_2026.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Sevda Gazozcusu bottle collection Istanbul 2026",
+        "author": "Furkan Akkurt",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Sevda_Gazozcusu_bottle_collection_Istanbul_2026.jpg",
+        "width": 1920
+      }
     ]
   },
   {
@@ -1855,14 +2078,15 @@
     "lng": 28.981072,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Az+Cok+Thai+%2F+Thai+Street+Food/data=!4m2!3m1!1s0x14cab7619058ce2d:0x9f2f8a734836c6bd",
-    "score": 6.2,
+    "score": 6.3,
     "price": 4,
     "comment": "Authentic Thai place and the interior design is very well done. Their food was tasty, slightly oily and it needs way more spice given that it is a Thai restaurant. Location is a bit inconvenient, but would overall recommend if you like east Asian cuisine. I received my acceptance from Tübingen while I was eating lunch here, so it has a special place in my heart lol",
     "tags": [
       "Asian",
       "Thai",
       "Street food",
-      "Authentic"
+      "Authentic",
+      "Cool interior"
     ]
   },
   {
@@ -1871,15 +2095,15 @@
     "lng": 28.978661,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Sokak+Lezzeti+Tarihi+Bal%C4%B1k+D%C3%BCr%C3%BCmc%C3%BC+Mehmet+Usta/data=!4m2!3m1!1s0x14cab9dda9f1b0fb:0xf35f3649e59f506d",
-    "score": 8.8,
+    "score": 8.6,
     "price": 2,
     "comment": "First time I tried balık dürüm and it definitely deserves its hype. Grilled mackerel inside yufka with greens and red chili flakes, and it is coated with grape molasses which gives a very distinct and flavorful taste. I bet there would be better places to eat balık dürüm, but giving my point purely based on the concept, one of my new favourite streetfoods out there (your hands get very dirty tho, but we are in Turkiye so at least we get some wet wipes with our food)",
     "tags": [
       "Turkish",
       "Balık dürüm",
       "Street food",
-      "Fish",
-      "Mackerel"
+      "Seafood",
+      "Social media hype"
     ]
   },
   {
@@ -1893,7 +2117,10 @@
     "comment": "Reasonable prices, a lot of traditional Turkish soup and kebap options. Service was fast, prices and portions are fair, just an overall solid option",
     "tags": [
       "Kebap & meat",
-      "Soup"
+      "Soup",
+      "Great value",
+      "Great service",
+      "Turkish"
     ]
   },
   {
@@ -1908,9 +2135,14 @@
     "tags": [
       "Kebap & meat",
       "Köfte",
-      "İnegöl köfte",
       "Charcoal grill",
-      "Historic"
+      "Historic",
+      "Great sauces",
+      "Central",
+      "Great service",
+      "Family-run",
+      "Regional speciality",
+      "Turkish"
     ]
   },
   {
@@ -1919,14 +2151,15 @@
     "lng": 29.028895,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Village+Coffee+%2B+Eatery/data=!4m2!3m1!1s0x14cab86eac1d75c3:0xe071c9675ece6435",
-    "score": 6,
+    "score": 5.8,
     "price": 3,
     "comment": "Cute little cafe in Kadıköy, nothing significant",
     "tags": [
       "Drink",
       "Cafe",
       "Coffee",
-      "Brunch"
+      "Brunch",
+      "Garden"
     ]
   },
   {
@@ -1940,8 +2173,9 @@
     "comment": "The most overpriced kebap restaurant I have tried in Istanbul. Tastewise its actually not bad, but definitely not worth its price, also located at a very random location that you can access only by car",
     "tags": [
       "Kebap & meat",
-      "Mangal",
-      "Car needed"
+      "Car recommended",
+      "Out of the way",
+      "Turkish"
     ]
   },
   {
@@ -1956,7 +2190,8 @@
     "tags": [
       "Kebap & meat",
       "Cağ kebap",
-      "Iftar menu"
+      "Great value",
+      "Turkish"
     ]
   },
   {
@@ -1965,7 +2200,7 @@
     "lng": 28.973914,
     "subtitle": "Beyoğlu, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Antiochia/data=!4m2!3m1!1s0x14cab9e0dcd98697:0xc915fef4eac14a29",
-    "score": 6,
+    "score": 5.8,
     "price": 4,
     "comment": "Upscale place, ideal for celebrations and dates. Overpriced but expected from a place like that but I bet there are better places around that location",
     "tags": [
@@ -1973,7 +2208,7 @@
       "Hatay cuisine",
       "Upscale",
       "Date spot",
-      "Celebrations"
+      "Regional speciality"
     ]
   },
   {
@@ -1986,7 +2221,10 @@
     "price": 2,
     "comment": "Very average döner, feels like a slight step above chain places. Not so much space to sit, meat itself is not bad but other ingredients and the bread feels meh. Price was okay",
     "tags": [
-      "Döner"
+      "Döner",
+      "Lahmacun",
+      "Pide",
+      "Turkish"
     ]
   },
   {
@@ -1995,7 +2233,7 @@
     "lng": 29.025233,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Chinese+%26+Sushi+Express/data=!4m2!3m1!1s0x14cab860d3643f87:0xad75c6b7b6fbc25f",
-    "score": 5.7,
+    "score": 5,
     "price": 3,
     "comment": "Just your average chain asian place in Istanbul, not too much flavour, nothing is too high quality and prices are more than how it should be. We need to step up our asian game in Istanbul guys cmon",
     "tags": [
@@ -2016,7 +2254,9 @@
     "comment": "A nice Uyghur restaurant with cool owners, food was well spiced and hand pulled noodles are cooked well. Overall one of the better Uyghur places I have tried, slightly expensive but would recommend if you are around that area",
     "tags": [
       "Uyghur",
-      "Hand-pulled noodles"
+      "Hand-pulled noodles",
+      "Noodles",
+      "Great service"
     ]
   },
   {
@@ -2029,7 +2269,8 @@
     "price": 3,
     "comment": "A very average neighborhood döner place. There is nothing too significant about it, won't disappoint you but wouldn't recommend to someone explicitly either",
     "tags": [
-      "Döner"
+      "Döner",
+      "Turkish"
     ]
   },
   {
@@ -2043,8 +2284,9 @@
     "comment": "The definition of \"esnaf lokantası\" - I was never sad to eat there during lunch at our workplace, and they have different varieties of classical Turkish dishes, most of them are pretty tasty too with a reasonable price",
     "tags": [
       "Turkish",
-      "Esnaf lokantası",
-      "Lunch"
+      "Lokanta",
+      "Lunch",
+      "Great value"
     ]
   },
   {
@@ -2058,7 +2300,10 @@
     "comment": "A more professional take on classical \"esnaf lokantası\". Very good prices and portions and almost everything they cook is tasty. Good interior with multiple seating options and tea offerings too",
     "tags": [
       "Turkish",
-      "Esnaf lokantası"
+      "Lokanta",
+      "Tea",
+      "Great value",
+      "Large portions"
     ]
   },
   {
@@ -2072,7 +2317,6 @@
     "comment": "One of the coolest interior designs I've seen from a cafe. Their souffle is very tasty, well baked outside with runny inside, but pretty expensive for its size",
     "tags": [
       "Dessert",
-      "Soufflé",
       "Cafe",
       "Cool interior"
     ]
@@ -2088,11 +2332,10 @@
     "comment": "A chain place for Kayseri cuisine. A good place to use your Sodexo and try some mantı and other Kayseri dishes, but nothing too significant and wouldn't explicitly recommend",
     "tags": [
       "Turkish",
-      "Kayseri cuisine",
+      "Regional speciality",
       "Mantı",
       "Chain",
-      "In a mall",
-      "Sodexo"
+      "In a mall"
     ]
   },
   {
@@ -2123,7 +2366,7 @@
     "tags": [
       "Vegetarian",
       "Falafel",
-      "Mücver"
+      "Meze"
     ]
   },
   {
@@ -2146,14 +2389,14 @@
     "lng": 29.626923,
     "subtitle": "Şile, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Vanilya+Sile/data=!4m2!3m1!1s0x409e337aee413e71:0xb6c6a5accc48bf53",
-    "score": 8.9,
+    "score": 8.4,
     "price": 3,
     "comment": "One of the best views for a caffee I have seen. Their San Sebastian is one of the best I have tasted as well. If you are in Şile, definitely worth giving a try wouldn't disappoint, only downside is its slightly expensive but worth it",
     "tags": [
       "Dessert",
       "Cafe",
-      "View",
-      "San Sebastian cheesecake"
+      "Great view",
+      "Cake"
     ]
   },
   {
@@ -2162,12 +2405,13 @@
     "lng": 29.304874,
     "subtitle": "Pendik, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Ismail+Usta+Kokore%C3%A7/data=!4m2!3m1!1s0x14cada391db26427:0x8fc952b324e0fb97",
-    "score": 6,
+    "score": 5.3,
     "price": 2,
     "comment": "The only kokoreç I have eaten in my life, but my friends say its a good place so there is that. It is just a small shop next to the door with good prices, so if you are around there try it why not",
     "tags": [
       "Turkish",
-      "Kokoreç"
+      "Few seats",
+      "Great value"
     ]
   },
   {
@@ -2182,8 +2426,7 @@
     "tags": [
       "Asian",
       "Japanese",
-      "Sushi",
-      "Delivery"
+      "Sushi"
     ]
   },
   {
@@ -2198,7 +2441,9 @@
     "tags": [
       "Dessert",
       "Künefe",
-      "Chain"
+      "Chain",
+      "Baklava",
+      "Turkish"
     ]
   },
   {
@@ -2212,7 +2457,8 @@
     "comment": "One of the better tantuni places I have tried in Istanbul. It doesn't leave an unpleasant feeling in your stomach after you eat unlike most other tantuni places, and the portions & prices are pretty reasonable too, location is a bit random",
     "tags": [
       "Turkish",
-      "Tantuni"
+      "Tantuni",
+      "Great value"
     ]
   },
   {
@@ -2226,8 +2472,8 @@
     "comment": "Possibly the best \"chain\" döner place out there. They offer steak döner, and it is pretty fresh since its crowded and the meat doesn't go stale for a long time. There are many seating options with multiple floors, the side dishes are also well prepared. It is not like a very \"gourmet\" and the best döner out there, but definitely one of the most solid choices",
     "tags": [
       "Döner",
-      "Steak döner",
-      "Chain"
+      "Chain",
+      "Turkish"
     ]
   },
   {
@@ -2241,7 +2487,8 @@
     "comment": "Best künefe I ate in Istanbul. Very fresh, crispy, tasty and prepared well. Ambiance is nice and spacious, with multiple different dessert options as well. Would definitely recommend, albeit the price is slightly expensive",
     "tags": [
       "Dessert",
-      "Künefe"
+      "Künefe",
+      "Turkish"
     ]
   },
   {
@@ -2255,7 +2502,8 @@
     "comment": "Just your casual Midpoint chain, interior design is really good and spacious in a central location, but rest of the things (taste, quality of the food etc) are just average and price is above average, so not the worst but not good either",
     "tags": [
       "Fast food",
-      "Casual dining"
+      "Chain",
+      "Cool interior"
     ]
   },
   {
@@ -2270,7 +2518,9 @@
     "tags": [
       "Pizza",
       "Italian",
-      "Cool interior"
+      "Cool interior",
+      "Vegan options",
+      "Great value"
     ]
   },
   {
@@ -2284,8 +2534,11 @@
     "comment": "A very \"extreme\" place - authentic, tasty, small and expensive. Their concept is being \"yörük (like nomad)\" and using goat meat. Tried a few of their items and they were actually very tasty, cooked well so you don't get disturbed by the natural odor of goat and it melts in your mouth, but the place is small, crowded and very expensive in a very random location inside an industrial zone. Overall if you somehow come around this area worth giving it a try",
     "tags": [
       "Turkish",
-      "Yörük cuisine",
-      "Goat meat"
+      "Regional speciality",
+      "Few seats",
+      "Out of the way",
+      "Crowded",
+      "Authentic"
     ]
   },
   {
@@ -2300,7 +2553,9 @@
     "tags": [
       "Breakfast",
       "Pastries",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Great value",
+      "Turkish"
     ]
   },
   {
@@ -2309,12 +2564,12 @@
     "lng": 29.024714,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Swivel+Cafe+%26+Bakery/data=!4m2!3m1!1s0x14cab93a33f1e299:0x9c20fd47a879b89d",
-    "score": 4.4,
+    "score": 4,
     "price": 4,
     "comment": "Social media hyped chimney cake spot. Chimney cake itself is very overrated in the first place (yes, in Europe too) and this place doesn't even make them good. Wouldn't recommend (it is funny that while I am writing this review they are baking Chimney cake on Masterchef lol)",
     "tags": [
       "Dessert",
-      "Chimney cake",
+      "Cake",
       "Bakery",
       "Cafe",
       "Social media hype"
@@ -2334,7 +2589,9 @@
       "Cafe",
       "Chocolate",
       "Pastries",
-      "Long queue"
+      "Long queue",
+      "Cool interior",
+      "Social media hype"
     ]
   },
   {
@@ -2364,7 +2621,8 @@
     "tags": [
       "Dessert",
       "Pastel de nata",
-      "Long queue"
+      "Long queue",
+      "Few seats"
     ]
   },
   {
@@ -2378,9 +2636,10 @@
     "comment": "Pasta in cheese wheel. Nice concept but got hyped too much in social media, very limited seating with a long queue most of the time. Price is also a little expensive given its portion, so worth giving it a try but nothing more",
     "tags": [
       "Pasta",
-      "Cheese wheel",
       "Long queue",
-      "Social media hype"
+      "Social media hype",
+      "Italian",
+      "Few seats"
     ]
   },
   {
@@ -2395,8 +2654,9 @@
     "tags": [
       "Breakfast",
       "Brunch",
-      "Çılbır",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Pastel de nata",
+      "Turkish"
     ]
   },
   {
@@ -2405,11 +2665,12 @@
     "lng": 29.024416,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Tatar+Salim/data=!4m2!3m1!1s0x14cab867bc394145:0xf1e4b12c689f9c6a",
-    "score": 6.3,
+    "score": 6.6,
     "price": 3,
     "comment": "One of the most popular döner places, but I think it is very overrated. Both the portion and the price is not the best, there is only döner without any kind of proper side dish or other meal options. Quality of their meat is actually nice, but overall I think there are better options out there. (I brought my friends there to eat Tatar food without doing prior research, it was sad to see that it was actually just a regular döner place lol)",
     "tags": [
-      "Döner"
+      "Döner",
+      "Turkish"
     ]
   },
   {
@@ -2425,7 +2686,8 @@
       "Asian",
       "Chinese",
       "Noodles",
-      "Hand-pulled noodles"
+      "Hand-pulled noodles",
+      "Large portions"
     ]
   },
   {
@@ -2439,7 +2701,6 @@
     "comment": "The most popular midye place in Kadıköy, it is a solid option to bring someone to try midye for the first time (well it was the same for me) and a large indoor seating option too",
     "tags": [
       "Turkish",
-      "Midye",
       "Seafood"
     ]
   },
@@ -2455,7 +2716,9 @@
     "tags": [
       "Asian",
       "Bento",
-      "Japanese"
+      "Japanese",
+      "Chain",
+      "Cool interior"
     ]
   },
   {
@@ -2470,7 +2733,9 @@
     "tags": [
       "Asian",
       "Tea",
-      "Japanese"
+      "Japanese",
+      "Chain",
+      "Cool interior"
     ]
   },
   {
@@ -2484,7 +2749,9 @@
     "comment": "The weakest konoha of the 3 I have visited, slightly overpriced regular asian place in Istanbul with nice ambiance",
     "tags": [
       "Asian",
-      "Japanese"
+      "Japanese",
+      "Chain",
+      "Nice atmosphere"
     ]
   },
   {
@@ -2500,7 +2767,9 @@
       "Kebap & meat",
       "Dürüm",
       "Lahmacun",
-      "Chain"
+      "Chain",
+      "Soup",
+      "Turkish"
     ]
   },
   {
@@ -2509,7 +2778,7 @@
     "lng": 29.027327,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Cm+Noodle/data=!4m2!3m1!1s0x14cab9eeff667023:0x1ea40458ada24151",
-    "score": 5.9,
+    "score": 5.4,
     "price": 3,
     "comment": "Yet another slightly overpriced regular asian restaurant in Istanbul. I don't know why but asian restaurants in Istanbul is always missing something compared to their european counterparts. You wouldn't be sad to eat here, but wouldn't recommend either",
     "tags": [
@@ -2524,12 +2793,12 @@
     "lng": 29.026668,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Burrito+Shop+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab9be0929fefd:0x6e92beec64ffec27",
-    "score": 4.3,
+    "score": 3.6,
     "price": 4,
     "comment": "Small portions, cramped, below average taste, expensive price point. Just like asian, our mexican restaurant game has not been so good in Turkiye",
     "tags": [
       "Mexican",
-      "Burrito"
+      "Chain"
     ]
   },
   {
@@ -2543,7 +2812,10 @@
     "comment": "Out of all the chain döner places this one is one of the better ones unironically, quick tasty at a good price point. The meat is not high quality, but it doesnt matter since you get the flavour from the sauces and pickles etc. mostly. Also nice smelling wet wipes",
     "tags": [
       "Döner",
-      "Chain"
+      "Chain",
+      "Great sauces",
+      "Great value",
+      "Turkish"
     ]
   },
   {
@@ -2552,14 +2824,17 @@
     "lng": 29.028326,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/1971D%C3%B6ner/data=!4m2!3m1!1s0x14cab9024ac2de13:0x5e3c2255c32388da",
-    "score": 9,
+    "score": 9.1,
     "price": 2,
     "comment": "Close to being the best yaprak döner I ate in Istanbul, probably second place behind Bayramoğlu. Very small hole in the wall but very high quality meat at a reasonable price. Small interior, so ideal to grab and eat at moda sahil, would definitely recommend",
     "tags": [
       "Döner",
       "Yaprak döner",
       "Hole in the wall",
-      "Takeaway"
+      "Takeaway",
+      "Few seats",
+      "Great value",
+      "Turkish"
     ]
   },
   {
@@ -2574,7 +2849,8 @@
     "tags": [
       "Dessert",
       "Tiramisu",
-      "Takeaway"
+      "Takeaway",
+      "Great value"
     ]
   },
   {
@@ -2588,7 +2864,9 @@
     "comment": "Very popular and crowded, but overall it was pretty okay. Their bread is fresh and sauces they use (especially the eggplant one) are very tasty, rest of the ingredients are around average. Portion sizes are slightly small and a little on the expensive side, but overall not a bad experience (Owner is the Masterchef champion Eren Kaşıkçı who recently passed away, RIP)",
     "tags": [
       "Sandwich",
-      "MasterChef"
+      "Celebrity link",
+      "Great sauces",
+      "Crowded"
     ]
   },
   {
@@ -2597,7 +2875,7 @@
     "lng": 29.024365,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/K%C4%B1z%C4%B1lkayalar+Kad%C4%B1k%C3%B6y/data=!4m2!3m1!1s0x14cab867dcaa822f:0x2744a611036ff09",
-    "score": 3.8,
+    "score": 2.8,
     "price": 2,
     "comment": "I don't know why this place is so popular, just some quick and low quality food",
     "tags": [
@@ -2612,12 +2890,13 @@
     "lng": 29.028067,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/COLD+NERON/data=!4m2!3m1!1s0x14cab9d44b8c4029:0xc0f23b4ce2c76266",
-    "score": 8.8,
+    "score": 8.5,
     "price": 4,
     "comment": "My favourite ice cream place in Istanbul. They don't have that many flavours but all of them are really high quality and delicious. They bake their cones on spot fresh as well. Everything tastewise is very good, only downsides are it is expensive and there isn't much seating options, but overall would definitely recommend",
     "tags": [
       "Ice cream",
-      "Fresh cones"
+      "Handmade",
+      "Late night"
     ]
   },
   {
@@ -2632,7 +2911,8 @@
     "tags": [
       "Turkish",
       "Mantı",
-      "Çiğ börek"
+      "Börek",
+      "Great value"
     ]
   },
   {
@@ -2641,14 +2921,14 @@
     "lng": 29.026709,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Sliceguy+Pizza/data=!4m2!3m1!1s0x14cab9723a023f4b:0xd8db29fb427230db",
-    "score": 4.8,
+    "score": 4.3,
     "price": 2,
     "comment": "Just your regular chain 2 a.m. pizza spot. One thing to note is that they have the most powerful garlic bread I have ever eaten, you can smell it from 2 blocks away and its very sharp, so if you are into that give it a try",
     "tags": [
       "Pizza",
       "Chain",
       "Late night",
-      "Garlic bread"
+      "Garlicky"
     ]
   },
   {
@@ -2664,8 +2944,8 @@
       "Asian",
       "Japanese",
       "Ramen",
-      "Gyoza",
-      "Chashu"
+      "Vegan options",
+      "Cozy"
     ]
   },
   {
@@ -2674,7 +2954,7 @@
     "lng": 29.025775,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/2Bites/data=!4m2!3m1!1s0x14cab9c86e0c1df7:0x9248478cff091c21",
-    "score": 8,
+    "score": 7.8,
     "price": 3,
     "comment": "One of the tastiest burgers I have eaten. But it is very very oily so most of the taste comes from that. It is a really popular spot and took quite some time to prepare our dishes, and price is a bit expensive but worth giving it a try",
     "tags": [
@@ -2691,7 +2971,8 @@
     "price": 3,
     "comment": "Had higher expectations from there, overall a solid burger but the place is a bit cramped and the service took quite some time. Portion sizes are relatively small and on the higher end for the price, overall not the worst but wouldn't recommend.",
     "tags": [
-      "Burger"
+      "Burger",
+      "Few seats"
     ]
   },
   {
@@ -2705,9 +2986,12 @@
     "comment": "The famous Vedat Milör place. Very popular, hyped and crowded with little space to sit. However, both the burger and wrap is tasty and somewhat unique, would recommend them for those that like lamb meat especially. The portions are small and the price is high, so just give it a try to see if it is something for you during a non-peak hour",
     "tags": [
       "Burger",
-      "Wrap",
+      "Dürüm",
       "Lamb",
-      "Vedat Milör"
+      "Celebrity link",
+      "Few seats",
+      "Crowded",
+      "Social media hype"
     ]
   },
   {
@@ -2729,7 +3013,7 @@
     "lng": 29.02941,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Miso+Ramen+Moda/data=!4m2!3m1!1s0x14cab944f8ac53a1:0x9c0cd3249dd85151",
-    "score": 5.7,
+    "score": 5.3,
     "price": 3,
     "comment": "Assemble-your-bowl kind of ramen place. Pretty similar to average asian places in Istanbul with a slightly smaller portion. Overall wouldn't recommend, but not like a very bad place, just carries the \"unexplained-reason-behind-why-most-asian-places-in-Istanbul-is-the-same-mid-taste\" banner like most other places",
     "tags": [
@@ -2748,7 +3032,8 @@
     "price": 3,
     "comment": "One of their sandwiches (with pesto and fumed meat) was one of the tastiest sandwiches I have ever tried. But location is a bit off, portions are kind of small and price is slightly high, and not all of their sandwiches are at that level",
     "tags": [
-      "Sandwich"
+      "Sandwich",
+      "Out of the way"
     ]
   },
   {
@@ -2761,7 +3046,8 @@
     "price": 3,
     "comment": "On the lower end of the spectrum for sandwich places category, something was off about it and its closed now too, sadge",
     "tags": [
-      "Sandwich"
+      "Sandwich",
+      "Closed down"
     ]
   },
   {
@@ -2776,7 +3062,8 @@
     "tags": [
       "Sandwich",
       "Focaccia",
-      "Takeaway"
+      "Takeaway",
+      "Handmade"
     ]
   },
   {
@@ -2785,12 +3072,13 @@
     "lng": 29.026971,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Bubada+Club+Sandwiches+%26+More/data=!4m2!3m1!1s0x14cab8613fa396a9:0xb509bf3e4bd5189f",
-    "score": 5.9,
+    "score": 5.5,
     "price": 3,
     "comment": "Mediocre sandwich, not like its bad or does something specifically wrong but there are better options out there to eat your regular italian style focaccio sandwiches",
     "tags": [
       "Sandwich",
-      "Focaccia"
+      "Focaccia",
+      "Vegan options"
     ]
   },
   {
@@ -2803,7 +3091,9 @@
     "lng": 27.454862,
     "maps_url": "https://maps.app.goo.gl/CqyDneV3BDKtDctz8",
     "tags": [
-      "Kebap & meat"
+      "Kebap & meat",
+      "Crowded",
+      "Turkish"
     ]
   },
   {
@@ -2817,7 +3107,9 @@
     "maps_url": "https://maps.app.goo.gl/Tw7UzRiquU7X7FmF6",
     "tags": [
       "Kebap & meat",
-      "Car needed"
+      "Car recommended",
+      "Out of the way",
+      "Turkish"
     ]
   },
   {
@@ -2831,7 +3123,8 @@
     "maps_url": "https://maps.app.goo.gl/vMwY7dr7safir6oo7",
     "tags": [
       "Kebap & meat",
-      "Manisa kebabı"
+      "Regional speciality",
+      "Turkish"
     ]
   },
   {
@@ -2845,12 +3138,14 @@
     "maps_url": "https://maps.app.goo.gl/ymz3ht5SAvcyo5v56",
     "tags": [
       "Burger",
-      "Gourmet burger"
+      "Gourmet burger",
+      "Chain",
+      "Large portions"
     ]
   },
   {
     "name": "Tiryaki Dürüm",
-    "score": 6.2,
+    "score": 6.8,
     "subtitle": "Yunus Emre, Manisa, Turkey",
     "price": 2,
     "comment": "A solid joint-like option for different kebap dishes. Their meat is cooked well on top of charcoal, but the bread/yufka is a bit below average. Overall not a bad option if you want to have a quick kebap bite",
@@ -2860,7 +3155,8 @@
     "tags": [
       "Kebap & meat",
       "Dürüm",
-      "Charcoal grill"
+      "Charcoal grill",
+      "Turkish"
     ]
   },
   {
@@ -2890,16 +3186,18 @@
     "maps_url": "https://maps.app.goo.gl/4LcpsFwY2kTXQ8my6",
     "tags": [
       "Turkish",
-      "Aspava",
       "Dürüm",
-      "Unlimited sides",
+      "All-you-can-eat",
       "Dessert platter",
-      "Good for tourists"
+      "Meze",
+      "Tea",
+      "Great value",
+      "Great service"
     ]
   },
   {
     "name": "Arapkaşı Restoran",
-    "score": 6,
+    "score": 6.2,
     "subtitle": "Fatsa, Ordu, Turkey",
     "price": 3,
     "comment": "There is nothing significant about the place itself, average food portions and the price but the view is one of the best you can find. They have a large terrace that peek into the Timsah adası (a small bay that looks like an alligator) and also you can see the Black Sea all the way to the horizon, very peaceful. But you might say what the fuck is this location who even goes there which is pretty understandable but its where our village is soooo you can sit and cry",
@@ -2909,7 +3207,9 @@
     "tags": [
       "Kebap & meat",
       "Sea view",
-      "Terrace"
+      "Outdoor seating",
+      "Great view",
+      "Turkish"
     ]
   },
   {
@@ -2923,12 +3223,14 @@
     "maps_url": "https://maps.app.goo.gl/UTYNCe471yXx7o989",
     "tags": [
       "Kebap & meat",
-      "Köfte"
+      "Köfte",
+      "Regional speciality",
+      "Turkish"
     ]
   },
   {
     "name": "Hünkar Restoran",
-    "score": 8.7,
+    "score": 8.6,
     "subtitle": "Fatsa, Ordu, Turkey",
     "price": 3,
     "comment": "Probably the best pide I have ever eaten. For some reason, the Karadeniz region makes really good pide although rest of their cuisine is one of the worst in Turkiye. It is incredibly crunchy and fresh, but also very oily. The view is very good as well right next to the Black Sea with seating options on top of a dock inside the sea",
@@ -2938,7 +3240,10 @@
     "tags": [
       "Turkish",
       "Pide",
-      "Sea view"
+      "Sea view",
+      "Outdoor seating",
+      "Great view",
+      "By the water"
     ]
   },
   {
@@ -2955,8 +3260,8 @@
       "Köfte",
       "Chain",
       "Dessert",
-      "Hamurişi",
-      "Kaymaklı ekmek kadayıfı"
+      "Great value",
+      "Turkish"
     ]
   },
   {
@@ -2970,7 +3275,10 @@
     "maps_url": "https://maps.app.goo.gl/1f9ExW5Jy2gGXumW9",
     "tags": [
       "Turkish",
-      "Hatay cuisine"
+      "Hatay cuisine",
+      "Few seats",
+      "Crowded",
+      "Regional speciality"
     ]
   },
   {
@@ -2983,7 +3291,9 @@
     "lng": 29.387959,
     "maps_url": "https://maps.app.goo.gl/AV959RAQekw7oK4o8",
     "tags": [
-      "Kebap & meat"
+      "Kebap & meat",
+      "Out of the way",
+      "Turkish"
     ]
   },
   {
@@ -2996,12 +3306,14 @@
     "lng": 29.35941,
     "maps_url": "https://maps.app.goo.gl/AevS5U61BGV5yQV79",
     "tags": [
-      "Kebap & meat"
+      "Kebap & meat",
+      "Out of the way",
+      "Turkish"
     ]
   },
   {
     "name": "Valeria Cafe",
-    "score": 6,
+    "score": 5.9,
     "subtitle": "Kadıköy, Istanbul, Turkey",
     "price": 4,
     "comment": "A luxury cafe inside a popular neighborhood. Prices are high, atmosphere is nice, taste is around average so you get what you expected",
@@ -3009,7 +3321,6 @@
     "lng": 29.025612,
     "maps_url": "https://maps.app.goo.gl/rGom2qpDJMXiDeJb8",
     "tags": [
-      "Other",
       "Cafe",
       "Upscale"
     ]
@@ -3026,9 +3337,8 @@
     "tags": [
       "Drink",
       "Cafe",
-      "Hot chocolate",
-      "Alps view",
-      "Hiking"
+      "Great view",
+      "By the water"
     ]
   },
   {
@@ -3044,9 +3354,10 @@
       "Asian",
       "Vietnamese",
       "Pho",
-      "Wok",
       "Date spot",
-      "Cool interior"
+      "Cool interior",
+      "Mochi",
+      "Sushi"
     ]
   },
   {
@@ -3061,23 +3372,9 @@
     "tags": [
       "Fast food",
       "Burger",
-      "Late night"
-    ]
-  },
-  {
-    "name": "Der Kastner",
-    "score": 7.5,
-    "subtitle": "Salzburg, Austria",
-    "price": 3,
-    "comment": "According to my friends they have one of the best beers they have tried, unfortunately I hate beer so couldn't try myself. Their schnitzel is solid but nothing too significant and the ambiance is suitable for a cold Salzburg winter day",
-    "lat": 47.806057,
-    "lng": 13.053703,
-    "maps_url": "https://maps.app.goo.gl/JGhVddEDGgdM5Gpy6",
-    "tags": [
-      "North European",
-      "Austrian",
-      "Schnitzel",
-      "Beer"
+      "Late night",
+      "Chain",
+      "Great value"
     ]
   },
   {
@@ -3091,8 +3388,10 @@
     "maps_url": "https://maps.app.goo.gl/D9fDQ86Fit2euZpVA",
     "tags": [
       "Other",
-      "Supermarket restaurant",
-      "Lunch"
+      "Inside a store",
+      "Lunch",
+      "Great value",
+      "Clean toilet"
     ]
   },
   {
@@ -3105,12 +3404,16 @@
     "lng": 12.476145,
     "maps_url": "https://maps.app.goo.gl/Cbq4svPRWJd1QuVo9",
     "tags": [
-      "Pizza"
+      "Pizza",
+      "Italian",
+      "Neapolitan",
+      "Wood-fired",
+      "Cool interior"
     ]
   },
   {
     "name": "IJssalon Pistacchio",
-    "score": 6.1,
+    "score": 5.7,
     "subtitle": "Utrecht, Netherlands",
     "price": 2,
     "comment": "An average chain icecream place in Netherlands. Location is cute to eat next to the canal, pistachio flavour was nice vanilla was average, prices are average too",
@@ -3121,7 +3424,8 @@
       "Ice cream",
       "Chain",
       "Pistachio",
-      "By the canal"
+      "By the water",
+      "Vegan options"
     ]
   },
   {
@@ -3135,7 +3439,8 @@
     "maps_url": "https://maps.app.goo.gl/g8BfReXUV1U2Lc4UA",
     "tags": [
       "Ice cream",
-      "Gelato"
+      "Gelato",
+      "Great value"
     ]
   },
   {
@@ -3149,7 +3454,9 @@
     "maps_url": "https://maps.app.goo.gl/T8566fhN4beEMSCS8",
     "tags": [
       "Ice cream",
-      "Gelato"
+      "Gelato",
+      "Chain",
+      "Central"
     ]
   },
   {
@@ -3179,12 +3486,14 @@
     "tags": [
       "Ice cream",
       "Gelato",
-      "Roca brothers"
+      "Celebrity link",
+      "Unusual flavours",
+      "Crowded"
     ]
   },
   {
     "name": "Eiscafé Venezia Steinfurt-Borghorst",
-    "score": 6,
+    "score": 5.6,
     "subtitle": "Steinfurt, Germany",
     "price": 2,
     "comment": "Just a random ice cream shop at a random town. Both the price and the flavour is average, nothing too significant to note, cone was not very good",
@@ -3222,7 +3531,7 @@
     "tags": [
       "Spanish",
       "Tapas",
-      "Small plates"
+      "Central"
     ]
   },
   {
@@ -3236,9 +3545,12 @@
     "maps_url": "https://maps.app.goo.gl/1RkXnpeMhRGsbDJa7",
     "tags": [
       "Spanish",
-      "Rotisserie chicken",
+      "Chicken",
       "Historic",
-      "Upscale"
+      "Upscale",
+      "Great service",
+      "Nice atmosphere",
+      "Family-run"
     ]
   },
   {
@@ -3254,7 +3566,8 @@
       "Spanish",
       "Tapas",
       "Outdoor seating",
-      "Buffet-style"
+      "Buffet",
+      "Long queue"
     ]
   },
   {
@@ -3268,7 +3581,11 @@
     "maps_url": "https://maps.app.goo.gl/Emsejg938mx5bz6f9",
     "tags": [
       "Mexican",
-      "Tacos"
+      "Tacos",
+      "Cocktails",
+      "Vegan options",
+      "Central",
+      "Cool interior"
     ]
   },
   {
@@ -3296,7 +3613,8 @@
     "lng": 4.348704,
     "maps_url": "https://maps.app.goo.gl/atp8T1ac5w5ibY4CA",
     "tags": [
-      "Fast food"
+      "Fast food",
+      "Chain"
     ]
   },
   {
@@ -3311,8 +3629,20 @@
     "tags": [
       "Fries",
       "Belgian",
-      "Truffle mayo",
+      "Great sauces",
       "Takeaway"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Friterie_Tabora_in_Brussels_%28DSCF7283%29.jpg/960px-Friterie_Tabora_in_Brussels_%28DSCF7283%29.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Friterie Tabora in Brussels (DSCF7283)",
+        "author": "Trougnouf (Benoit Brummer)",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Friterie_Tabora_in_Brussels_(DSCF7283).jpg",
+        "width": 3997
+      }
     ]
   },
   {
@@ -3359,7 +3689,10 @@
       "Thai",
       "Vietnamese",
       "Street food",
-      "Authentic"
+      "Authentic",
+      "Soup",
+      "Central",
+      "Cool interior"
     ]
   },
   {
@@ -3375,7 +3708,7 @@
       "Dessert",
       "Mochi",
       "Japanese",
-      "Market hall"
+      "Food hall"
     ]
   },
   {
@@ -3394,7 +3727,7 @@
   },
   {
     "name": "Fellini",
-    "score": 5.3,
+    "score": 4.7,
     "subtitle": "Enschede, Netherlands",
     "price": 4,
     "comment": "An expensive place with nice interior design, but its only that. Food is pretty expensive with around average taste and portions. Tried their chicken and it was cooked well, but not worth the price",
@@ -3402,7 +3735,9 @@
     "lng": 6.89528,
     "maps_url": "https://maps.app.goo.gl/spg3zSx4RVbv4aM49",
     "tags": [
-      "Italian"
+      "Italian",
+      "Cool interior",
+      "Closed down"
     ]
   },
   {
@@ -3416,8 +3751,12 @@
     "maps_url": "https://maps.app.goo.gl/8WJUTtz81iZfe2ibA",
     "tags": [
       "Georgian",
-      "Khinkali",
-      "Bozbashi"
+      "Caucasian",
+      "Garlicky",
+      "Great value",
+      "Large portions",
+      "Great service",
+      "Nice atmosphere"
     ]
   },
   {
@@ -3432,7 +3771,9 @@
     "tags": [
       "Georgian",
       "Khachapuri",
-      "Large portions"
+      "Large portions",
+      "Caucasian",
+      "Great value"
     ]
   },
   {
@@ -3447,9 +3788,9 @@
     "tags": [
       "Asian",
       "Japanese",
-      "Sashimi",
-      "Hotel",
-      "Sea view"
+      "Sushi",
+      "Sea view",
+      "Great view"
     ]
   },
   {
@@ -3464,7 +3805,9 @@
     "tags": [
       "Asian",
       "Korean",
-      "Spicy"
+      "Spicy",
+      "Chain",
+      "Great value"
     ]
   },
   {
@@ -3478,8 +3821,9 @@
     "maps_url": "https://maps.app.goo.gl/g98UkTgSidYhuj5W8",
     "tags": [
       "North European",
-      "Czech",
-      "Svíčková"
+      "Near a landmark",
+      "Central",
+      "Crowded"
     ]
   },
   {
@@ -3494,12 +3838,14 @@
     "tags": [
       "Fries",
       "Takeaway",
-      "By the river"
+      "By the water",
+      "Vegan options",
+      "Great value"
     ]
   },
   {
     "name": "Curry 36",
-    "score": 5.1,
+    "score": 4.2,
     "price": 2,
     "comment": "Just your regular currywurst. I never understand the deal with curry and ketchup, but then I remember those are north europeans so their opinion for food is not something that I can easily understand anyways. You get what you pay for, but nothing more",
     "lat": 52.506465,
@@ -3508,13 +3854,25 @@
     "subtitle": "Berlin, Germany",
     "tags": [
       "Fast food",
-      "Currywurst",
-      "German"
+      "German",
+      "Near station/airport"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Currywurst_von_Curry_36.jpg/960px-Currywurst_von_Curry_36.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Currywurst von Curry 36",
+        "author": "Anton Porsche",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Currywurst_von_Curry_36.jpg",
+        "width": 2964
+      }
     ]
   },
   {
     "name": "Lon Men's Noodle House",
-    "score": 8.6,
+    "score": 8.3,
     "subtitle": "Berlin, Germany",
     "price": 2,
     "comment": "One of the tastiest ramen broths I have tried, very spicy but balanced. Rest of the ingredients (the meat, noodle, vegetables) are also above average in terms of taste, but especially the broth is really good. Compared to NRW and Munich, Berlin's asian game is slightly weak but this is a very solid option",
@@ -3526,7 +3884,8 @@
       "Taiwanese",
       "Ramen",
       "Noodles",
-      "Spicy"
+      "Spicy",
+      "Soup"
     ]
   },
   {
@@ -3540,13 +3899,15 @@
     "maps_url": "https://maps.app.goo.gl/LRzNzYNhJv7w2vpr6",
     "tags": [
       "Middle Eastern",
-      "Hummus",
-      "Falafel"
+      "Falafel",
+      "Meze",
+      "Great value",
+      "Large portions"
     ]
   },
   {
     "name": "Magic John's Pizza",
-    "score": 5,
+    "score": 4.7,
     "subtitle": "Berlin, Germany",
     "price": 3,
     "comment": "A very oily deep dish pizza. I had high expectations and the ingredients weren't bad, but its incredibly oily as if I am going on an operation under US spec ops. Also, no spaces to sit and very crowded, took us so long to get our food. Overhyped, wouldn't recommend",
@@ -3555,7 +3916,9 @@
     "maps_url": "https://maps.app.goo.gl/zakoJvpe3VNq9ZG96",
     "tags": [
       "Pizza",
-      "Deep dish"
+      "Few seats",
+      "Long queue",
+      "Crowded"
     ]
   },
   {
@@ -3568,7 +3931,8 @@
     "lng": 13.299499,
     "maps_url": "https://maps.app.goo.gl/Zicz54SLiawFBKdj8",
     "tags": [
-      "Burger"
+      "Burger",
+      "Vegan options"
     ]
   },
   {
@@ -3583,12 +3947,13 @@
     "tags": [
       "Mexican",
       "Tacos",
-      "Garden"
+      "Garden",
+      "Vegan options"
     ]
   },
   {
     "name": "Al Mustafa",
-    "score": 6,
+    "score": 5.7,
     "subtitle": "Leipzig, Germany",
     "price": 2,
     "comment": "Your average german döner. Not bad, not very exceptional either. The outdoor seating felt very fresh I liked that street lol, so if you are hungry around that area not a bad option with decent prices",
@@ -3597,12 +3962,13 @@
     "maps_url": "https://maps.app.goo.gl/1NYnwzkdDeEhub6K9",
     "tags": [
       "Döner",
-      "Outdoor seating"
+      "Outdoor seating",
+      "German döner"
     ]
   },
   {
     "name": "Weisse Kebap Haus",
-    "score": 5.8,
+    "score": 5.1,
     "subtitle": "Berlin, Germany",
     "price": 2,
     "comment": "Slightly below average german döner, I doubt they think they are premium place either it is just a random spot next to the road where I live. Nice owners and they prepared quickly for an okay price, but thats that",
@@ -3610,12 +3976,14 @@
     "lng": 13.3909,
     "maps_url": "https://maps.app.goo.gl/ZA1JAs2oCDkLRRmu9",
     "tags": [
-      "Döner"
+      "Döner",
+      "German döner",
+      "Great service"
     ]
   },
   {
     "name": "Bahar Imbiss",
-    "score": 4.8,
+    "score": 4.2,
     "subtitle": "Berlin, Germany",
     "price": 2,
     "comment": "A bad german döner, okay price okay portions but wouldn't recommend",
@@ -3623,7 +3991,8 @@
     "lng": 13.384266,
     "maps_url": "https://maps.app.goo.gl/sm9aVyKfGcZJcQyj7",
     "tags": [
-      "Döner"
+      "Döner",
+      "German döner"
     ]
   },
   {
@@ -3637,7 +4006,8 @@
     "maps_url": "https://maps.app.goo.gl/ekT51TiNijb83tkT7",
     "tags": [
       "Asian",
-      "Thai"
+      "Thai",
+      "Great value"
     ]
   },
   {
@@ -3653,8 +4023,24 @@
       "North European",
       "Swedish",
       "Meatballs",
-      "Chain"
-    ]
+      "Chain",
+      "Great sauces",
+      "Great value",
+      "Large portions"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/K%C3%B6ttbullar_at_IKEA_Xihongmen_%2820150423114159%29.JPG/960px-K%C3%B6ttbullar_at_IKEA_Xihongmen_%2820150423114159%29.JPG"
+    ],
+    "photo_credits": [
+      {
+        "title": "Köttbullar at IKEA Xihongmen (20150423114159)",
+        "author": "N509FZ",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ttbullar_at_IKEA_Xihongmen_(20150423114159).JPG",
+        "width": 3264
+      }
+    ],
+    "shows": "Köttbullar at an IKEA in Beijing"
   },
   {
     "name": "Ikea Malmö",
@@ -3669,8 +4055,24 @@
       "North European",
       "Swedish",
       "Meatballs",
-      "Chain"
-    ]
+      "Chain",
+      "Great sauces",
+      "Great value",
+      "Large portions"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/IKEA-Sendai-_Japan03.JPG/960px-IKEA-Sendai-_Japan03.JPG"
+    ],
+    "photo_credits": [
+      {
+        "title": "IKEA-Sendai- Japan03",
+        "author": "Kirakiraouji",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:IKEA-Sendai-_Japan03.JPG",
+        "width": 4912
+      }
+    ],
+    "shows": "Köttbullar at an IKEA in Japan"
   },
   {
     "name": "Nordsee Gesundbrunnen",
@@ -3683,9 +4085,22 @@
     "maps_url": "https://maps.app.goo.gl/taHss4WnthhL1BbW7",
     "tags": [
       "Fast food",
-      "Fish",
+      "Seafood",
       "Chain"
-    ]
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Naschmarkt_Wien_Mariahilf_047.jpg/960px-Naschmarkt_Wien_Mariahilf_047.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Naschmarkt Wien Mariahilf 047",
+        "author": "DALIBRI",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Naschmarkt_Wien_Mariahilf_047.jpg",
+        "width": 3664
+      }
+    ],
+    "shows": "Fish rolls at a Nordsee in Vienna"
   },
   {
     "name": "MacLaren's Pub",
@@ -3697,10 +4112,8 @@
     "lng": 13.455203,
     "maps_url": "https://maps.app.goo.gl/XG8qhKJZ6AxDwzit6",
     "tags": [
-      "Other",
-      "Pub",
-      "Themed",
-      "HIMYM"
+      "Drink",
+      "Themed"
     ]
   },
   {
@@ -3714,10 +4127,10 @@
     "maps_url": "https://maps.app.goo.gl/oyy5XdasjAKETLAv9",
     "tags": [
       "Asian",
-      "Udon",
       "Soup",
       "Chinese",
-      "Thai"
+      "Thai",
+      "Noodles"
     ]
   },
   {
@@ -3735,7 +4148,7 @@
   },
   {
     "name": "Chutney Indian Food",
-    "score": 5.8,
+    "score": 4.6,
     "subtitle": "Berlin, Germany",
     "price": 2,
     "comment": "Again unfortunately another victim of cilantro, so I hated it. But the overall quality felt okay and the price is nice too, so you can give it a try",
@@ -3743,7 +4156,8 @@
     "lng": 13.331987,
     "maps_url": "https://maps.app.goo.gl/iAbfCX7QbMVrWkUc6",
     "tags": [
-      "Indian"
+      "Indian",
+      "Great value"
     ]
   },
   {
@@ -3756,7 +4170,9 @@
     "lng": 13.377119,
     "maps_url": "https://maps.app.goo.gl/Fn4gW1vpUN7t6PBL6",
     "tags": [
-      "Indian"
+      "Indian",
+      "Cool interior",
+      "Family-run"
     ]
   },
   {
@@ -3771,7 +4187,9 @@
     "tags": [
       "Döner",
       "Gemüse döner",
-      "Long queue"
+      "Long queue",
+      "Chain",
+      "Crowded"
     ]
   },
   {
@@ -3788,6 +4206,18 @@
       "Gemüse döner",
       "Takeaway",
       "Long queue"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Hahnchen_Doner_mit_Gemuse_at_Mustafas_Gemusekebap.jpg/960px-Hahnchen_Doner_mit_Gemuse_at_Mustafas_Gemusekebap.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "Hahnchen Doner mit Gemuse at Mustafas Gemusekebap",
+        "author": "Bodhisattwa",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hahnchen_Doner_mit_Gemuse_at_Mustafas_Gemusekebap.jpg",
+        "width": 4160
+      }
     ]
   },
   {
@@ -3802,7 +4232,9 @@
     "tags": [
       "Döner",
       "Gemüse döner",
-      "Outdoor seating"
+      "Outdoor seating",
+      "Tea",
+      "Great service"
     ]
   },
   {
@@ -3817,14 +4249,14 @@
     "tags": [
       "Dessert",
       "Cafe",
-      "Apple cake",
+      "Cake",
       "Long queue",
       "Social media hype"
     ]
   },
   {
     "name": "Manneken Pis Damrak",
-    "score": 5.8,
+    "score": 4.6,
     "subtitle": "Amsterdam, Netherlands",
     "price": 3,
     "comment": "Overrated, just like the Manneken Pis landmark itself. Not bad but there is absolutely nothing significant about those fries to justify those prices and long lines",
@@ -3847,7 +4279,9 @@
     "maps_url": "https://maps.app.goo.gl/8ww8nuUNd7oACQuDA",
     "tags": [
       "Burger",
-      "Gourmet burger"
+      "Gourmet burger",
+      "Chain",
+      "Nice atmosphere"
     ]
   },
   {
@@ -3861,12 +4295,14 @@
     "maps_url": "https://maps.app.goo.gl/z4juzWRPjXsG9Yjq7",
     "tags": [
       "Fries",
-      "Sauces"
+      "Great sauces",
+      "Belgian",
+      "Late night"
     ]
   },
   {
     "name": "La Friterie",
-    "score": 5.3,
+    "score": 4.4,
     "subtitle": "Brussels, Belgium",
     "price": 3,
     "comment": "Overrated spot for French fries, there are definitely better options out there, slightly overpriced, crowded and no spaces to sit",
@@ -3874,7 +4310,21 @@
     "lng": 4.352036,
     "maps_url": "https://maps.app.goo.gl/QbZhXFxoa3PTbZMz6",
     "tags": [
-      "Fries"
+      "Fries",
+      "Few seats",
+      "Crowded"
+    ],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/La_Friterie_Br%C3%BCssel.jpg/960px-La_Friterie_Br%C3%BCssel.jpg"
+    ],
+    "photo_credits": [
+      {
+        "title": "La Friterie Brüssel",
+        "author": "Pedemann",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:La_Friterie_Br%C3%BCssel.jpg",
+        "width": 3024
+      }
     ]
   },
   {
@@ -3890,12 +4340,15 @@
       "Fast food",
       "Fried chicken",
       "Sandwich",
-      "Near FlixBus stop"
+      "Near station/airport",
+      "Chicken",
+      "Chain",
+      "Clean toilet"
     ]
   },
   {
     "name": "Loco Chicken",
-    "score": 8.8,
+    "score": 8.5,
     "subtitle": "Ulm, Germany",
     "price": 1,
     "comment": "Unironically both the cheapest and tastiest chicken sandwich I have ever eaten. Their chipotle-like sauce is so tasty its weird how can they do it, it is just a random fast food spot near hbf (note that their spicy chicken sandwich however is not good, they use a different sauce and its not so good). Workers are cool, interior is spacious and they have a clean toilet. My to go spot for DB transfers at Ulm hbf, ate like 6-8 of them at once with Ay, would definitely recommend it.",
@@ -3904,8 +4357,14 @@
     "maps_url": "https://maps.app.goo.gl/qQhD8dDCz9AM8RGU6",
     "tags": [
       "Fast food",
-      "Chicken sandwich",
-      "Near train station"
+      "Chicken",
+      "Sandwich",
+      "Near station/airport",
+      "Great sauces",
+      "Chain",
+      "Great value",
+      "Great service",
+      "Clean toilet"
     ]
   },
   {
@@ -3920,7 +4379,10 @@
     "tags": [
       "Fast food",
       "Fried chicken",
-      "Near FlixBus stop"
+      "Near station/airport",
+      "Chicken",
+      "Great value",
+      "Clean toilet"
     ]
   },
   {
@@ -3934,7 +4396,8 @@
     "maps_url": "https://maps.app.goo.gl/6KfrFFwSSh4qkmqW9",
     "tags": [
       "Kebap & meat",
-      "Steak"
+      "Steak",
+      "Great value"
     ]
   },
   {
@@ -3950,7 +4413,7 @@
       "Sandwich",
       "Italian",
       "Takeaway",
-      "Near Borghese Gardens"
+      "Near a landmark"
     ]
   },
   {
@@ -3965,7 +4428,11 @@
     "tags": [
       "Döner",
       "Yaprak döner",
-      "Near airport"
+      "Near station/airport",
+      "Lahmacun",
+      "Pide",
+      "Great sauces",
+      "Great service"
     ]
   },
   {
@@ -3979,12 +4446,13 @@
     "maps_url": "https://maps.app.goo.gl/x8qyRF9q1AnMZF6v6",
     "tags": [
       "Döner",
-      "Yaprak döner"
+      "Yaprak döner",
+      "Long queue"
     ]
   },
   {
     "name": "La Scarpetta Ochtrup Ristorante Pizzeria",
-    "score": 6.3,
+    "score": 5.8,
     "subtitle": "Ochtrup, Germany",
     "price": 3,
     "comment": "Yet another (slightly above) avg italian place in Germany, location is very random next to a football field in a random town I think we were the first tourists there in the last 20 years",
@@ -4008,7 +4476,9 @@
       "Sushi",
       "Vietnamese",
       "Ramen",
-      "Date spot"
+      "Date spot",
+      "Set menu",
+      "Cozy"
     ],
     "lat": 48.510738,
     "lng": 9.049852,
@@ -4024,7 +4494,12 @@
       "Asian",
       "Ramen",
       "Vietnamese",
-      "Pho"
+      "Pho",
+      "Great sauces",
+      "Garlicky",
+      "Handmade",
+      "Few seats",
+      "Cozy"
     ],
     "lat": 48.521428,
     "lng": 9.048554,
@@ -4040,10 +4515,353 @@
       "Greek",
       "Döner",
       "Dürüm",
-      "Gyro"
+      "Gyro",
+      "Great value"
     ],
     "lat": 48.537592,
     "lng": 9.05587,
     "maps_url": "https://maps.app.goo.gl/TAcFZXrbZWYcLAGK9"
+  },
+  {
+    "name": "Do Shi Rak",
+    "score": 4.4,
+    "subtitle": "Stuttgart, Germany",
+    "price": 3,
+    "comment": "Had high expectations because of recommendations, but was very disappointing. Portions are incredibly small while prices are slightly high. Tried almost every single item in the menü (they have lunchbox-like thing where you add a main dish + 3 sides for 22), good ones: 1) Dae Chu Cha (Date Tea): very good, sweet but not overpowering, best thing we tried there by far. 2) Yuza Cha: pretty solid, nice sour tea (so unfortunately only good things were tees) mid ones: 1) Jabchae: sticky rice noodles, only side dish that was like more than 10 grams in portion, tastewise not bad either but not good 2) Saeu Bokkum: stir fried shrimp, actually their base is pretty solid and similar to classical turkish tomato paste & onion type, but as a main desert it had like 30 grams of shrimp or something. Bad ones: Rest of the items, their kimchi (had no umami taste) gochu nochim (just green peppers, bad taste too) mandu (dumplings, only 2 of them and mid taste). kimbap (very mid kimbap no taste no textture no ingredients) and ojingo bokkum (stir fried calamari, cooked bad like tire). Interior is small with few seating options, service was good but overall definitely wouldn't recommend",
+    "tags": [
+      "Asian",
+      "Takeaway",
+      "Drink",
+      "Korean",
+      "Tea",
+      "Few seats"
+    ],
+    "lat": 48.786421,
+    "lng": 9.190687,
+    "maps_url": "https://maps.app.goo.gl/NYmrD844jR3wA1gB7"
+  },
+  {
+    "name": "Die Wirtin im Daghofer's e.U.",
+    "score": 5.2,
+    "subtitle": "Salzburg, Austria",
+    "price": 2,
+    "comment": "Very small portion size, probably the smallest schnitzel I have ever seen. Potatoes were okay, sauce was okay, taste of the chicken was okay, price was a bit meh. Service was bad but the interior has a nice touch. Overall there are definitely way way better options out there, so not worth visiting",
+    "tags": [
+      "North European",
+      "Schnitzel",
+      "Austrian",
+      "Cool interior"
+    ],
+    "lat": 47.811617,
+    "lng": 13.027737,
+    "maps_url": "https://maps.app.goo.gl/VFkECTGusXDhkFhK8"
+  },
+  {
+    "name": "Bärenwirt",
+    "score": 8.9,
+    "subtitle": "Salzburg, Austria",
+    "price": 3,
+    "comment": "Probably the most popular spot in Salzburg, but unlike many other most popular spots this place actually deserves it. Good ambiance and very good service, serving since 1663 and you can feel it. Their backhandl (fried 1/2 chicken) is one of the best fried chickens I have eaten, possibly the best one in terms of how light the batter felt while still tasting good. Also (acc to Ay) they have the best beer out there, Ozan & Haydar said the same for another spot in Salzburg as competitive beer drinkers so maybe Salzburgers(?) know how to brew a good one. Their Kasnocken (pasta with cheese & onions) were not bad, but not worth the price. Their leaf salad is soft and very delicious, which is pretty rare given that these europeans love their hard crunchy iceberg salads, and the potato salad was solid too. Overall, probably the most \"solid\" option out there, definitely give it a visit",
+    "tags": [
+      "North European",
+      "Schnitzel",
+      "Beer",
+      "Austrian",
+      "Chicken",
+      "Fried chicken",
+      "Great service",
+      "Nice atmosphere",
+      "Historic"
+    ],
+    "lat": 47.805922,
+    "lng": 13.035845,
+    "maps_url": "https://maps.app.goo.gl/qxqbpy1snLvvunmL7"
+  },
+  {
+    "name": "Augustiner-Keller",
+    "score": 8.4,
+    "subtitle": "Munich, Germany",
+    "price": 3,
+    "comment": "One of the most popular restaurants in all of europe, and oldest too (brewery since 1328). Ambiance is best both in terms of the design and also the whole atmosphere itself. Food options are solid, slightly expensive but not more than expected from a place like this. If you are coming to munich for the first time, definitely give it a try, but don't forget to make reservations as it tends to be quite full most of the time",
+    "tags": [
+      "North European",
+      "Beef",
+      "Beer",
+      "German",
+      "Beer garden",
+      "Crowded",
+      "Book ahead",
+      "Nice atmosphere",
+      "Cool interior",
+      "Historic"
+    ],
+    "lat": 48.143268,
+    "lng": 11.551913,
+    "maps_url": "https://maps.app.goo.gl/JC3uuyvihsRPLvPU7"
+  },
+  {
+    "name": "Die Weisse",
+    "score": 7.5,
+    "subtitle": "Salzburg, Austria",
+    "price": 2,
+    "comment": "According to my friends they have one of the best beers they have tried, unfortunately I hate beer so couldn't try myself. Their schnitzel is solid but nothing too significant and the ambiance is suitable for a cold Salzburg winter day. If you like beer, definitely come here otherwise still an overall good place",
+    "tags": [
+      "North European",
+      "Beer",
+      "Schnitzel",
+      "Austrian"
+    ],
+    "lat": 47.806871,
+    "lng": 13.051685,
+    "maps_url": "https://maps.app.goo.gl/4917vVRjy56kpABh7"
+  },
+  {
+    "name": "Pepe's",
+    "score": 7.7,
+    "subtitle": "City of Edinburgh, United Kingdom",
+    "price": 2,
+    "comment": "The highest quality fast food chain I have tried. All of their spots have 4.9+ rating with 1000+ reviews too, so I guess they have consistency too. Price is slightly high but worth it, very juicy grilled chicken with good sauces, can choose between 5 different levels of spiciness and the spicy options are actually hot, not some low quality plastic feeling. Overall definitely give it a try if you are in UK.",
+    "tags": [
+      "Fast food",
+      "Chain",
+      "Takeaway",
+      "Great sauces",
+      "Spicy"
+    ],
+    "lat": 55.947319,
+    "lng": -3.1858,
+    "maps_url": "https://maps.app.goo.gl/njXq6RLiuyhDL29f8"
+  },
+  {
+    "name": "Solti",
+    "score": 3.1,
+    "subtitle": "City of Edinburgh, United Kingdom",
+    "price": 4,
+    "comment": "The only disappointing place I tried in UK. Nothing is good about the place, the mixed tandoori was incredibly dry and small portion given its price, the sauced chicken was okay but just okay and the naan bread was slightly above average. However, the main issue is the service. Quite possibly the worst we have seen in a while, very rude servers, we ordered a drink 4 times but they didn't bring it (same for the check). We were charge 5 euros for water that we didn't ask (none of the other places in UK. charged this) and %10 fee that they dont disclose in the menu. Ambiance is not bad, but we were seated in the worst possible place claiming other seats are reserved, then another couple arrived without reservation and were seated in a better place. Overall just avoid here",
+    "tags": [
+      "Indian"
+    ],
+    "lat": 55.947358,
+    "lng": -3.185366,
+    "maps_url": "https://maps.app.goo.gl/wy2fZvwuX5w63Ws26"
+  },
+  {
+    "name": "Black Sheep Coffee",
+    "score": 6.6,
+    "subtitle": "City of Edinburgh, United Kingdom",
+    "price": 2,
+    "comment": "A coffee chain in UK. But what makes this place special is that it directly looks into the Edinburgh castle, if you can manage to find a seat near the windows the ambiance is incredible. Coffee itself is mid, the bakery is also mid but not bad.",
+    "tags": [
+      "Drink",
+      "Coffee",
+      "Bakery",
+      "Chain",
+      "Great view"
+    ],
+    "lat": 55.951834,
+    "lng": -3.199079,
+    "maps_url": "https://maps.app.goo.gl/TZdbha3Wwmr6p3X28"
+  },
+  {
+    "name": "Pier House",
+    "score": 10,
+    "subtitle": "City of Edinburgh, United Kingdom",
+    "price": 2,
+    "comment": "The best restaurant out there, we straight up fell in love with the place. It is located at the pier in Edinburgh, so everything we ate (mostly seafood) was fresh. They have indoor and outdoor seating and both of them are very spacious. Interior design is nice, and the view is directly to the North Sea and the pier. Service is incredible, both fast and very friendly, restroom is clean. The food is more than incredible, just tasty grilled salmon and fish & chips. The portions are incredible, possibly the largest portion of fried haddock out there just for 16 pounds. Their sticky toffee puding is one of the tastiest desserts we have tried, both me and Ay loved everything about the place, our best date spot so far and favourite restaurant out there, overall only positive vibes",
+    "tags": [
+      "Fish & chips",
+      "Cool interior",
+      "Sea view",
+      "Seafood",
+      "Dessert platter",
+      "British",
+      "Outdoor seating",
+      "Great view",
+      "By the water",
+      "Large portions",
+      "Date spot",
+      "Great service",
+      "Clean toilet"
+    ],
+    "lat": 55.98116,
+    "lng": -3.194877,
+    "maps_url": "https://maps.app.goo.gl/4YCuXs3VoKYiqNKN8"
+  },
+  {
+    "name": "Bloc+",
+    "score": 9.6,
+    "subtitle": "Glasgow, United Kingdom",
+    "price": 1,
+    "comment": "Unnecessarily cheap, why so cheap? What is wrong with this place? What is the twist? Apparently nothing. We ordered steak & fries for 8 pounds, like a large portion of steak? Not only that but also we added mushrooms for 1 pound and mac&cheese for 4, and both of them were very good. Possibility the best mac&cheese I have eaten too. Good cocktails, good ambiance and good service. The only downside was that meat was not a very good cut and had some chewy spots, but man its 8 pounds?? Just go there and eat man",
+    "tags": [
+      "Fast food",
+      "Burger",
+      "Fries",
+      "Large portions",
+      "Steak",
+      "Cocktails",
+      "Great value",
+      "Great service",
+      "Nice atmosphere"
+    ],
+    "lat": 55.864005,
+    "lng": -4.259321,
+    "maps_url": "https://maps.app.goo.gl/2wr7hyumh4r9Bmno8"
+  },
+  {
+    "name": "Singl-end Merchant City",
+    "score": 6.3,
+    "subtitle": "Glasgow, United Kingdom",
+    "price": 3,
+    "comment": "A decent English breakfast option. Ambiance and service is very nice with a cozy atmosphere. We ordered 2 different breakfast set menus (the classical English type with beans etc) and they were pretty okay, but nothing too mindblowing. Prices are slightly high with each menu costing around 15 pounds. If we were to like English breakfast this place would have gotten 7.5+ score probably, but not exactly our cup of tea - but a great spot for a date ngl",
+    "tags": [
+      "Breakfast",
+      "Date spot",
+      "British",
+      "Set menu",
+      "Great service",
+      "Nice atmosphere",
+      "Cozy"
+    ],
+    "lat": 55.86008,
+    "lng": -4.248106,
+    "maps_url": "https://maps.app.goo.gl/1kaGgbkVc3qvL5Jh9"
+  },
+  {
+    "name": "Premier Inn Glasgow City Centre",
+    "score": 5.9,
+    "subtitle": "Glasgow, United Kingdom",
+    "price": 1,
+    "comment": "A cheap option for unlimited breakfast. 13 pounds for cooked + continental (only continental is 11 pounds), and as cooked you get hash browns, eggs, mushrooms, beans and some sausage/bacons. Overall not bad for its price, but the quality of the food is not the greatest. Location and ambiance is pretty good, overall not a bad option if you don't want to bother going outside the hotel for breakfast",
+    "tags": [
+      "Breakfast",
+      "Buffet",
+      "Cool interior",
+      "Cafe",
+      "Tea",
+      "Coffee"
+    ],
+    "lat": 55.856817,
+    "lng": -4.256104,
+    "maps_url": "https://maps.app.goo.gl/yMwFwkBpaC6FfkvWA"
+  },
+  {
+    "name": "Pret a Manger",
+    "score": 6.1,
+    "subtitle": "Uttlesford, United Kingdom",
+    "price": 1,
+    "comment": "One of the 4523523632623 pret locations in UK. Compared to other chains, the positive thing about pret is everything (in all their branches) is cooked inhouse instead of factory baked. There are hot and cold options (mostly wraps, burgers, sandwiches etc.) for an okay price, especially the best option to prefer at airports",
+    "tags": [
+      "Fast food",
+      "Coffee",
+      "Tea",
+      "Breakfast",
+      "Drink",
+      "Takeaway"
+    ],
+    "lat": 51.889837,
+    "lng": 0.260268,
+    "maps_url": "https://maps.app.goo.gl/hvSBscRf1H3TsaN16"
+  },
+  {
+    "name": "Fitzbillies",
+    "score": 6.4,
+    "subtitle": "Cambridge, United Kingdom",
+    "price": 3,
+    "comment": "Tried their famous Chelsea cinnamon roll. Very sweet and has a strong cinnamon flavour, felt like a high quality item. However, it is too sweet for me and the price is slightly high, so give it a try if you like that kind of desserts",
+    "tags": [
+      "Cafe",
+      "Coffee",
+      "Tea",
+      "Breakfast",
+      "Dessert"
+    ],
+    "lat": 52.202059,
+    "lng": 0.118156,
+    "maps_url": "https://maps.app.goo.gl/P48vNyoASvL5GqqCA"
+  },
+  {
+    "name": "Sidney Sussex College Dining Hall",
+    "score": 6.5,
+    "subtitle": "Cambridge, United Kingdom",
+    "price": 4,
+    "comment": "Was invited there during my presentation at Cambridge (though still had to pay around 70 euros for a 3 course meal so not sure how much of an \"invitation\" it is). Cold starter was salmon tartare, my favourite course out of these 3. Very high quality and fresh salmon, cured well with acid and onions. Main course was chicken breast, cooked well and juicy with nicely cooked vegetables and some crunchy chips and a good sauce, overall it was tasty but nothing too mindblowing. Dessert was the most underwhelming, some cherry/match combination of puree-like thingy? Overall the main thing about this hall is that you are eating at an official dining hall at Cambridge with all those cool names and portraits on the walls with a nice ambiance soo a good experience. I arrived there using 23 hours of flixbus + train so didn't had a suit in my backpack sorry for being (slightly) underdressed with my navy primark polo shirt that was a little faded because of extensive sun exposure at Lake Como",
+    "tags": [
+      "Other",
+      "Nice atmosphere",
+      "Cool interior",
+      "Upscale",
+      "Themed"
+    ],
+    "lat": 52.207402,
+    "lng": 0.120721,
+    "maps_url": "https://maps.app.goo.gl/yWjpjA9dpBBj5mgz8"
+  },
+  {
+    "name": "Ballabeni Icecream",
+    "score": 7.3,
+    "subtitle": "Munich, Germany",
+    "price": 3,
+    "comment": "One of our go-to spots at Munich for an icecream after eating at the (non-official) asian street. One of the tastiest chocolate flavours I have tried (even though i dont like chocolate flavour that much) and pistachio is also pretty good. The downsides are there arent many flavours and also prices are expensive, but worth giving it a try occasionally",
+    "tags": [
+      "Ice cream",
+      "Outdoor seating",
+      "Dessert",
+      "Cafe"
+    ],
+    "lat": 48.14558,
+    "lng": 11.558377,
+    "maps_url": "https://maps.app.goo.gl/fmyFdJfy72mke5bSA"
+  },
+  {
+    "name": "Dönerci Ekrem",
+    "score": 8.1,
+    "subtitle": "Yunus Emre, Manisa, Turkey",
+    "price": 2,
+    "comment": "A very solid yaprak döner option in Manisa. The service is nice, and has outdoor seating options too. They offer both portion döner and also different variations like Iskender and Pilav üstü etc. Overall a good option",
+    "tags": [
+      "Döner",
+      "Outdoor seating",
+      "Turkish",
+      "Kebap & meat",
+      "Yaprak döner"
+    ],
+    "lat": 38.613505,
+    "lng": 27.389236,
+    "maps_url": "https://maps.app.goo.gl/uQyJxfqenTYuZLFy6"
+  },
+  {
+    "name": "Künefem33",
+    "score": 4.7,
+    "subtitle": "Yunus Emre, Manisa, Turkey",
+    "price": 3,
+    "comment": "A disappointing künefe shop. It is rather soggy, not crunchy. The taste is not there, pistachios they use is probably on the lower end of quality. Interior is large but service wasn't that good either. Overall not the worst thing out there, nothing terrible but definitely not good either",
+    "tags": [
+      "Dessert",
+      "Turkish"
+    ],
+    "lat": 38.609034,
+    "lng": 27.38729,
+    "maps_url": "https://maps.app.goo.gl/Cg9qTnR3AcHzrcNt5"
+  },
+  {
+    "name": "Hofbräuhaus München",
+    "score": 7.4,
+    "subtitle": "Munich, Germany",
+    "price": 4,
+    "comment": "Probably the most well known food place in Europe, it has been open since around 16th century I think. Atmosphere and the ambiance is incredible, but very crowded (though this should be part of the atmosphere) and not the best service. Foods were okay but expensive, so overall definitely give here a try its something to be experienced",
+    "tags": [
+      "North European",
+      "Drink",
+      "Central",
+      "Authentic",
+      "Social media hype",
+      "Crowded",
+      "Nice atmosphere",
+      "Cool interior"
+    ],
+    "lat": 48.137533,
+    "lng": 11.580256,
+    "maps_url": "https://maps.app.goo.gl/jZM74xgsNvngtANHA"
   }
 ]

@@ -463,6 +463,10 @@ $('f').addEventListener('submit', async (ev) => {
   if (!tagMain && tagExtra.length) return toast('Pick a main tag (the first tag is the one shown on the list)', true);
   set('tags', tagMain ? [tagMain, ...tagExtra] : []);
   set('photos', photos);
+  // a credit goes with its photo; your own photos have none, and `shows` (only an example) goes when that photo does
+  const credits = photos.map((p) => old.photo_credits?.[(old.photos || []).indexOf(p)] || null);
+  set('photo_credits', credits.some(Boolean) ? credits : '');
+  if (e.shows && !photos.includes(old.photos?.[0])) delete e.shows;
   if ($('guideBox').classList.contains('hide')) { /* category without a guide form: keep whatever is stored */ }
   else { const g = readGuide(); g ? (e.guide = g) : delete e.guide; }
   if (cat.ratings) {                                 // keeps sub-scores of ids this form doesn't show

@@ -39,7 +39,7 @@
     "subtitle": "London, United Kingdom",
     "maps_url": "https://www.google.com/maps/place/Gelupo/data=!4m2!3m1!1s0x487604d397b8bc6b:0x208f804b1fe29a9f",
     "comment": "Right at the center, very high quality chocolate flavour. There are multiple options to choose from, however one of the most expensive ice cream I have eaten. Has some space inside to sit. Would recommend trying for the first time, but wouldn't be a regular because of the price point.",
-    "score": 6.5,
+    "score": 6.2,
     "price": 4,
     "tags": [
       "Ice cream",
@@ -902,7 +902,7 @@
     "subtitle": "Eindhoven, Netherlands",
     "maps_url": "https://www.google.com/maps/place/De+Burger/data=!4m2!3m1!1s0x47c6d903a178dc37:0x38625cf69bab3359",
     "comment": "Cool gourmet burger place. It has a nice atmosphere and a tasty burger with slightly above average prices, nothing significant to note.",
-    "score": 7,
+    "score": 6.7,
     "price": 3,
     "tags": [
       "Burger",
@@ -948,7 +948,7 @@
     "subtitle": "Enschede, Netherlands",
     "maps_url": "https://www.google.com/maps/place/HAOHAO/data=!4m2!3m1!1s0x47b814722d24c4a7:0xc0b2666011daacfc",
     "comment": "Cool concept to assemble your dish with different ingredients, location and atmosphere is pretty okay. Slightly overpriced and slightly above average tastewise, not bad to occasionally go eat some Asian food",
-    "score": 6.8,
+    "score": 6.4,
     "price": 2,
     "tags": [
       "Asian",
@@ -2052,7 +2052,7 @@
     "lng": 28.958636,
     "subtitle": "Fatih, Istanbul, Turkey",
     "maps_url": "https://www.google.com/maps/place/Sevda+Gazozcusu/data=!4m2!3m1!1s0x14cab98b883b3ddf:0xc6e5d98a703ccbd8",
-    "score": 7,
+    "score": 6,
     "price": 3,
     "comment": "Just in front of Vefa bozacısı, just go there and witness the history",
     "tags": [
@@ -3713,7 +3713,7 @@
   },
   {
     "name": "Domino's Pizza Enschede West",
-    "score": 6.7,
+    "score": 6.1,
     "subtitle": "Enschede, Netherlands",
     "price": 2,
     "comment": "For some reason they have a pretty good pizza dough, and pizzas are always fresh there. But at the end of the day its just a dominos chain soo there is that. And also Eren is in love with this place",
@@ -3828,7 +3828,7 @@
   },
   {
     "name": "Faency Fries",
-    "score": 7.5,
+    "score": 7,
     "subtitle": "Prague, Czechia",
     "price": 3,
     "comment": "Very tasty fries, fresh and crunchy. At a very good location to grab and eat next to the river, with a reasonable price given its location",

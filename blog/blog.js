@@ -113,6 +113,7 @@ function opening(e, min, max) {
 // Wikimedia Commons thumbnails come in fixed widths, so the browser gets all of them and takes the one that fits
 // (`sizes` = how wide the photo is shown, `max` = the largest width worth offering there). `width` is the size of the original,
 // from the photo's credit: a cover may load the original itself when it is smaller than the largest thumbnail.
+// Your own photos can have a large version next to them (`photo_hd`, "name.hd.webp"), used on the cover only.
 const WIDTHS = [500, 960, 1280, 1920, 3840];
 const photoUrl = (p, cat, width = 960) =>
   /^(https?:)?\/\/|^\//.test(p) ? p.replace(/\/960px-/, `/${width}px-`) : `photos/${cat.id}/${p}`;
@@ -120,7 +121,8 @@ function photoHTML(e, i, cat, { sizes, alt = '', max = 1920, more = '' }) {
   const p = e.photos[i], width = e.photo_credits?.[i]?.width || Infinity;
   const set = !p.includes('/960px-') ? [] : WIDTHS.filter((w) => w <= max && w < width).map((w) => [photoUrl(p, cat, w), w]);
   if (set.length && width > 1920 && width < max) set.push([p.replace(/\/thumb(\/.+)\/960px-[^/]*$/, '$1'), width]);
-  return `<img src="${esc(photoUrl(p, cat))}"${set.length ? ` srcset="${set.map(([url, w]) => `${esc(url)} ${w}w`).join(', ')}" sizes="${sizes}"` : ''} alt="${esc(alt)}"${more}>`;
+  const src = max > 1920 && e.photo_hd === p.replace(/\.webp$/, '.hd.webp') ? e.photo_hd : p;
+  return `<img src="${esc(photoUrl(src, cat))}"${set.length ? ` srcset="${set.map(([url, w]) => `${esc(url)} ${w}w`).join(', ')}" sizes="${sizes}"` : ''} alt="${esc(alt)}"${more}>`;
 }
 
 // Entries without a photo of their own share one per dish or type (shared-photos.json): the first rule whose tags the entry

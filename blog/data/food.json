@@ -30,7 +30,11 @@
       "Near a landmark",
       "Seafood",
       "Great value"
-    ]
+    ],
+    "photos": [
+      "mickys-fish-chips.webp"
+    ],
+    "photo_hd": "mickys-fish-chips.hd.webp"
   },
   {
     "name": "Gelupo",
@@ -64,6 +68,10 @@
       "Set menu",
       "Duck",
       "Nice atmosphere"
+    ],
+    "photos": [
+      "joy-king-lau.webp",
+      "joy-king-lau-2.webp"
     ]
   },
   {
@@ -82,6 +90,9 @@
       "Baklava",
       "Near station/airport",
       "Crowded"
+    ],
+    "photos": [
+      "altin-dilim.webp"
     ]
   },
   {
@@ -100,6 +111,9 @@
       "Takeaway",
       "Few seats",
       "Great value"
+    ],
+    "photos": [
+      "bambushain.webp"
     ]
   },
   {
@@ -209,6 +223,9 @@
       "Köfte",
       "Outdoor seating",
       "Great service"
+    ],
+    "photos": [
+      "yusuf-usta-tantuni-kofte.webp"
     ]
   },
   {
@@ -245,6 +262,9 @@
       "Vegan options",
       "Book ahead",
       "Nice atmosphere"
+    ],
+    "photos": [
+      "min-ramen.webp"
     ]
   },
   {
@@ -262,7 +282,11 @@
       "Tea",
       "Handmade",
       "Yufka"
-    ]
+    ],
+    "photos": [
+      "dilgelay.webp"
+    ],
+    "photo_hd": "dilgelay.hd.webp"
   },
   {
     "name": "Byron - Cambridge",
@@ -279,7 +303,11 @@
       "Central",
       "Great value",
       "Great service"
-    ]
+    ],
+    "photos": [
+      "byron.webp"
+    ],
+    "photo_hd": "byron.hd.webp"
   },
   {
     "name": "Kodawari Ramen (Yokochō)",
@@ -412,6 +440,9 @@
       "Burger",
       "Great value",
       "Nice atmosphere"
+    ],
+    "photos": [
+      "comocafe.webp"
     ]
   },
   {
@@ -479,6 +510,9 @@
       "Turkish",
       "Charcoal grill",
       "Authentic"
+    ],
+    "photos": [
+      "koz.webp"
     ]
   },
   {
@@ -511,6 +545,9 @@
     "tags": [
       "Döner",
       "German döner"
+    ],
+    "photos": [
+      "isswas.webp"
     ]
   },
   {
@@ -677,7 +714,11 @@
       "Buffet",
       "Great service",
       "Cool interior"
-    ]
+    ],
+    "photos": [
+      "odysseus.webp"
+    ],
+    "photo_hd": "odysseus.hd.webp"
   },
   {
     "name": "FUYU台灣美食坊",
@@ -999,6 +1040,10 @@
       "Cozy",
       "Wood-fired",
       "Flammkuchen"
+    ],
+    "photos": [
+      "le-grand-tigre.webp",
+      "le-grand-tigre-2.webp"
     ]
   },
   {
@@ -1017,7 +1062,11 @@
       "Cozy",
       "Chain",
       "Date spot"
-    ]
+    ],
+    "photos": [
+      "flams.webp"
+    ],
+    "photo_hd": "flams.hd.webp"
   },
   {
     "name": "Salam Imbiss Tübingen",
@@ -1031,6 +1080,9 @@
     "tags": [
       "Döner",
       "German döner"
+    ],
+    "photos": [
+      "salam-imbiss.webp"
     ]
   },
   {
@@ -1105,6 +1157,12 @@
       "Asian",
       "Vietnamese",
       "Pho"
+    ],
+    "photos": [
+      "an-an-1.webp",
+      "an-an-1-2.webp",
+      "an-an-1-3.webp",
+      "img-0355.webp"
     ]
   },
   {
@@ -1155,6 +1213,9 @@
       "Bao",
       "Chinese",
       "Nice atmosphere"
+    ],
+    "photos": [
+      "mamma-bao.webp"
     ]
   },
   {
@@ -1189,6 +1250,9 @@
       "Noodles",
       "Vegan options",
       "Great value"
+    ],
+    "photos": [
+      "uncle-chen.webp"
     ]
   },
   {
@@ -1207,6 +1271,9 @@
       "Garlicky",
       "Great sauces",
       "Great value"
+    ],
+    "photos": [
+      "ionion.webp"
     ]
   },
   {
@@ -1223,6 +1290,9 @@
       "Vietnamese",
       "Japanese",
       "Great value"
+    ],
+    "photos": [
+      "an-lac.webp"
     ]
   },
   {
@@ -1276,6 +1346,9 @@
       "Bento",
       "Family-run",
       "Authentic"
+    ],
+    "photos": [
+      "bento-ya.webp"
     ]
   },
   {
@@ -1354,6 +1427,9 @@
       "Near a landmark",
       "Great value",
       "Nice atmosphere"
+    ],
+    "photos": [
+      "wirsthaus-huttn.webp"
     ]
   },
   {
@@ -1424,6 +1500,9 @@
       "Great value",
       "Book ahead",
       "Nice atmosphere"
+    ],
+    "photos": [
+      "steinheil-16.webp"
     ]
   },
   {
@@ -1470,6 +1549,9 @@
       "Döner",
       "Yaprak döner",
       "Handmade"
+    ],
+    "photos": [
+      "sendlings-speczial-kebap.webp"
     ]
   },
   {
@@ -1486,7 +1568,13 @@
       "Pho",
       "Duck",
       "Vietnamese"
-    ]
+    ],
+    "photos": [
+      "zitronengrass-1.webp",
+      "zitronengrass-2.webp",
+      "zitronengrass-3.webp"
+    ],
+    "photo_hd": "zitronengrass-1.hd.webp"
   },
   {
     "name": "Slurp Nudelbar",
@@ -1549,7 +1637,11 @@
       "Lunch",
       "All-you-can-eat",
       "Great value"
-    ]
+    ],
+    "photos": [
+      "restaurant-gao.webp"
+    ],
+    "photo_hd": "restaurant-gao.hd.webp"
   },
   {
     "name": "FOOD FACTORY",
@@ -1642,6 +1734,9 @@
       "Great service",
       "Cool interior",
       "Turkish"
+    ],
+    "photos": [
+      "the-local-grill.webp"
     ]
   },
   {
@@ -1659,6 +1754,9 @@
       "Garlicky",
       "Out of the way",
       "Crowded"
+    ],
+    "photos": [
+      "askana-manti-ulus.webp"
     ]
   },
   {
@@ -1679,6 +1777,9 @@
       "Long queue",
       "Nice atmosphere",
       "Michelin listed"
+    ],
+    "photos": [
+      "mahir-lokantasi.webp"
     ]
   },
   {
@@ -3358,6 +3459,11 @@
       "Cool interior",
       "Mochi",
       "Sushi"
+    ],
+    "photos": [
+      "an-an-2-1.webp",
+      "an-an-2-2.webp",
+      "an-an-2-3.webp"
     ]
   },
   {
@@ -4365,6 +4471,9 @@
       "Great value",
       "Great service",
       "Clean toilet"
+    ],
+    "photos": [
+      "loco-chicken.webp"
     ]
   },
   {
@@ -4383,6 +4492,9 @@
       "Chicken",
       "Great value",
       "Clean toilet"
+    ],
+    "photos": [
+      "halal-fried-chicken-paris.webp"
     ]
   },
   {
@@ -4398,7 +4510,12 @@
       "Kebap & meat",
       "Steak",
       "Great value"
-    ]
+    ],
+    "photos": [
+      "flat-iron-1.webp",
+      "flat-iron-2.webp"
+    ],
+    "photo_hd": "flat-iron-1.hd.webp"
   },
   {
     "name": "Baghettando in Toscana",
@@ -4482,7 +4599,13 @@
     ],
     "lat": 48.510738,
     "lng": 9.049852,
-    "maps_url": "https://maps.app.goo.gl/1GqFHE48kNT3gcJH9"
+    "maps_url": "https://maps.app.goo.gl/1GqFHE48kNT3gcJH9",
+    "photos": [
+      "lotus-garden.webp",
+      "lotus-garden-2.webp",
+      "lotus-garden-3.webp"
+    ],
+    "photo_hd": "lotus-garden.hd.webp"
   },
   {
     "name": "SaiGon 1994",
@@ -4503,7 +4626,11 @@
     ],
     "lat": 48.521428,
     "lng": 9.048554,
-    "maps_url": "https://maps.app.goo.gl/Nbz8PjGJL7vsUxJy8"
+    "maps_url": "https://maps.app.goo.gl/Nbz8PjGJL7vsUxJy8",
+    "photos": [
+      "saigon-1994.webp"
+    ],
+    "photo_hd": "saigon-1994.hd.webp"
   },
   {
     "name": "Yellow Donkey",
@@ -4520,7 +4647,11 @@
     ],
     "lat": 48.537592,
     "lng": 9.05587,
-    "maps_url": "https://maps.app.goo.gl/TAcFZXrbZWYcLAGK9"
+    "maps_url": "https://maps.app.goo.gl/TAcFZXrbZWYcLAGK9",
+    "photos": [
+      "yellow-donkey.webp",
+      "yellow-donkey-2.webp"
+    ]
   },
   {
     "name": "Do Shi Rak",
@@ -4538,7 +4669,10 @@
     ],
     "lat": 48.786421,
     "lng": 9.190687,
-    "maps_url": "https://maps.app.goo.gl/NYmrD844jR3wA1gB7"
+    "maps_url": "https://maps.app.goo.gl/NYmrD844jR3wA1gB7",
+    "photos": [
+      "do-shi-rak.webp"
+    ]
   },
   {
     "name": "Die Wirtin im Daghofer's e.U.",
@@ -4554,7 +4688,10 @@
     ],
     "lat": 47.811617,
     "lng": 13.027737,
-    "maps_url": "https://maps.app.goo.gl/VFkECTGusXDhkFhK8"
+    "maps_url": "https://maps.app.goo.gl/VFkECTGusXDhkFhK8",
+    "photos": [
+      "die-wirtin-im-daghofer.webp"
+    ]
   },
   {
     "name": "Bärenwirt",
@@ -4575,7 +4712,10 @@
     ],
     "lat": 47.805922,
     "lng": 13.035845,
-    "maps_url": "https://maps.app.goo.gl/qxqbpy1snLvvunmL7"
+    "maps_url": "https://maps.app.goo.gl/qxqbpy1snLvvunmL7",
+    "photos": [
+      "barenwirt.webp"
+    ]
   },
   {
     "name": "Augustiner-Keller",
@@ -4643,7 +4783,10 @@
     ],
     "lat": 55.947358,
     "lng": -3.185366,
-    "maps_url": "https://maps.app.goo.gl/wy2fZvwuX5w63Ws26"
+    "maps_url": "https://maps.app.goo.gl/wy2fZvwuX5w63Ws26",
+    "photos": [
+      "solti.webp"
+    ]
   },
   {
     "name": "Black Sheep Coffee",
@@ -4685,7 +4828,12 @@
     ],
     "lat": 55.98116,
     "lng": -3.194877,
-    "maps_url": "https://maps.app.goo.gl/4YCuXs3VoKYiqNKN8"
+    "maps_url": "https://maps.app.goo.gl/4YCuXs3VoKYiqNKN8",
+    "photos": [
+      "pier-house.webp",
+      "pier-house-2.webp"
+    ],
+    "photo_hd": "pier-house.hd.webp"
   },
   {
     "name": "Bloc+",
@@ -4706,7 +4854,11 @@
     ],
     "lat": 55.864005,
     "lng": -4.259321,
-    "maps_url": "https://maps.app.goo.gl/2wr7hyumh4r9Bmno8"
+    "maps_url": "https://maps.app.goo.gl/2wr7hyumh4r9Bmno8",
+    "photos": [
+      "bloc.webp"
+    ],
+    "photo_hd": "bloc.hd.webp"
   },
   {
     "name": "Singl-end Merchant City",
@@ -4743,7 +4895,10 @@
     ],
     "lat": 55.856817,
     "lng": -4.256104,
-    "maps_url": "https://maps.app.goo.gl/yMwFwkBpaC6FfkvWA"
+    "maps_url": "https://maps.app.goo.gl/yMwFwkBpaC6FfkvWA",
+    "photos": [
+      "premier-inn.webp"
+    ]
   },
   {
     "name": "Pret a Manger",
@@ -4761,7 +4916,10 @@
     ],
     "lat": 51.889837,
     "lng": 0.260268,
-    "maps_url": "https://maps.app.goo.gl/hvSBscRf1H3TsaN16"
+    "maps_url": "https://maps.app.goo.gl/hvSBscRf1H3TsaN16",
+    "photos": [
+      "pret-a-manger.webp"
+    ]
   },
   {
     "name": "Fitzbillies",
@@ -4778,7 +4936,10 @@
     ],
     "lat": 52.202059,
     "lng": 0.118156,
-    "maps_url": "https://maps.app.goo.gl/P48vNyoASvL5GqqCA"
+    "maps_url": "https://maps.app.goo.gl/P48vNyoASvL5GqqCA",
+    "photos": [
+      "fitzbillies.webp"
+    ]
   },
   {
     "name": "Sidney Sussex College Dining Hall",
@@ -4795,7 +4956,13 @@
     ],
     "lat": 52.207402,
     "lng": 0.120721,
-    "maps_url": "https://maps.app.goo.gl/yWjpjA9dpBBj5mgz8"
+    "maps_url": "https://maps.app.goo.gl/yWjpjA9dpBBj5mgz8",
+    "photos": [
+      "sidney-sussex-college.webp",
+      "sidney-sussex-2.webp",
+      "sidnex-sussex-3.webp",
+      "sidney-sussex-4.webp"
+    ]
   },
   {
     "name": "Ballabeni Icecream",
@@ -4811,7 +4978,10 @@
     ],
     "lat": 48.14558,
     "lng": 11.558377,
-    "maps_url": "https://maps.app.goo.gl/fmyFdJfy72mke5bSA"
+    "maps_url": "https://maps.app.goo.gl/fmyFdJfy72mke5bSA",
+    "photos": [
+      "ballabeni.webp"
+    ]
   },
   {
     "name": "Dönerci Ekrem",
@@ -4828,7 +4998,11 @@
     ],
     "lat": 38.613505,
     "lng": 27.389236,
-    "maps_url": "https://maps.app.goo.gl/uQyJxfqenTYuZLFy6"
+    "maps_url": "https://maps.app.goo.gl/uQyJxfqenTYuZLFy6",
+    "photos": [
+      "donerci-ekrem.webp",
+      "donerci-ekrem-2.webp"
+    ]
   },
   {
     "name": "Künefem33",
@@ -4842,7 +5016,10 @@
     ],
     "lat": 38.609034,
     "lng": 27.38729,
-    "maps_url": "https://maps.app.goo.gl/Cg9qTnR3AcHzrcNt5"
+    "maps_url": "https://maps.app.goo.gl/Cg9qTnR3AcHzrcNt5",
+    "photos": [
+      "kunefem-33.webp"
+    ]
   },
   {
     "name": "Hofbräuhaus München",
@@ -4863,5 +5040,24 @@
     "lat": 48.137533,
     "lng": 11.580256,
     "maps_url": "https://maps.app.goo.gl/jZM74xgsNvngtANHA"
+  },
+  {
+    "name": "Kainz Restaurant",
+    "score": 6.8,
+    "subtitle": "Schwangau, Germany",
+    "price": 3,
+    "comment": "Great views right at the doorstep of Neuschwanstein castle. Food is decent, portions are slightly small and prices are a bit high but its kind of expected from such a location, just grab your food and enjoy the atmosphere outside",
+    "tags": [
+      "North European",
+      "Outdoor seating",
+      "Nice atmosphere",
+      "Schnitzel"
+    ],
+    "lat": 47.556228,
+    "lng": 10.741143,
+    "maps_url": "https://maps.app.goo.gl/smEtkGTFfcSw3zKZ6",
+    "photos": [
+      "kainz.webp"
+    ]
   }
 ]

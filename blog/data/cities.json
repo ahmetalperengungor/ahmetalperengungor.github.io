@@ -2,7 +2,7 @@
   {
     "name": "Ordu",
     "score": 4.1,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "ratings": {
       "charm": 1,
       "food": 6.5,
@@ -183,7 +183,7 @@
   {
     "name": "Ankara",
     "score": 5,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "ratings": {
       "charm": 2,
       "food": 9.5,
@@ -194,7 +194,7 @@
     },
     "lat": 39.925261,
     "lng": 32.836749,
-    "comment": "To eat good food at a decent price, visit some museums and most importantly Anıtkabir. Ankara is a government city and it feels like one: concrete, hills, wide roads, traffic and basically no walkable centre. But it is a lot cheaper than Istanbul or Izmir, the food is really good and the museums are some of the best in Turkey. Go with a checklist and not for the atmosphere, use the metro, and spring or autumn is better since summers are dry and hot.",
+    "comment": "To eat good food at a decent price, visit some museums and most importantly Anıtkabir. Ankara is a government city and it feels like one: concrete, hills, wide roads, traffic and basically no walkable centre. But it is a lot cheaper than Istanbul or Izmir, the food is really good and the museums are some of the best in Türkiye. Go with a checklist and not for the atmosphere, use the metro, and spring or autumn is better since summers are dry and hot.",
     "tags": [
       "Capital",
       "Museums",
@@ -263,14 +263,14 @@
         "Eat Ankara tava, döner, pide and Ankara simidi, much cheaper than the other big cities",
         "Spring and autumn, summers are dry and hot and winters cold",
         "Most museums are closed on Mondays",
-        "Museum Pass Turkey is worth it if you do a few state museums"
+        "Museum Pass Türkiye is worth it if you do a few state museums"
       ]
     }
   },
   {
     "name": "Denizli",
     "score": 6.1,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "comment": "Only for eating good food and the travertines & ancient cities. Denizli itself is just a normal industrial city, so see it as a base for Pamukkale and the ruins around it. Go to the travertines early in the morning or around sunset, midday is hot, crowded and the white stone is blinding. Two days are enough, it is cheap, and the evening is for dinner in town.",
     "ratings": {
       "charm": 3,
@@ -359,8 +359,8 @@
   {
     "name": "Izmir",
     "score": 7,
-    "subtitle": "Turkey",
-    "comment": "One of the best seas and beaches, good food and weather. Probably the most relaxed big city in Turkey, long waterfront, ferries across the bay, big breakfast culture and a pretty chill mood in general. The city itself is more lived in than pretty, but the places around it (ancient cities, Çeşme, Alaçatı) are really good and all around 1 to 1.5 hours away. Summers are very hot, spring and autumn are better, and the sea stays warm until October.",
+    "subtitle": "Türkiye",
+    "comment": "One of the best seas and beaches, good food and weather. Probably the most relaxed big city in Türkiye, long waterfront, ferries across the bay, big breakfast culture and a pretty chill mood in general. The city itself is more lived in than pretty, but the places around it (ancient cities, Çeşme, Alaçatı) are really good and all around 1 to 1.5 hours away. Summers are very hot, spring and autumn are better, and the sea stays warm until October.",
     "ratings": {
       "charm": 5,
       "food": 9,
@@ -450,7 +450,7 @@
   {
     "name": "Manisa",
     "score": 4.5,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "comment": "Only good option is to visit the ancient cities and Niobe, and to eat some good cheap food. A small, quiet and slightly dusty city at the foot of a mountain, not charming but honest and very cheap. Works best as a half day stop from Izmir (around 45 minutes), and you need a car or a taxi for the sights outside the town. Summer afternoons are really hot so do the sights in the morning.",
     "ratings": {
       "charm": 2,
@@ -539,7 +539,7 @@
   {
     "name": "Çanakkale",
     "score": 7.1,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "comment": "Some important historical (mostly WW1 related) sights to see, some ancient cities, some nice beaches and nature etc. A relaxed port and student town on the Dardanelles, nice waterfront, a lot of ferries and the Trojan horse from the movie sitting on the promenade. History heavy but also easy going and cheap, and the islands are nice if you have a few extra days. You need a car or a tour for the battlefields and Troy, there is no easy public transport there.",
     "ratings": {
       "charm": 6.5,
@@ -633,7 +633,7 @@
   {
     "name": "Bursa",
     "score": 7,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "comment": "One of the best culinary cities, quite some historical sightseeing and also natural spots. It was the first Ottoman capital and it is a big green city right under a mountain, so you have old mosques, tombs and bazaars in the centre and forest or snow just behind it. It is large and car heavy so it does not feel like a charming old town overall, but the historical parts are really good, it is cheap and the food (İskender kebap, candied chestnuts) is the main thing. Works well as a weekend trip from Istanbul.",
     "ratings": {
       "charm": 3.5,
@@ -725,7 +725,7 @@
   {
     "name": "Kocaeli",
     "score": 2.1,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "comment": "Only positive thing is that it is close to Istanbul, has a few good food spots and is not very expensive. Mostly an industrial area with a harbour, factories and highways, not pretty and not really made for visitors. At most a cheap stop on the way, or a base for the lake and the mountain nearby, and one day is more than enough.",
     "ratings": {
       "charm": 1,
@@ -6546,7 +6546,7 @@
   {
     "name": "Istanbul",
     "score": 9.9,
-    "subtitle": "Turkey",
+    "subtitle": "Türkiye",
     "comment": "Definitely not livable unless you are extremely rich and don't need to commute, but best city for a tourist imo. Just go there and visit the sights, eat good food, ride the vapur on the Bosphorus etc. If it was half the population (and a different government) easily best city to live in, in addition to being the best city to visit as a tourist. Two continents, ferries everywhere, mosques on every skyline, bazaars and a lot of stray cats. It is exhausting (traffic, crowds, distances) but you get the sights and the food in one trip. Get an Istanbulkart, take the ferries instead of taxis, group your days by area (old city, Galata, Asian side) and don't try to see everything in a weekend. Be careful with people who invite you for tea or a carpet shop.",
     "tags": [
       "Big city",

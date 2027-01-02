@@ -67,12 +67,12 @@ def place_label(lat, lng):
             a['city'] = 'London'      # Nominatim says "City of Westminster" etc.
         city = a.get('city') or a.get('town') or a.get('village') or a.get('municipality') or a.get('county') or ''
         parts = [city, a.get('country')]
-        if a.get('country_code') == 'tr':      # Istanbul is huge: "Kadıköy, Istanbul, Turkey"
+        if a.get('country_code') == 'tr':      # Istanbul is huge: "Kadıköy, Istanbul, Türkiye"
             parts = [a.get('town') or city, a.get('province'), a.get('country')]
         cache[key] = ', '.join(dict.fromkeys(x for x in parts if x))
         json.dump(cache, open(CACHE, 'w'), ensure_ascii=False)
         time.sleep(1.1)                     # Nominatim usage policy: max 1 request/second
-    return cache[key]
+    return re.sub(r'\bTurkey$', 'Türkiye', cache[key])
 
 
 def main(csv_path, cat):

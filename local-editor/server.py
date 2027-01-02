@@ -98,6 +98,9 @@ def geocode(q):
         {'q': q, 'format': 'jsonv2', 'limit': 8, 'addressdetails': 1, 'accept-language': 'en'})
     with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=15, context=SSL_CTX) as r:
         rows = json.load(r)
+    for x in rows:
+        if x.get('address', {}).get('country_code') == 'tr':
+            x['address']['country'] = 'Türkiye'
     return [{
         'name': x.get('name') or x['display_name'].split(',')[0],
         'display': x['display_name'],

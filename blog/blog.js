@@ -36,7 +36,7 @@ const CHEESE_STATS = {
   min: 2, max: 8,
   groups: [
     { tab: 'Kind', main: true },
-    { tab: 'Country', top: 4, tags: ['Netherlands', 'Switzerland', 'Austria', 'Germany', 'France', 'Italy', 'Spain', 'Denmark', 'Turkey', 'Ireland'] },
+    { tab: 'Country', top: 4, tags: ['Netherlands', 'Switzerland', 'Austria', 'Germany', 'France', 'Italy', 'Spain', 'Denmark', 'Türkiye', 'Ireland'] },
     { tab: 'Type', tags: ['Gouda', 'Bergkäse', 'Comté', 'Gruyère', 'Butterkäse', 'Emmental', 'Cheddar', 'Brie', 'Provolone', 'Blue cheese'] },
     { tab: 'Brand', field: 'brand', max: 10 },
     { tab: 'Character', tags: ['Aromatic', 'Buttery', 'Nutty', 'Creamy', 'Crystals', 'Salty', 'Tingling', 'Very smelly', 'Everyday', 'Breakfast cheese'] },
@@ -65,7 +65,8 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) =>
 const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
 const number = (v) => { const n = parseFloat(v); return isFinite(n) ? n : null; };
 // lower case without accents, so "dusseldorf" finds "Düsseldorf"
-const norm = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ı/g, 'i').toLowerCase().trim();
+const plain = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ı/g, 'i');
+const norm = (t) => plain(t).toLowerCase().trim();
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const scoreText = (s) => Number(s) === 10 ? '10' : Number(s).toFixed(1);
 const count = (n, cat) => `${n} ${(cat.unit || ['entry', 'entries'])[n === 1 ? 0 : 1]}`;
@@ -157,7 +158,7 @@ const load = (catId) => cache[catId] ||= Promise.all([fetch(`data/${catId}.json`
     return out;
   });
 
-// A food place belongs to a city when one of the place names in its `subtitle` ("Kadıköy, Istanbul, Turkey") is the
+// A food place belongs to a city when one of the place names in its `subtitle` ("Kadıköy, Istanbul, Türkiye") is the
 // city's name (the country, the last part, is ignored). Combined entries like "Dülmen & Coesfeld & Epe" match on any of
 // their parts. Nothing is stored: it is worked out on load, so new food places show up by themselves.
 const CITY_ALIASES = { nuremberg: 'nurnberg', 'freiburg im breisgau': 'freiburg', izmit: 'kocaeli', etterbeek: 'brussels' };
@@ -194,9 +195,60 @@ const FILTERS = [
 ];
 const passes = (e, skip) => (!S.only || S.only.set.has(e)) && FILTERS.every((f) => f.id === skip || !S.pick[f.id] || f.of(e) === S.pick[f.id]);
 const guideText = (g) => g ? ['vibe', 'do', 'tips'].flatMap((k) => g[k] || []).join(' ') : '';
-const says = (e, q) => !q || (e.text ||= norm([title(e), e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' '))).includes(q);
+// ---------- Search ----------
+// What is typed is looked for as written. Only when nothing has it may the words be misspelt: one slip (a wrong, missing,
+// extra or swapped letter) from 4 letters on, two from 8; names, places and tags are then tried before the longer texts.
+// "/kebab|kebap/" is a regular expression instead.
+const OTHER_NAMES = { turkey: 'turkiye' };
+const textOf = (e) => e.text ||= norm([title(e), e.name, e.subtitle, e.comment, ...(e.tags || []), guideText(e.guide)].join(' '));
+const headOf = (e) => e.head ||= norm([title(e), e.name, e.subtitle, ...(e.tags || [])].join(' '));
+const wordsOf = (t) => t.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+// every word, and every two neighbours as one ("pierhouse")
+const joinedOf = (t) => { const w = wordsOf(t); return [...new Set([...w, ...w.slice(1).map((x, i) => w[i] + x)])]; };
+// Is `a` at most `max` slips away from `w`, or from the start of `w` (so that it still matches while being typed)?
+function near(a, w, max) {
+  if (w.length < a.length - max) return false;
+  let before, row = Array.from({ length: a.length + 1 }, (_, i) => i), best = a.length;
+  for (let j = 1; j <= Math.min(w.length, a.length + max); j++) {
+    const next = [j];
+    for (let i = 1; i <= a.length; i++) {
+      next[i] = Math.min(next[i - 1] + 1, row[i] + 1, row[i - 1] + (a[i - 1] !== w[j - 1]));
+      if (i > 1 && j > 1 && a[i - 1] === w[j - 2] && a[i - 2] === w[j - 1]) next[i] = Math.min(next[i], before[i - 2] + 1);
+    }
+    before = row; row = next;
+    best = Math.min(best, row[a.length]);
+  }
+  return best <= max;
+}
+// For the typed text: does an entry match (`entry`), is it the name of a filter value (`name`), were typos needed (`close`)
+let found = {};
+function finder(typed) {
+  if (found.typed === typed && found.entries === S.entries) return found;
+  const pattern = /^\/(.+?)\/?$/.exec(typed.trim());
+  const q = norm(typed).replace(/[a-z]+/g, (w) => OTHER_NAMES[w] || w);
+  let entry, name, close = false;
+  if (pattern) {
+    let re = null;
+    try { re = new RegExp(plain(pattern[1]), 'i'); } catch { /* half typed: nothing matches yet */ }
+    entry = (e) => !!re?.test(textOf(e));
+    name = (v) => !!re?.test(plain(v));
+  } else if (!q || S.entries.some((e) => textOf(e).includes(q))) {
+    entry = (e) => textOf(e).includes(q);
+    name = (v) => !!q && (norm(v).startsWith(q) || norm(v).split(/[\s&,-]+/).some((w) => w.startsWith(q)));
+  } else {
+    const words = wordsOf(q).map((w) => [w, w.length < 4 ? 0 : w.length < 8 ? 1 : 2]);
+    const like = (list) => ([w, max]) => list.some((x) => x.startsWith(w) || (max > 0 && near(w, x, max)));
+    const inHead = (e) => words.length > 0 && words.every((word) => headOf(e).includes(word[0]) || like(e.headWords ||= joinedOf(headOf(e)))(word));
+    const inText = (e) => words.length > 0 && words.every((word) => textOf(e).includes(word[0]) || like(e.words ||= joinedOf(textOf(e)))(word));
+    close = true;
+    entry = S.entries.some(inHead) ? inHead : inText;
+    name = (v) => words.length > 0 && words.every(like(joinedOf(norm(v))));
+  }
+  const known = new Map();                                        // asked once per filter row, so remembered
+  return found = { typed, entries: S.entries, close, name, entry: (e) => known.get(e) ?? known.set(e, entry(e)).get(e) };
+}
 function visibleEntries() {
-  const q = norm(S.q), list = S.entries.filter((e) => passes(e) && says(e, q));
+  const find = finder(S.q), list = S.entries.filter((e) => passes(e) && find.entry(e));
   // "r:<id>" / "rl:<id>" sort by a sub-score, highest / lowest first. Unknown values always go last.
   const [, low, ratingId] = /^r(l?):(.+)$/.exec(S.sort) || [];
   const by = (value, dir) => (a, b) => {
@@ -311,18 +363,17 @@ function renderStats() {
 const tier = (s) => s >= 9.5 ? '9.5+' : s < 3 ? 'Below 3' : String(Math.floor(s));   // the headings of the list
 // A row offers the values left by the search and the other rows. What is typed can also be the name of a value ("mun" -> Munich);
 // those come first, and choosing one replaces the typed text.
-const isNamed = (v, q) => !!q && (norm(v).startsWith(q) || norm(v).split(/[\s&,-]+/).some((w) => w.startsWith(q)));
 function renderFilters() {
-  const q = norm(S.q), max = innerWidth <= 760 ? 5 : 7;
+  const find = finder(S.q), max = innerWidth <= 760 ? 5 : 7;
   $('#filters').innerHTML = FILTERS.map((f) => {
     const n = new Map(), on = S.pick[f.id];
     if (new Set(S.entries.map(f.of).filter(Boolean)).size < 2) return '';
     for (const e of S.entries) {
       const v = f.of(e);
-      if (v && passes(e, f.id) && (isNamed(v, q) || says(e, q))) n.set(v, (n.get(v) || 0) + 1);
+      if (v && passes(e, f.id) && (find.name(v) || find.entry(e))) n.set(v, (n.get(v) || 0) + 1);
     }
     if (on && !n.has(on)) n.set(on, 0);
-    const list = [...n].sort((a, b) => (b[0] === on) - (a[0] === on) || isNamed(b[0], q) - isNamed(a[0], q) || b[1] - a[1] || a[0].localeCompare(b[0]));
+    const list = [...n].sort((a, b) => (b[0] === on) - (a[0] === on) || find.name(b[0]) - find.name(a[0]) || b[1] - a[1] || a[0].localeCompare(b[0]));
     if (!list.length) return '';
     return `<div class="filter" role="group" aria-label="${f.label}"><h3>${f.label}</h3><div>${(S.wide.has(f.id) ? list : list.slice(0, max)).map(([v, k]) =>
       `<button type="button" data-filter="${f.id}" data-value="${esc(v)}" aria-pressed="${v === on}">${esc(v)} <small>${k}</small></button>`).join('')}${
@@ -336,7 +387,7 @@ function openFilters(open) {
   if (open) renderFilters();
 }
 function setFilter(id, value) {
-  if (isNamed(value, norm(S.q))) S.q = $('#search').value = '';
+  if (finder(S.q).name(value)) S.q = $('#search').value = '';
   if (S.pick[id] === value) delete S.pick[id]; else S.pick[id] = value;
   tidyHash();
   renderList();
@@ -345,7 +396,8 @@ function setFilter(id, value) {
 function renderList() {
   const list = visibleEntries(), on = S.only || S.q || Object.keys(S.pick).length;
   if (!$('#filters').hidden) renderFilters();
-  $('#count').textContent = list.length === S.entries.length ? count(list.length, S.cat) : `${list.length} of ${S.entries.length}`;
+  $('#count').textContent = list.length === S.entries.length ? count(list.length, S.cat) :
+    `${list.length} of ${S.entries.length}${list.length && finder(S.q).close ? ', close matches' : ''}`;
   $('#clear').hidden = !on;
   $('#clear').textContent = S.only ? `Only ${S.only.label}, show all` : 'Show all';
   let last = null;
@@ -446,7 +498,7 @@ const Atlas = (() => {
   if (!window.L) return { show() { $('.atlas').hidden = true; }, refresh() {} };   // Leaflet did not load: the lists still work
   // where a country's number sits (the middle of its outline is often in the sea)
   const SPOT = { Denmark: [9.1, 56.1], Italy: [12.2, 43.2], Liechtenstein: [9.95, 47.45], Netherlands: [5.7, 52.4], Ireland: [-8, 53.2],
-    Switzerland: [7.7, 46.75], Austria: [14.6, 47.5], Spain: [-3.7, 40], France: [2.4, 46.8], Germany: [10.3, 51.2], Turkey: [34, 39] };
+    Switzerland: [7.7, 46.75], Austria: [14.6, 47.5], Spain: [-3.7, 40], France: [2.4, 46.8], Germany: [10.3, 51.2], Türkiye: [34, 39] };
   const PHONE = 860, ROWS = 8;
   const STREETS = 10, PINS = { food: 10, cities: 6 };   // the zoom levels from which streets and pins are shown
   const atlas = $('.atlas');
@@ -678,6 +730,8 @@ const Atlas = (() => {
 
   // ---- text column: all countries, one country, or one town ----
   const summary = (list) => `${count(list.length, S.cat)}, average ${mean(list.map((e) => e.score)).toFixed(1)}`;
+  const topTen = (list) => list.length > 10   // up to ten entries it would just repeat the average
+    ? `<br>Top 10 average ${mean(list.map((e) => e.score).sort((a, b) => b - a).slice(0, 10)).toFixed(1)}` : '';
   function columnHTML() {
     const { cat } = S;
     if (!at.country) {
@@ -692,7 +746,7 @@ const Atlas = (() => {
     const side = (e) => at.place ? kind(e) : cat.id === 'food' ? town(e) : cat.map ? '' : kind(e).replace(' cheese', '');
     return `<button type="button" class="crumb" data-up>Back to ${esc(at.place ? at.country : 'all')}</button>
       <h2${name.length > 11 ? ' class="long"' : ''} ${fit(name)}>${esc(name)}</h2>
-      <p>${summary(list)}</p>
+      <p>${summary(list)}${at.place ? '' : topTen(list)}</p>
       <ol class="list">${list.slice(0, ROWS).map((e) => `<li><button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span>${esc(title(e))}</span><small>${esc(side(e))}</small></button></li>`).join('')}</ol>` +
       (list.length > ROWS ? `<button type="button" class="more" data-show-all>Show all ${list.length}</button>` : '');
   }

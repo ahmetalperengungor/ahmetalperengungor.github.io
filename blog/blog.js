@@ -499,7 +499,7 @@ const Atlas = (() => {
   // where a country's number sits (the middle of its outline is often in the sea)
   const SPOT = { Denmark: [9.1, 56.1], Italy: [12.2, 43.2], Liechtenstein: [9.95, 47.45], Netherlands: [5.7, 52.4], Ireland: [-8, 53.2],
     Switzerland: [7.7, 46.75], Austria: [14.6, 47.5], Spain: [-3.7, 40], France: [2.4, 46.8], Germany: [10.3, 51.2], Türkiye: [34, 39] };
-  const PHONE = 860, ROWS = 8;
+  const PHONE = 860, ROWS = 8, PLACES = 10;   // rows before "All countries" / "Show all"
   const STREETS = 10, PINS = { food: 10, cities: 6 };   // the zoom levels from which streets and pins are shown
   const atlas = $('.atlas');
   let map = null, streets = null, countries = new Map(), districts = new Map();
@@ -729,9 +729,9 @@ const Atlas = (() => {
   }
 
   // ---- text column: all countries, one country, or one town ----
-  const summary = (list) => `${count(list.length, S.cat)}, average ${mean(list.map((e) => e.score)).toFixed(1)}`;
+  const summary = (list) => `${count(list.length, S.cat)}, avg ${mean(list.map((e) => e.score)).toFixed(1)}`;
   const topTen = (list) => list.length > 10   // up to ten entries it would just repeat the average
-    ? `<br>Top 10 average ${mean(list.map((e) => e.score).sort((a, b) => b - a).slice(0, 10)).toFixed(1)}` : '';
+    ? `, top 10 avg ${mean(list.map((e) => e.score).sort((a, b) => b - a).slice(0, 10)).toFixed(1)}` : '';
   function columnHTML() {
     const { cat } = S;
     if (!at.country) {
@@ -747,8 +747,8 @@ const Atlas = (() => {
     return `<button type="button" class="crumb" data-up>Back to ${esc(at.place ? at.country : 'all')}</button>
       <h2${name.length > 11 ? ' class="long"' : ''} ${fit(name)}>${esc(name)}</h2>
       <p>${summary(list)}${at.place ? '' : topTen(list)}</p>
-      <ol class="list">${list.slice(0, ROWS).map((e) => `<li><button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span>${esc(title(e))}</span><small>${esc(side(e))}</small></button></li>`).join('')}</ol>` +
-      (list.length > ROWS ? `<button type="button" class="more" data-show-all>Show all ${list.length}</button>` : '');
+      <ol class="list">${list.slice(0, PLACES).map((e) => `<li><button type="button" data-id="${esc(e.id)}"><b>${scoreText(e.score)}</b><span>${esc(title(e))}</span><small>${esc(side(e))}</small></button></li>`).join('')}</ol>` +
+      (list.length > PLACES ? `<button type="button" class="more" data-show-all>Show all ${list.length}</button>` : '');
   }
   const current = () => at.place ? sets.dots.find((d) => d.key === at.place).list : inCountry(at.country);
   function text() {

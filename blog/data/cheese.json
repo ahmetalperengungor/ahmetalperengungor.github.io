@@ -45,15 +45,15 @@
     },
     "price": 2,
     "photos": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Old_Amsterdam.jpg/960px-Old_Amsterdam.jpg"
+      "https://oldamsterdam.com/wp-content/uploads/2025/09/241001_WESTLAND_OA_KAASSPREAD-VERSBEELDEN_Versbeeld-snijden-en-neerleggen.jpg"
     ],
     "photo_credits": [
       {
-        "title": "Old Amsterdam",
-        "author": "Иван Ж",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Old_Amsterdam.jpg",
-        "width": 3264
+        "title": "Old Amsterdam at the cheese counter",
+        "author": "Old Amsterdam (Westland)",
+        "license": "© Westland, brand image",
+        "url": "https://oldamsterdam.com/",
+        "width": 2600
       }
     ]
   },
@@ -159,18 +159,18 @@
     },
     "price": 3,
     "photos": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Viellissement_en_cave..jpg/960px-Viellissement_en_cave..jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kaltbach3.jpg/960px-Kaltbach3.jpg"
     ],
     "photo_credits": [
       {
-        "title": "Viellissement en cave.",
-        "author": "Thierry Wagner (Gruyere alpage)",
-        "license": "CC BY-SA 3.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Viellissement_en_cave..jpg",
-        "width": 4256
+        "title": "Kaltbach3",
+        "author": "Guy Waterval",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Kaltbach3.jpg",
+        "width": 5184
       }
     ],
-    "shows": "Alpine cheese cellar"
+    "shows": "Kaltbach Der Extra-Würzige, another Kaltbach cheese"
   },
   {
     "name": "Gruyère AOP - Kaltbach",
@@ -219,18 +219,18 @@
     },
     "price": 3,
     "photos": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/2015-01-25_Le_Gruy%C3%A8re_AOP_R%C3%A9serve_-_Der_Schweizer_-_WikiLovesCheese_Vienna_-_hu_-_7842.jpg/960px-2015-01-25_Le_Gruy%C3%A8re_AOP_R%C3%A9serve_-_Der_Schweizer_-_WikiLovesCheese_Vienna_-_hu_-_7842.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Emmi_Kaltbach.jpg/960px-Emmi_Kaltbach.jpg"
     ],
     "photo_credits": [
       {
-        "title": "2015-01-25 Le Gruyère AOP Réserve - Der Schweizer - WikiLovesCheese Vienna - hu - 7842",
-        "author": "Hubertl",
+        "title": "Emmi Kaltbach",
+        "author": "Lukas Lienhard",
         "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:2015-01-25_Le_Gruy%C3%A8re_AOP_R%C3%A9serve_-_Der_Schweizer_-_WikiLovesCheese_Vienna_-_hu_-_7842.jpg",
-        "width": 2890
+        "url": "https://commons.wikimedia.org/wiki/File:Emmi_Kaltbach.jpg",
+        "width": 2477
       }
     ],
-    "shows": "Le Gruyère"
+    "shows": "the Kaltbach cave, where it ripens"
   },
   {
     "name": "Queso de Oveja - La Leyenda",
@@ -528,18 +528,18 @@
     },
     "price": 3,
     "photos": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Cave_d%27affinage_%C3%A0_Gruy%C3%A8res.JPG/960px-Cave_d%27affinage_%C3%A0_Gruy%C3%A8res.JPG"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Kaltbach1.JPG/960px-Kaltbach1.JPG"
     ],
     "photo_credits": [
       {
-        "title": "Cave d'affinage à Gruyères",
-        "author": "Velatrix",
-        "license": "CC0",
-        "url": "https://commons.wikimedia.org/wiki/File:Cave_d'affinage_%C3%A0_Gruy%C3%A8res.JPG",
-        "width": 5472
+        "title": "Kaltbach1",
+        "author": "Guy Waterval",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Kaltbach1.JPG",
+        "width": 5184
       }
     ],
-    "shows": "Alpine cheese cellar"
+    "shows": "Kaltbach Der Extra-Würzige, another Kaltbach cheese"
   },
   {
     "name": "Gouda - Pikant-würzig - Old Amsterdam",
@@ -801,18 +801,18 @@
     },
     "price": 3,
     "photos": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Le_Gott%C3%A9ron2.JPG/960px-Le_Gott%C3%A9ron2.JPG"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Kaltbach4.JPG/960px-Kaltbach4.JPG"
     ],
     "photo_credits": [
       {
-        "title": "Le Gottéron2",
+        "title": "Kaltbach4",
         "author": "Guy Waterval",
         "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Le_Gott%C3%A9ron2.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:Kaltbach4.JPG",
         "width": 5184
       }
     ],
-    "shows": "Le Gottéron"
+    "shows": "Kaltbach Der Extra-Würzige, another Kaltbach cheese"
   },
   {
     "name": "Comté AOP - Reserve - Rivoire-Jacquemin",
